@@ -1012,8 +1012,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#141720"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1038,8 +1040,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#141720"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1064,8 +1068,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#141720"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1870,8 +1876,10 @@
         "y": 1
       },
       "media": {
-        "type": "color",
-        "value": "#161a24"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1896,8 +1904,10 @@
         "y": 2
       },
       "media": {
-        "type": "color",
-        "value": "#161a24"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1922,8 +1932,10 @@
         "y": 3
       },
       "media": {
-        "type": "color",
-        "value": "#161a24"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1948,8 +1960,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#161a24"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1974,8 +1988,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#161a24"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2000,8 +2016,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#161a24"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
