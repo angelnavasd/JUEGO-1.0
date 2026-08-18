@@ -58,8 +58,11 @@ export default function SceneMedia({ media, title }) {
       src={media.url}
       alt={title}
       onError={() => setMediaFailed(true)}
-      className="absolute inset-0 w-full h-full transition-all duration-500"
-      style={{ objectFit: fitMode, objectPosition: objectPos }}
+      className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
+      style={{
+        objectFit: fitMode || 'cover',
+        objectPosition: objectPos || 'center center',
+      }}
     />
   );
 }

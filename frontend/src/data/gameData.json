@@ -419,7 +419,7 @@
       "media": {
         "type": "image",
         "url": "/images/boca_subte_night.jpg",
-        "position": "center",
+        "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
