@@ -214,10 +214,10 @@ export default function GameEngine() {
       return;
     }
 
-    // REGLA 2: Advertencia de zona de alto nivel de Paseo Plaza 1 -> Paseo Plaza 2
+    // REGLA 2: Advertencia de zona de alto nivel ÚNICAMENTE al ENTRAR desde Paseo Plaza 1 hacia Paseo Plaza 2
     if (
-      (currentSceneId === 'paseo_plaza_uno' && targetSceneId.includes('paseo_plaza_dos')) ||
-      targetSceneId === 'paseo_plaza_dos'
+      currentSceneId === 'paseo_plaza_uno' &&
+      (targetSceneId === 'tramo_paseo_plaza_uno_paseo_plaza_dos_1' || targetSceneId.includes('paseo_plaza_dos'))
     ) {
       setDangerWarning({
         isBlocked: false,
