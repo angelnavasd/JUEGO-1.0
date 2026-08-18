@@ -808,8 +808,10 @@
         "y": 20
       },
       "media": {
-        "type": "color",
-        "value": "#16281e"
+        "type": "image",
+        "url": "/images/paseo_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -833,8 +835,10 @@
         "y": 24
       },
       "media": {
-        "type": "color",
-        "value": "#13231a"
+        "type": "image",
+        "url": "/images/paseo_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3122,8 +3126,10 @@
         "y": 21
       },
       "media": {
-        "type": "color",
-        "value": "#16281e"
+        "type": "image",
+        "url": "/images/paseo_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3148,8 +3154,10 @@
         "y": 22
       },
       "media": {
-        "type": "color",
-        "value": "#16281e"
+        "type": "image",
+        "url": "/images/paseo_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3174,8 +3182,10 @@
         "y": 23
       },
       "media": {
-        "type": "color",
-        "value": "#16281e"
+        "type": "image",
+        "url": "/images/paseo_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3200,8 +3210,10 @@
         "y": 24
       },
       "media": {
-        "type": "color",
-        "value": "#13231a"
+        "type": "image",
+        "url": "/images/paseo_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3226,8 +3238,10 @@
         "y": 24
       },
       "media": {
-        "type": "color",
-        "value": "#13231a"
+        "type": "image",
+        "url": "/images/paseo_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3252,8 +3266,10 @@
         "y": 24
       },
       "media": {
-        "type": "color",
-        "value": "#13231a"
+        "type": "image",
+        "url": "/images/paseo_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
