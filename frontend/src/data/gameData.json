@@ -87,8 +87,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#141720"
+        "type": "image",
+        "url": "/images/entrada_subte_superficie.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1019,7 +1021,7 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/entrada_subte_superficie.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -1047,7 +1049,7 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/entrada_subte_superficie.jpg",
         "position": "center center",
         "fit": "cover"
       },
