@@ -727,8 +727,10 @@
         "y": 12
       },
       "media": {
-        "type": "color",
-        "value": "#152229"
+        "type": "image",
+        "url": "/images/lateral_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2864,8 +2866,10 @@
         "y": 13
       },
       "media": {
-        "type": "color",
-        "value": "#152229"
+        "type": "image",
+        "url": "/images/lateral_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2890,8 +2894,10 @@
         "y": 14
       },
       "media": {
-        "type": "color",
-        "value": "#152229"
+        "type": "image",
+        "url": "/images/lateral_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2916,8 +2922,10 @@
         "y": 15
       },
       "media": {
-        "type": "color",
-        "value": "#152229"
+        "type": "image",
+        "url": "/images/lateral_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
