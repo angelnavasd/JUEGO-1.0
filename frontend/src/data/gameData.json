@@ -417,8 +417,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#161a24"
+        "type": "image",
+        "url": "/images/boca_subte_night.jpg",
+        "position": "center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
