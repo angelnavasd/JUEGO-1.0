@@ -781,8 +781,10 @@
         "y": 20
       },
       "media": {
-        "type": "color",
-        "value": "#18262b"
+        "type": "image",
+        "url": "/images/parada_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3036,8 +3038,10 @@
         "y": 20
       },
       "media": {
-        "type": "color",
-        "value": "#18262b"
+        "type": "image",
+        "url": "/images/parada_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3062,8 +3066,10 @@
         "y": 20
       },
       "media": {
-        "type": "color",
-        "value": "#18262b"
+        "type": "image",
+        "url": "/images/parada_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3088,8 +3094,10 @@
         "y": 20
       },
       "media": {
-        "type": "color",
-        "value": "#18262b"
+        "type": "image",
+        "url": "/images/parada_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
