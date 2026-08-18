@@ -82,17 +82,23 @@
       "floor": 0,
       "title": "Entrada Subte 1 [Superficie - Nivel 0]",
       "text": "Boca secundaria del Subte Línea A. La reja hacia las escaleras mecánicas apagadas está abierta.",
-      "coords": { "x": -1, "y": 0 },
+      "coords": {
+        "x": -4,
+        "y": 0
+      },
       "media": {
         "type": "color",
         "value": "#141720"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "right": "vista_subte"
-      }
+        "right": "tramo_entrada_subte_uno_vista_subte_1"
+      },
+      "nodeType": "landmark"
     },
     "subte_nivel_menos_uno_entrada": {
       "id": "subte_nivel_menos_uno_entrada",
@@ -101,17 +107,23 @@
       "floor": -1,
       "title": "Entrada Subte 1 [Nivel -1]",
       "text": "La base de la escalera de entrada en penumbras. Azulejos rotos y un aire frío e inmóvil.",
-      "coords": { "x": -1, "y": 0 },
+      "coords": {
+        "x": -4,
+        "y": 0
+      },
       "media": {
         "type": "color",
         "value": "#160f24"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "left": "tunel_entrada_uno"
-      }
+        "left": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_1"
+      },
+      "nodeType": "landmark"
     },
     "tunel_entrada_uno": {
       "id": "tunel_entrada_uno",
@@ -120,18 +132,24 @@
       "floor": -1,
       "title": "Túnel de Entrada 1 [Nivel -1]",
       "text": "Pasillo subterráneo abovedado. Luces fluorescentes parpadean con un zumbido seco.",
-      "coords": { "x": -2, "y": 0 },
+      "coords": {
+        "x": -8,
+        "y": 0
+      },
       "media": {
         "type": "color",
         "value": "#1a0f28"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["chorro_kiosco"],
+      "enemies": [
+        "chorro_kiosco"
+      ],
       "exits": {
-        "right": "subte_nivel_menos_uno_entrada",
-        "left": "tunel_dos"
-      }
+        "right": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_3",
+        "left": "tramo_tunel_entrada_uno_tunel_dos_1"
+      },
+      "nodeType": "landmark"
     },
     "tunel_dos": {
       "id": "tunel_dos",
@@ -140,18 +158,24 @@
       "floor": -1,
       "title": "Túnel 2 [Nivel -1]",
       "text": "Cruce de corredores bajo tierra. Viejos carteles de chapa indican la dirección a Plaza de Mayo.",
-      "coords": { "x": -3, "y": 0 },
+      "coords": {
+        "x": -12,
+        "y": 0
+      },
       "media": {
         "type": "color",
         "value": "#1e112d"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["fisura_mauri"],
+      "enemies": [
+        "fisura_mauri"
+      ],
       "exits": {
-        "right": "tunel_entrada_uno",
-        "up": "molinete"
-      }
+        "right": "tramo_tunel_entrada_uno_tunel_dos_3",
+        "up": "tramo_tunel_dos_molinete_1"
+      },
+      "nodeType": "landmark"
     },
     "molinete": {
       "id": "molinete",
@@ -160,20 +184,26 @@
       "floor": -1,
       "title": "Molinete [Acceso a Andenes - Nivel -1]",
       "text": "Batería de molinetes de acero inoxidable gastados. Hacia el norte la Línea H, al oeste la Línea A y al este el transbordo al Sarmiento.",
-      "coords": { "x": -3, "y": 1 },
+      "coords": {
+        "x": -12,
+        "y": 4
+      },
       "media": {
         "type": "color",
         "value": "#221233"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["el_chino_boss"],
+      "enemies": [
+        "el_chino_boss"
+      ],
       "exits": {
-        "down": "tunel_dos",
-        "left": "subte_linea_a",
-        "up": "subte_linea_h",
-        "right": "subte_tren_sarmiento"
-      }
+        "down": "tramo_tunel_dos_molinete_3",
+        "left": "tramo_molinete_subte_linea_a_1",
+        "up": "tramo_molinete_subte_linea_h_1",
+        "right": "tramo_molinete_subte_tren_sarmiento_1"
+      },
+      "nodeType": "landmark"
     },
     "subte_linea_a": {
       "id": "subte_linea_a",
@@ -182,17 +212,23 @@
       "floor": -1,
       "title": "Vestíbulo Subte Línea A [Nivel -1]",
       "text": "Pasillo de acceso a la Línea A con cartelería celeste. La escalera hacia el andén subterráneo profundo está al frente.",
-      "coords": { "x": -4, "y": 1 },
+      "coords": {
+        "x": -16,
+        "y": 4
+      },
       "media": {
         "type": "color",
         "value": "#0c2738"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["borracho_parada"],
+      "enemies": [
+        "borracho_parada"
+      ],
       "exits": {
-        "right": "molinete"
-      }
+        "right": "tramo_molinete_subte_linea_a_3"
+      },
+      "nodeType": "landmark"
     },
     "linea_a_nivel_menos_dos_entrada": {
       "id": "linea_a_nivel_menos_dos_entrada",
@@ -201,17 +237,23 @@
       "floor": -2,
       "title": "Entrada al Andén (Línea A) [Nivel -2]",
       "text": "El andén profundo de la Línea A a las 03:00 AM. Bancos de madera centenarios, vías electrificadas y aire denso.",
-      "coords": { "x": -4, "y": 1 },
+      "coords": {
+        "x": -16,
+        "y": 4
+      },
       "media": {
         "type": "color",
         "value": "#061a29"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "left": "anden_linea_a_uno"
-      }
+        "left": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_1"
+      },
+      "nodeType": "landmark"
     },
     "anden_linea_a_uno": {
       "id": "anden_linea_a_uno",
@@ -220,18 +262,24 @@
       "floor": -2,
       "title": "Andén Línea A 1 [Sur]",
       "text": "Extremo sur del andén frente a la entrada. Carteles oxidados de combinación y baldosas amarillas podotáctiles.",
-      "coords": { "x": -5, "y": 1 },
+      "coords": {
+        "x": -20,
+        "y": 4
+      },
       "media": {
         "type": "color",
         "value": "#072033"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["chorro_kiosco"],
+      "enemies": [
+        "chorro_kiosco"
+      ],
       "exits": {
-        "right": "linea_a_nivel_menos_dos_entrada",
-        "up": "anden_linea_a_dos"
-      }
+        "right": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_3",
+        "up": "tramo_anden_linea_a_uno_anden_linea_a_dos_1"
+      },
+      "nodeType": "landmark"
     },
     "anden_linea_a_dos": {
       "id": "anden_linea_a_dos",
@@ -240,18 +288,24 @@
       "floor": -2,
       "title": "Andén Línea A 2 [Centro-Sur]",
       "text": "Zona media del andén. Columnas de hierro remachadas y viejos afiches publicitarios rasgados.",
-      "coords": { "x": -5, "y": 2 },
+      "coords": {
+        "x": -20,
+        "y": 8
+      },
       "media": {
         "type": "color",
         "value": "#09263c"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["fisura_mauri"],
+      "enemies": [
+        "fisura_mauri"
+      ],
       "exits": {
-        "down": "anden_linea_a_uno",
-        "up": "anden_linea_a_tres"
-      }
+        "down": "tramo_anden_linea_a_uno_anden_linea_a_dos_3",
+        "up": "tramo_anden_linea_a_dos_anden_linea_a_tres_1"
+      },
+      "nodeType": "landmark"
     },
     "anden_linea_a_tres": {
       "id": "anden_linea_a_tres",
@@ -260,18 +314,24 @@
       "floor": -2,
       "title": "Andén Línea A 3 [Centro-Norte]",
       "text": "Sector norte del andén. El eco del goteo de las vías resuena en la oscuridad del túnel.",
-      "coords": { "x": -5, "y": 3 },
+      "coords": {
+        "x": -20,
+        "y": 12
+      },
       "media": {
         "type": "color",
         "value": "#0a2c46"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["borracho_parada"],
+      "enemies": [
+        "borracho_parada"
+      ],
       "exits": {
-        "down": "anden_linea_a_dos",
-        "up": "anden_linea_a_cuatro"
-      }
+        "down": "tramo_anden_linea_a_dos_anden_linea_a_tres_3",
+        "up": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_1"
+      },
+      "nodeType": "landmark"
     },
     "anden_linea_a_cuatro": {
       "id": "anden_linea_a_cuatro",
@@ -280,17 +340,23 @@
       "floor": -2,
       "title": "Andén Línea A 4 [Norte - Cabecera de Andén]",
       "text": "Punta de andén hacia el túnel norte. Los semáforos ferroviarios titilan en rojo sobre los rieles.",
-      "coords": { "x": -5, "y": 4 },
+      "coords": {
+        "x": -20,
+        "y": 16
+      },
       "media": {
         "type": "color",
         "value": "#0c3350"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["el_chino_boss"],
+      "enemies": [
+        "el_chino_boss"
+      ],
       "exits": {
-        "down": "anden_linea_a_tres"
-      }
+        "down": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_3"
+      },
+      "nodeType": "landmark"
     },
     "subte_linea_h": {
       "id": "subte_linea_h",
@@ -299,17 +365,23 @@
       "floor": -1,
       "title": "Combinación Subte Línea H [Nivel -1]",
       "text": "El túnel moderno de combinación con señalética amarilla. Corrientes de aire frío recorren los pasillos hacia Facultad de Derecho.",
-      "coords": { "x": -3, "y": 2 },
+      "coords": {
+        "x": -12,
+        "y": 8
+      },
       "media": {
         "type": "color",
         "value": "#2b270c"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["vigilante_sarmiento"],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
       "exits": {
-        "down": "molinete"
-      }
+        "down": "tramo_molinete_subte_linea_h_3"
+      },
+      "nodeType": "landmark"
     },
     "subte_tren_sarmiento": {
       "id": "subte_tren_sarmiento",
@@ -318,7 +390,10 @@
       "floor": -1,
       "title": "Transbordo a Tren Sarmiento [Nivel -1 - Zona Bloqueada]",
       "text": "Túnel subterráneo que conecta con los andenes del ferrocarril. Reja metálica trabada con candado.",
-      "coords": { "x": -2, "y": 1 },
+      "coords": {
+        "x": -8,
+        "y": 4
+      },
       "media": {
         "type": "color",
         "value": "#27272a"
@@ -327,8 +402,9 @@
       "hotspots": [],
       "enemies": [],
       "exits": {
-        "left": "molinete"
-      }
+        "left": "tramo_molinete_subte_tren_sarmiento_3"
+      },
+      "nodeType": "landmark"
     },
     "vista_subte": {
       "id": "vista_subte",
@@ -336,19 +412,25 @@
       "ui": "immersive",
       "title": "Boca de Subte [Centro]",
       "text": "Escaleras oscuras del Subte A. La esquina central de Plaza Miserere a las 03:00 AM.",
-      "coords": { "x": 0, "y": 0 },
+      "coords": {
+        "x": 0,
+        "y": 0
+      },
       "media": {
         "type": "color",
         "value": "#161a24"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["fisura_mauri"],
+      "enemies": [
+        "fisura_mauri"
+      ],
       "exits": {
-        "up": "parada_bus",
-        "right": "estacion_trenes",
-        "left": "entrada_subte_uno"
-      }
+        "left": "tramo_entrada_subte_uno_vista_subte_3",
+        "up": "tramo_vista_subte_parada_bus_1",
+        "right": "tramo_vista_subte_estacion_trenes_1"
+      },
+      "nodeType": "landmark"
     },
     "estacion_trenes": {
       "id": "estacion_trenes",
@@ -356,19 +438,25 @@
       "ui": "immersive",
       "title": "Estación de Trenes Once [Hall Central]",
       "text": "El imponente hall de la Estación Once. Techos altos de hierro, andenes vacíos y ecos lejanos.",
-      "coords": { "x": 1, "y": 0 },
+      "coords": {
+        "x": 4,
+        "y": 0
+      },
       "media": {
         "type": "color",
         "value": "#181d28"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["chorro_kiosco"],
+      "enemies": [
+        "chorro_kiosco"
+      ],
       "exits": {
-        "left": "vista_subte",
-        "right": "lateral_estacion_uno",
-        "down": "entrada_estacion_trenes"
-      }
+        "left": "tramo_vista_subte_estacion_trenes_3",
+        "right": "tramo_estacion_trenes_lateral_estacion_uno_1",
+        "down": "tramo_estacion_trenes_entrada_estacion_trenes_1"
+      },
+      "nodeType": "landmark"
     },
     "entrada_estacion_trenes": {
       "id": "entrada_estacion_trenes",
@@ -376,7 +464,10 @@
       "ui": "immersive",
       "title": "Entrada a Estación de Trenes [Zona Bloqueada]",
       "text": "Portón principal de acceso a la estación de trenes. Persianas metálicas bajadas y candado pesado.",
-      "coords": { "x": 1, "y": -1 },
+      "coords": {
+        "x": 4,
+        "y": -4
+      },
       "media": {
         "type": "color",
         "value": "#201824"
@@ -385,8 +476,9 @@
       "hotspots": [],
       "enemies": [],
       "exits": {
-        "up": "estacion_trenes"
-      }
+        "up": "tramo_estacion_trenes_entrada_estacion_trenes_3"
+      },
+      "nodeType": "landmark"
     },
     "lateral_estacion_uno": {
       "id": "lateral_estacion_uno",
@@ -394,18 +486,24 @@
       "ui": "immersive",
       "title": "Lateral Estación 1 [Derecha de Estación]",
       "text": "La vereda amplia frente a los arcos de entrada de la Estación Once. Persianas bajas y farolas titilantes.",
-      "coords": { "x": 2, "y": 0 },
+      "coords": {
+        "x": 8,
+        "y": 0
+      },
       "media": {
         "type": "color",
         "value": "#191e2b"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "left": "estacion_trenes",
-        "down": "alrededores_estacion_uno"
-      }
+        "left": "tramo_estacion_trenes_lateral_estacion_uno_3",
+        "down": "tramo_lateral_estacion_uno_alrededores_estacion_uno_1"
+      },
+      "nodeType": "landmark"
     },
     "alrededores_estacion_uno": {
       "id": "alrededores_estacion_uno",
@@ -413,18 +511,24 @@
       "ui": "immersive",
       "title": "Alrededores Estación 1 [Sur de Lateral]",
       "text": "El callejón lateral sur de la estación. Contenedores de basura desbordados y olor a humedad.",
-      "coords": { "x": 2, "y": -1 },
+      "coords": {
+        "x": 8,
+        "y": -4
+      },
       "media": {
         "type": "color",
         "value": "#1c1824"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "up": "lateral_estacion_uno",
-        "right": "alrededores_estacion_dos"
-      }
+        "up": "tramo_lateral_estacion_uno_alrededores_estacion_uno_3",
+        "right": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_1"
+      },
+      "nodeType": "landmark"
     },
     "alrededores_estacion_dos": {
       "id": "alrededores_estacion_dos",
@@ -432,18 +536,24 @@
       "ui": "immersive",
       "title": "Alrededores Estación 2 [Sur Este]",
       "text": "Salida de carga de la terminal ferroviaria. Portones de hierro cerrados con cadenas.",
-      "coords": { "x": 3, "y": -1 },
+      "coords": {
+        "x": 12,
+        "y": -4
+      },
       "media": {
         "type": "color",
         "value": "#1e1929"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["chorro_kiosco"],
+      "enemies": [
+        "chorro_kiosco"
+      ],
       "exits": {
-        "left": "alrededores_estacion_uno",
-        "down": "alrededores_estacion_tres"
-      }
+        "left": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_3",
+        "down": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_1"
+      },
+      "nodeType": "landmark"
     },
     "alrededores_estacion_tres": {
       "id": "alrededores_estacion_tres",
@@ -451,17 +561,23 @@
       "ui": "immersive",
       "title": "Alrededores Estación 3 [Extremo Sur]",
       "text": "El paso bajo nivel cercano a las vías del tren. Charcos oscuros y vías en desuso.",
-      "coords": { "x": 3, "y": -2 },
+      "coords": {
+        "x": 12,
+        "y": -8
+      },
       "media": {
         "type": "color",
         "value": "#201b2c"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["vigilante_sarmiento"],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
       "exits": {
-        "up": "alrededores_estacion_dos"
-      }
+        "up": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_3"
+      },
+      "nodeType": "landmark"
     },
     "parada_bus": {
       "id": "parada_bus",
@@ -469,19 +585,25 @@
       "ui": "immersive",
       "title": "Parada del Bus 1 [Arriba de Subte]",
       "text": "La primera marquesina de colectivos sobre Rivadavia a las 03:00 AM.",
-      "coords": { "x": 0, "y": 1 },
+      "coords": {
+        "x": 0,
+        "y": 4
+      },
       "media": {
         "type": "color",
         "value": "#14202b"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["borracho_parada"],
+      "enemies": [
+        "borracho_parada"
+      ],
       "exits": {
-        "down": "vista_subte",
-        "up": "plaza_miserere_lateral",
-        "right": "parada_tres"
-      }
+        "down": "tramo_vista_subte_parada_bus_3",
+        "up": "tramo_parada_bus_plaza_miserere_lateral_1",
+        "right": "tramo_parada_bus_parada_tres_1"
+      },
+      "nodeType": "landmark"
     },
     "parada_tres": {
       "id": "parada_tres",
@@ -489,18 +611,24 @@
       "ui": "immersive",
       "title": "Parada 3 [Derecha de Parada 1]",
       "text": "Tercera dársena de colectivos sobre la avenida. Refugio de acrílico gastado.",
-      "coords": { "x": 1, "y": 1 },
+      "coords": {
+        "x": 4,
+        "y": 4
+      },
       "media": {
         "type": "color",
         "value": "#152430"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["chorro_kiosco"],
+      "enemies": [
+        "chorro_kiosco"
+      ],
       "exits": {
-        "left": "parada_bus",
-        "right": "parada_cuatro"
-      }
+        "left": "tramo_parada_bus_parada_tres_3",
+        "right": "tramo_parada_tres_parada_cuatro_1"
+      },
+      "nodeType": "landmark"
     },
     "parada_cuatro": {
       "id": "parada_cuatro",
@@ -508,18 +636,24 @@
       "ui": "immersive",
       "title": "Parada 4 [Extremo Este de Dársenas]",
       "text": "Extremo este de las paradas frente a la plaza. Los colectivos pasan vacíos a toda velocidad.",
-      "coords": { "x": 2, "y": 1 },
+      "coords": {
+        "x": 8,
+        "y": 4
+      },
       "media": {
         "type": "color",
         "value": "#162733"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "left": "parada_tres",
-        "up": "parada_cinco"
-      }
+        "left": "tramo_parada_tres_parada_cuatro_3",
+        "up": "tramo_parada_cuatro_parada_cinco_1"
+      },
+      "nodeType": "landmark"
     },
     "parada_cinco": {
       "id": "parada_cinco",
@@ -527,17 +661,23 @@
       "ui": "immersive",
       "title": "Parada 5 [Arriba de Parada 4]",
       "text": "Dársena norte de colectivos que bordea el este de la plaza.",
-      "coords": { "x": 2, "y": 2 },
+      "coords": {
+        "x": 8,
+        "y": 8
+      },
       "media": {
         "type": "color",
         "value": "#182a36"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["vigilante_sarmiento"],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
       "exits": {
-        "down": "parada_cuatro"
-      }
+        "down": "tramo_parada_cuatro_parada_cinco_3"
+      },
+      "nodeType": "landmark"
     },
     "plaza_miserere_lateral": {
       "id": "plaza_miserere_lateral",
@@ -545,18 +685,24 @@
       "ui": "immersive",
       "title": "Lateral Plaza Miserere [Arriba 2]",
       "text": "El borde enrejado de la plaza bajo las luces tenues de sodio.",
-      "coords": { "x": 0, "y": 2 },
+      "coords": {
+        "x": 0,
+        "y": 8
+      },
       "media": {
         "type": "color",
         "value": "#112620"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["vigilante_sarmiento"],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
       "exits": {
-        "down": "parada_bus",
-        "up": "lateral_dos"
-      }
+        "down": "tramo_parada_bus_plaza_miserere_lateral_3",
+        "up": "tramo_plaza_miserere_lateral_lateral_dos_1"
+      },
+      "nodeType": "landmark"
     },
     "lateral_dos": {
       "id": "lateral_dos",
@@ -564,18 +710,24 @@
       "ui": "immersive",
       "title": "Lateral 2 Plaza Miserere [Arriba 3]",
       "text": "Continuación de la vereda lateral frente a las rejas cerradas de la plaza.",
-      "coords": { "x": 0, "y": 3 },
+      "coords": {
+        "x": 0,
+        "y": 12
+      },
       "media": {
         "type": "color",
         "value": "#152229"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "down": "plaza_miserere_lateral",
-        "up": "kiosko"
-      }
+        "down": "tramo_plaza_miserere_lateral_lateral_dos_3",
+        "up": "tramo_lateral_dos_kiosko_1"
+      },
+      "nodeType": "landmark"
     },
     "kiosko": {
       "id": "kiosko",
@@ -583,18 +735,24 @@
       "ui": "immersive",
       "title": "Kiosko 24hs [Arriba 4]",
       "text": "Un kiosco de chapa iluminado con un tubo fluorescente parpadeante en la esquina.",
-      "coords": { "x": 0, "y": 4 },
+      "coords": {
+        "x": 0,
+        "y": 16
+      },
       "media": {
         "type": "color",
         "value": "#241829"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["chorro_kiosco"],
+      "enemies": [
+        "chorro_kiosco"
+      ],
       "exits": {
-        "down": "lateral_dos",
-        "up": "parada_dos"
-      }
+        "down": "tramo_lateral_dos_kiosko_3",
+        "up": "tramo_kiosko_parada_dos_1"
+      },
+      "nodeType": "landmark"
     },
     "parada_dos": {
       "id": "parada_dos",
@@ -602,18 +760,24 @@
       "ui": "immersive",
       "title": "Parada 2 [Arriba 5]",
       "text": "Segunda parada de colectivos sobre la avenida. Refugio de chapa oxidada.",
-      "coords": { "x": 0, "y": 5 },
+      "coords": {
+        "x": 0,
+        "y": 20
+      },
       "media": {
         "type": "color",
         "value": "#18262b"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["borracho_parada"],
+      "enemies": [
+        "borracho_parada"
+      ],
       "exits": {
-        "down": "kiosko",
-        "right": "paseo_plaza_uno"
-      }
+        "down": "tramo_kiosko_parada_dos_3",
+        "right": "tramo_parada_dos_paseo_plaza_uno_1"
+      },
+      "nodeType": "landmark"
     },
     "paseo_plaza_uno": {
       "id": "paseo_plaza_uno",
@@ -621,18 +785,24 @@
       "ui": "immersive",
       "title": "Paseo Plaza 1 [Derecha de Parada 2]",
       "text": "Un corredor peatonal que bordea la plaza entre bancos de cemento y árboles oscuros.",
-      "coords": { "x": 1, "y": 5 },
+      "coords": {
+        "x": 4,
+        "y": 20
+      },
       "media": {
         "type": "color",
         "value": "#16281e"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["fisura_mauri"],
+      "enemies": [
+        "fisura_mauri"
+      ],
       "exits": {
-        "left": "parada_dos",
-        "up": "paseo_plaza_dos"
-      }
+        "left": "tramo_parada_dos_paseo_plaza_uno_3",
+        "up": "tramo_paseo_plaza_uno_paseo_plaza_dos_1"
+      },
+      "nodeType": "landmark"
     },
     "paseo_plaza_dos": {
       "id": "paseo_plaza_dos",
@@ -640,18 +810,24 @@
       "ui": "immersive",
       "title": "Paseo Plaza 2 [Arriba de Paseo 1]",
       "text": "Sendero central dentro de Plaza Miserere. Silencio denso bajo la arboleda.",
-      "coords": { "x": 1, "y": 6 },
+      "coords": {
+        "x": 4,
+        "y": 24
+      },
       "media": {
         "type": "color",
         "value": "#13231a"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "down": "paseo_plaza_uno",
-        "left": "plaza_uno"
-      }
+        "down": "tramo_paseo_plaza_uno_paseo_plaza_dos_3",
+        "left": "tramo_paseo_plaza_dos_plaza_uno_1"
+      },
+      "nodeType": "landmark"
     },
     "plaza_uno": {
       "id": "plaza_uno",
@@ -659,18 +835,24 @@
       "ui": "immersive",
       "title": "Plaza 1 [Centro Superior]",
       "text": "El corazón de Plaza Miserere entre canteros secos, farolas viejas y árboles antiguos.",
-      "coords": { "x": 0, "y": 6 },
+      "coords": {
+        "x": 0,
+        "y": 24
+      },
       "media": {
         "type": "color",
         "value": "#122922"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["vigilante_sarmiento"],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
       "exits": {
-        "right": "paseo_plaza_dos",
-        "left": "plaza_dos"
-      }
+        "right": "tramo_paseo_plaza_dos_plaza_uno_3",
+        "left": "tramo_plaza_uno_plaza_dos_1"
+      },
+      "nodeType": "landmark"
     },
     "plaza_dos": {
       "id": "plaza_dos",
@@ -678,19 +860,25 @@
       "ui": "immersive",
       "title": "Plaza 2 [Sector Noroeste]",
       "text": "Sector central oeste de la plaza. Bancos de madera rota y vegetación oscura.",
-      "coords": { "x": -1, "y": 6 },
+      "coords": {
+        "x": -4,
+        "y": 24
+      },
       "media": {
         "type": "color",
         "value": "#142c22"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "right": "plaza_uno",
-        "left": "plaza_tres",
-        "down": "plaza_cinco"
-      }
+        "right": "tramo_plaza_uno_plaza_dos_3",
+        "left": "tramo_plaza_dos_plaza_tres_1",
+        "down": "tramo_plaza_dos_plaza_cinco_1"
+      },
+      "nodeType": "landmark"
     },
     "plaza_tres": {
       "id": "plaza_tres",
@@ -698,18 +886,24 @@
       "ui": "immersive",
       "title": "Plaza 3 [Esquina Noroeste]",
       "text": "El límite noroeste de la plaza junto a las rejas cerradas de la avenida.",
-      "coords": { "x": -2, "y": 6 },
+      "coords": {
+        "x": -8,
+        "y": 24
+      },
       "media": {
         "type": "color",
         "value": "#153326"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["borracho_parada"],
+      "enemies": [
+        "borracho_parada"
+      ],
       "exits": {
-        "right": "plaza_dos",
-        "down": "plaza_cuatro"
-      }
+        "right": "tramo_plaza_dos_plaza_tres_3",
+        "down": "tramo_plaza_tres_plaza_cuatro_1"
+      },
+      "nodeType": "landmark"
     },
     "plaza_cuatro": {
       "id": "plaza_cuatro",
@@ -717,19 +911,25 @@
       "ui": "immersive",
       "title": "Plaza 4 [Área Oeste Central]",
       "text": "Centro de la arboleda oeste. Canteros antiguos y sombras alargadas.",
-      "coords": { "x": -2, "y": 5 },
+      "coords": {
+        "x": -8,
+        "y": 20
+      },
       "media": {
         "type": "color",
         "value": "#132820"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["fisura_mauri"],
+      "enemies": [
+        "fisura_mauri"
+      ],
       "exits": {
-        "up": "plaza_tres",
-        "right": "plaza_cinco",
-        "down": "plaza_seis"
-      }
+        "up": "tramo_plaza_tres_plaza_cuatro_3",
+        "right": "tramo_plaza_cuatro_plaza_cinco_1",
+        "down": "tramo_plaza_cuatro_plaza_seis_1"
+      },
+      "nodeType": "landmark"
     },
     "plaza_cinco": {
       "id": "plaza_cinco",
@@ -737,18 +937,24 @@
       "ui": "immersive",
       "title": "Plaza 5 [Interior Plaza]",
       "text": "Espacio abierto interior cerca de las pérgolas de la plaza.",
-      "coords": { "x": -1, "y": 5 },
+      "coords": {
+        "x": -4,
+        "y": 20
+      },
       "media": {
         "type": "color",
         "value": "#152e24"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["vigilante_sarmiento"],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
       "exits": {
-        "up": "plaza_dos",
-        "left": "plaza_cuatro"
-      }
+        "up": "tramo_plaza_dos_plaza_cinco_3",
+        "left": "tramo_plaza_cuatro_plaza_cinco_3"
+      },
+      "nodeType": "landmark"
     },
     "plaza_seis": {
       "id": "plaza_seis",
@@ -756,17 +962,23 @@
       "ui": "immersive",
       "title": "Plaza 6 [Suroeste de Plaza]",
       "text": "La salida suroeste hacia la vereda de la estación.",
-      "coords": { "x": -2, "y": 4 },
+      "coords": {
+        "x": -8,
+        "y": 16
+      },
       "media": {
         "type": "color",
         "value": "#11261e"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
-      "enemies": ["punguista_once"],
+      "enemies": [
+        "punguista_once"
+      ],
       "exits": {
-        "up": "plaza_cuatro"
-      }
+        "up": "tramo_plaza_cuatro_plaza_seis_3"
+      },
+      "nodeType": "landmark"
     },
     "game_over": {
       "id": "game_over",
@@ -784,6 +996,2658 @@
           "reset": true
         }
       ]
+    },
+    "tramo_entrada_subte_uno_vista_subte_1": {
+      "id": "tramo_entrada_subte_uno_vista_subte_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Entr. Subte 1 ➔ Boca de Subte [1/3]",
+      "text": "Avanzando por el corredor entre Entrada Subte 1 [Superficie - Nivel 0] y Boca de Subte [Centro].",
+      "coords": {
+        "x": -3,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#141720"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "left": "entrada_subte_uno",
+        "right": "tramo_entrada_subte_uno_vista_subte_2"
+      }
+    },
+    "tramo_entrada_subte_uno_vista_subte_2": {
+      "id": "tramo_entrada_subte_uno_vista_subte_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Entr. Subte 1 ➔ Boca de Subte [2/3]",
+      "text": "Avanzando por el corredor entre Entrada Subte 1 [Superficie - Nivel 0] y Boca de Subte [Centro].",
+      "coords": {
+        "x": -2,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#141720"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "left": "tramo_entrada_subte_uno_vista_subte_1",
+        "right": "tramo_entrada_subte_uno_vista_subte_3"
+      }
+    },
+    "tramo_entrada_subte_uno_vista_subte_3": {
+      "id": "tramo_entrada_subte_uno_vista_subte_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Entr. Subte 1 ➔ Boca de Subte [3/3]",
+      "text": "Avanzando por el corredor entre Entrada Subte 1 [Superficie - Nivel 0] y Boca de Subte [Centro].",
+      "coords": {
+        "x": -1,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#141720"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "left": "tramo_entrada_subte_uno_vista_subte_2",
+        "right": "vista_subte"
+      }
+    },
+    "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_1": {
+      "id": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Entr. -1 ➔ Túnel 1 [1/3]",
+      "text": "Avanzando por el corredor entre Entrada Subte 1 [Nivel -1] y Túnel de Entrada 1 [Nivel -1].",
+      "coords": {
+        "x": -5,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#160f24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "subte_nivel_menos_uno_entrada",
+        "left": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_2"
+      }
+    },
+    "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_2": {
+      "id": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Entr. -1 ➔ Túnel 1 [2/3]",
+      "text": "Avanzando por el corredor entre Entrada Subte 1 [Nivel -1] y Túnel de Entrada 1 [Nivel -1].",
+      "coords": {
+        "x": -6,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#160f24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_1",
+        "left": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_3"
+      }
+    },
+    "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_3": {
+      "id": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Entr. -1 ➔ Túnel 1 [3/3]",
+      "text": "Avanzando por el corredor entre Entrada Subte 1 [Nivel -1] y Túnel de Entrada 1 [Nivel -1].",
+      "coords": {
+        "x": -7,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#160f24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "tramo_subte_nivel_menos_uno_entrada_tunel_entrada_uno_2",
+        "left": "tunel_entrada_uno"
+      }
+    },
+    "tramo_tunel_entrada_uno_tunel_dos_1": {
+      "id": "tramo_tunel_entrada_uno_tunel_dos_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Túnel 1 ➔ Túnel 2 [1/3]",
+      "text": "Avanzando por el corredor entre Túnel de Entrada 1 [Nivel -1] y Túnel 2 [Nivel -1].",
+      "coords": {
+        "x": -9,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#1a0f28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "right": "tunel_entrada_uno",
+        "left": "tramo_tunel_entrada_uno_tunel_dos_2"
+      }
+    },
+    "tramo_tunel_entrada_uno_tunel_dos_2": {
+      "id": "tramo_tunel_entrada_uno_tunel_dos_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Túnel 1 ➔ Túnel 2 [2/3]",
+      "text": "Avanzando por el corredor entre Túnel de Entrada 1 [Nivel -1] y Túnel 2 [Nivel -1].",
+      "coords": {
+        "x": -10,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#1a0f28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "right": "tramo_tunel_entrada_uno_tunel_dos_1",
+        "left": "tramo_tunel_entrada_uno_tunel_dos_3"
+      }
+    },
+    "tramo_tunel_entrada_uno_tunel_dos_3": {
+      "id": "tramo_tunel_entrada_uno_tunel_dos_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Túnel 1 ➔ Túnel 2 [3/3]",
+      "text": "Avanzando por el corredor entre Túnel de Entrada 1 [Nivel -1] y Túnel 2 [Nivel -1].",
+      "coords": {
+        "x": -11,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#1a0f28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "right": "tramo_tunel_entrada_uno_tunel_dos_2",
+        "left": "tunel_dos"
+      }
+    },
+    "tramo_tunel_dos_molinete_1": {
+      "id": "tramo_tunel_dos_molinete_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Túnel 2 ➔ Molinete [1/3]",
+      "text": "Avanzando por el corredor entre Túnel 2 [Nivel -1] y Molinete [Acceso a Andenes - Nivel -1].",
+      "coords": {
+        "x": -12,
+        "y": 1
+      },
+      "media": {
+        "type": "color",
+        "value": "#1e112d"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tunel_dos",
+        "up": "tramo_tunel_dos_molinete_2"
+      }
+    },
+    "tramo_tunel_dos_molinete_2": {
+      "id": "tramo_tunel_dos_molinete_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Túnel 2 ➔ Molinete [2/3]",
+      "text": "Avanzando por el corredor entre Túnel 2 [Nivel -1] y Molinete [Acceso a Andenes - Nivel -1].",
+      "coords": {
+        "x": -12,
+        "y": 2
+      },
+      "media": {
+        "type": "color",
+        "value": "#1e112d"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tramo_tunel_dos_molinete_1",
+        "up": "tramo_tunel_dos_molinete_3"
+      }
+    },
+    "tramo_tunel_dos_molinete_3": {
+      "id": "tramo_tunel_dos_molinete_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Túnel 2 ➔ Molinete [3/3]",
+      "text": "Avanzando por el corredor entre Túnel 2 [Nivel -1] y Molinete [Acceso a Andenes - Nivel -1].",
+      "coords": {
+        "x": -12,
+        "y": 3
+      },
+      "media": {
+        "type": "color",
+        "value": "#1e112d"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tramo_tunel_dos_molinete_2",
+        "up": "molinete"
+      }
+    },
+    "tramo_molinete_subte_linea_a_1": {
+      "id": "tramo_molinete_subte_linea_a_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Línea A [1/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Vestíbulo Subte Línea A [Nivel -1].",
+      "coords": {
+        "x": -13,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "right": "molinete",
+        "left": "tramo_molinete_subte_linea_a_2"
+      }
+    },
+    "tramo_molinete_subte_linea_a_2": {
+      "id": "tramo_molinete_subte_linea_a_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Línea A [2/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Vestíbulo Subte Línea A [Nivel -1].",
+      "coords": {
+        "x": -14,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "right": "tramo_molinete_subte_linea_a_1",
+        "left": "tramo_molinete_subte_linea_a_3"
+      }
+    },
+    "tramo_molinete_subte_linea_a_3": {
+      "id": "tramo_molinete_subte_linea_a_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Línea A [3/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Vestíbulo Subte Línea A [Nivel -1].",
+      "coords": {
+        "x": -15,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "right": "tramo_molinete_subte_linea_a_2",
+        "left": "subte_linea_a"
+      }
+    },
+    "tramo_molinete_subte_linea_h_1": {
+      "id": "tramo_molinete_subte_linea_h_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Línea H [1/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Combinación Subte Línea H [Nivel -1].",
+      "coords": {
+        "x": -12,
+        "y": 5
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "down": "molinete",
+        "up": "tramo_molinete_subte_linea_h_2"
+      }
+    },
+    "tramo_molinete_subte_linea_h_2": {
+      "id": "tramo_molinete_subte_linea_h_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Línea H [2/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Combinación Subte Línea H [Nivel -1].",
+      "coords": {
+        "x": -12,
+        "y": 6
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "down": "tramo_molinete_subte_linea_h_1",
+        "up": "tramo_molinete_subte_linea_h_3"
+      }
+    },
+    "tramo_molinete_subte_linea_h_3": {
+      "id": "tramo_molinete_subte_linea_h_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Línea H [3/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Combinación Subte Línea H [Nivel -1].",
+      "coords": {
+        "x": -12,
+        "y": 7
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "down": "tramo_molinete_subte_linea_h_2",
+        "up": "subte_linea_h"
+      }
+    },
+    "tramo_molinete_subte_tren_sarmiento_1": {
+      "id": "tramo_molinete_subte_tren_sarmiento_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Sarmiento [1/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Transbordo a Tren Sarmiento [Nivel -1 - Zona Bloqueada].",
+      "coords": {
+        "x": -11,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "left": "molinete",
+        "right": "tramo_molinete_subte_tren_sarmiento_2"
+      }
+    },
+    "tramo_molinete_subte_tren_sarmiento_2": {
+      "id": "tramo_molinete_subte_tren_sarmiento_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Sarmiento [2/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Transbordo a Tren Sarmiento [Nivel -1 - Zona Bloqueada].",
+      "coords": {
+        "x": -10,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "left": "tramo_molinete_subte_tren_sarmiento_1",
+        "right": "tramo_molinete_subte_tren_sarmiento_3"
+      }
+    },
+    "tramo_molinete_subte_tren_sarmiento_3": {
+      "id": "tramo_molinete_subte_tren_sarmiento_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Tramo Molinete ➔ Sarmiento [3/3]",
+      "text": "Avanzando por el corredor entre Molinete [Acceso a Andenes - Nivel -1] y Transbordo a Tren Sarmiento [Nivel -1 - Zona Bloqueada].",
+      "coords": {
+        "x": -9,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "el_chino_boss"
+      ],
+      "exits": {
+        "left": "tramo_molinete_subte_tren_sarmiento_2",
+        "right": "subte_tren_sarmiento"
+      }
+    },
+    "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_1": {
+      "id": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Entr. Andén ➔ Andén A1 [1/3]",
+      "text": "Avanzando por el corredor entre Entrada al Andén (Línea A) [Nivel -2] y Andén Línea A 1 [Sur].",
+      "coords": {
+        "x": -17,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#061a29"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "linea_a_nivel_menos_dos_entrada",
+        "left": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_2"
+      }
+    },
+    "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_2": {
+      "id": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Entr. Andén ➔ Andén A1 [2/3]",
+      "text": "Avanzando por el corredor entre Entrada al Andén (Línea A) [Nivel -2] y Andén Línea A 1 [Sur].",
+      "coords": {
+        "x": -18,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#061a29"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_1",
+        "left": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_3"
+      }
+    },
+    "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_3": {
+      "id": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Entr. Andén ➔ Andén A1 [3/3]",
+      "text": "Avanzando por el corredor entre Entrada al Andén (Línea A) [Nivel -2] y Andén Línea A 1 [Sur].",
+      "coords": {
+        "x": -19,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#061a29"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "tramo_linea_a_nivel_menos_dos_entrada_anden_linea_a_uno_2",
+        "left": "anden_linea_a_uno"
+      }
+    },
+    "tramo_anden_linea_a_uno_anden_linea_a_dos_1": {
+      "id": "tramo_anden_linea_a_uno_anden_linea_a_dos_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A1 ➔ Andén A2 [1/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 1 [Sur] y Andén Línea A 2 [Centro-Sur].",
+      "coords": {
+        "x": -20,
+        "y": 5
+      },
+      "media": {
+        "type": "color",
+        "value": "#072033"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "down": "anden_linea_a_uno",
+        "up": "tramo_anden_linea_a_uno_anden_linea_a_dos_2"
+      }
+    },
+    "tramo_anden_linea_a_uno_anden_linea_a_dos_2": {
+      "id": "tramo_anden_linea_a_uno_anden_linea_a_dos_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A1 ➔ Andén A2 [2/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 1 [Sur] y Andén Línea A 2 [Centro-Sur].",
+      "coords": {
+        "x": -20,
+        "y": 6
+      },
+      "media": {
+        "type": "color",
+        "value": "#072033"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "down": "tramo_anden_linea_a_uno_anden_linea_a_dos_1",
+        "up": "tramo_anden_linea_a_uno_anden_linea_a_dos_3"
+      }
+    },
+    "tramo_anden_linea_a_uno_anden_linea_a_dos_3": {
+      "id": "tramo_anden_linea_a_uno_anden_linea_a_dos_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A1 ➔ Andén A2 [3/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 1 [Sur] y Andén Línea A 2 [Centro-Sur].",
+      "coords": {
+        "x": -20,
+        "y": 7
+      },
+      "media": {
+        "type": "color",
+        "value": "#072033"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "down": "tramo_anden_linea_a_uno_anden_linea_a_dos_2",
+        "up": "anden_linea_a_dos"
+      }
+    },
+    "tramo_anden_linea_a_dos_anden_linea_a_tres_1": {
+      "id": "tramo_anden_linea_a_dos_anden_linea_a_tres_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A2 ➔ Andén A3 [1/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 2 [Centro-Sur] y Andén Línea A 3 [Centro-Norte].",
+      "coords": {
+        "x": -20,
+        "y": 9
+      },
+      "media": {
+        "type": "color",
+        "value": "#09263c"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "anden_linea_a_dos",
+        "up": "tramo_anden_linea_a_dos_anden_linea_a_tres_2"
+      }
+    },
+    "tramo_anden_linea_a_dos_anden_linea_a_tres_2": {
+      "id": "tramo_anden_linea_a_dos_anden_linea_a_tres_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A2 ➔ Andén A3 [2/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 2 [Centro-Sur] y Andén Línea A 3 [Centro-Norte].",
+      "coords": {
+        "x": -20,
+        "y": 10
+      },
+      "media": {
+        "type": "color",
+        "value": "#09263c"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tramo_anden_linea_a_dos_anden_linea_a_tres_1",
+        "up": "tramo_anden_linea_a_dos_anden_linea_a_tres_3"
+      }
+    },
+    "tramo_anden_linea_a_dos_anden_linea_a_tres_3": {
+      "id": "tramo_anden_linea_a_dos_anden_linea_a_tres_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A2 ➔ Andén A3 [3/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 2 [Centro-Sur] y Andén Línea A 3 [Centro-Norte].",
+      "coords": {
+        "x": -20,
+        "y": 11
+      },
+      "media": {
+        "type": "color",
+        "value": "#09263c"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tramo_anden_linea_a_dos_anden_linea_a_tres_2",
+        "up": "anden_linea_a_tres"
+      }
+    },
+    "tramo_anden_linea_a_tres_anden_linea_a_cuatro_1": {
+      "id": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A3 ➔ Andén A4 [1/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 3 [Centro-Norte] y Andén Línea A 4 [Norte - Cabecera de Andén].",
+      "coords": {
+        "x": -20,
+        "y": 13
+      },
+      "media": {
+        "type": "color",
+        "value": "#0a2c46"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "down": "anden_linea_a_tres",
+        "up": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_2"
+      }
+    },
+    "tramo_anden_linea_a_tres_anden_linea_a_cuatro_2": {
+      "id": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A3 ➔ Andén A4 [2/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 3 [Centro-Norte] y Andén Línea A 4 [Norte - Cabecera de Andén].",
+      "coords": {
+        "x": -20,
+        "y": 14
+      },
+      "media": {
+        "type": "color",
+        "value": "#0a2c46"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "down": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_1",
+        "up": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_3"
+      }
+    },
+    "tramo_anden_linea_a_tres_anden_linea_a_cuatro_3": {
+      "id": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Tramo Andén A3 ➔ Andén A4 [3/3]",
+      "text": "Avanzando por el corredor entre Andén Línea A 3 [Centro-Norte] y Andén Línea A 4 [Norte - Cabecera de Andén].",
+      "coords": {
+        "x": -20,
+        "y": 15
+      },
+      "media": {
+        "type": "color",
+        "value": "#0a2c46"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "down": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_2",
+        "up": "anden_linea_a_cuatro"
+      }
+    },
+    "tramo_vista_subte_parada_bus_1": {
+      "id": "tramo_vista_subte_parada_bus_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Boca de Subte ➔ Parada 1 [1/3]",
+      "text": "Avanzando por el corredor entre Boca de Subte [Centro] y Parada del Bus 1 [Arriba de Subte].",
+      "coords": {
+        "x": 0,
+        "y": 1
+      },
+      "media": {
+        "type": "color",
+        "value": "#161a24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "vista_subte",
+        "up": "tramo_vista_subte_parada_bus_2"
+      }
+    },
+    "tramo_vista_subte_parada_bus_2": {
+      "id": "tramo_vista_subte_parada_bus_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Boca de Subte ➔ Parada 1 [2/3]",
+      "text": "Avanzando por el corredor entre Boca de Subte [Centro] y Parada del Bus 1 [Arriba de Subte].",
+      "coords": {
+        "x": 0,
+        "y": 2
+      },
+      "media": {
+        "type": "color",
+        "value": "#161a24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tramo_vista_subte_parada_bus_1",
+        "up": "tramo_vista_subte_parada_bus_3"
+      }
+    },
+    "tramo_vista_subte_parada_bus_3": {
+      "id": "tramo_vista_subte_parada_bus_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Boca de Subte ➔ Parada 1 [3/3]",
+      "text": "Avanzando por el corredor entre Boca de Subte [Centro] y Parada del Bus 1 [Arriba de Subte].",
+      "coords": {
+        "x": 0,
+        "y": 3
+      },
+      "media": {
+        "type": "color",
+        "value": "#161a24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tramo_vista_subte_parada_bus_2",
+        "up": "parada_bus"
+      }
+    },
+    "tramo_vista_subte_estacion_trenes_1": {
+      "id": "tramo_vista_subte_estacion_trenes_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Boca de Subte ➔ Estación [1/3]",
+      "text": "Avanzando por el corredor entre Boca de Subte [Centro] y Estación de Trenes Once [Hall Central].",
+      "coords": {
+        "x": 1,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#161a24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "left": "vista_subte",
+        "right": "tramo_vista_subte_estacion_trenes_2"
+      }
+    },
+    "tramo_vista_subte_estacion_trenes_2": {
+      "id": "tramo_vista_subte_estacion_trenes_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Boca de Subte ➔ Estación [2/3]",
+      "text": "Avanzando por el corredor entre Boca de Subte [Centro] y Estación de Trenes Once [Hall Central].",
+      "coords": {
+        "x": 2,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#161a24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "left": "tramo_vista_subte_estacion_trenes_1",
+        "right": "tramo_vista_subte_estacion_trenes_3"
+      }
+    },
+    "tramo_vista_subte_estacion_trenes_3": {
+      "id": "tramo_vista_subte_estacion_trenes_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Boca de Subte ➔ Estación [3/3]",
+      "text": "Avanzando por el corredor entre Boca de Subte [Centro] y Estación de Trenes Once [Hall Central].",
+      "coords": {
+        "x": 3,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#161a24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "left": "tramo_vista_subte_estacion_trenes_2",
+        "right": "estacion_trenes"
+      }
+    },
+    "tramo_estacion_trenes_lateral_estacion_uno_1": {
+      "id": "tramo_estacion_trenes_lateral_estacion_uno_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Estación ➔ Lat. Est. 1 [1/3]",
+      "text": "Avanzando por el corredor entre Estación de Trenes Once [Hall Central] y Lateral Estación 1 [Derecha de Estación].",
+      "coords": {
+        "x": 5,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#181d28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "left": "estacion_trenes",
+        "right": "tramo_estacion_trenes_lateral_estacion_uno_2"
+      }
+    },
+    "tramo_estacion_trenes_lateral_estacion_uno_2": {
+      "id": "tramo_estacion_trenes_lateral_estacion_uno_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Estación ➔ Lat. Est. 1 [2/3]",
+      "text": "Avanzando por el corredor entre Estación de Trenes Once [Hall Central] y Lateral Estación 1 [Derecha de Estación].",
+      "coords": {
+        "x": 6,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#181d28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "left": "tramo_estacion_trenes_lateral_estacion_uno_1",
+        "right": "tramo_estacion_trenes_lateral_estacion_uno_3"
+      }
+    },
+    "tramo_estacion_trenes_lateral_estacion_uno_3": {
+      "id": "tramo_estacion_trenes_lateral_estacion_uno_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Estación ➔ Lat. Est. 1 [3/3]",
+      "text": "Avanzando por el corredor entre Estación de Trenes Once [Hall Central] y Lateral Estación 1 [Derecha de Estación].",
+      "coords": {
+        "x": 7,
+        "y": 0
+      },
+      "media": {
+        "type": "color",
+        "value": "#181d28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "left": "tramo_estacion_trenes_lateral_estacion_uno_2",
+        "right": "lateral_estacion_uno"
+      }
+    },
+    "tramo_estacion_trenes_entrada_estacion_trenes_1": {
+      "id": "tramo_estacion_trenes_entrada_estacion_trenes_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Estación ➔ Entr. Est. [1/3]",
+      "text": "Avanzando por el corredor entre Estación de Trenes Once [Hall Central] y Entrada a Estación de Trenes [Zona Bloqueada].",
+      "coords": {
+        "x": 4,
+        "y": -1
+      },
+      "media": {
+        "type": "color",
+        "value": "#181d28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "estacion_trenes",
+        "down": "tramo_estacion_trenes_entrada_estacion_trenes_2"
+      }
+    },
+    "tramo_estacion_trenes_entrada_estacion_trenes_2": {
+      "id": "tramo_estacion_trenes_entrada_estacion_trenes_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Estación ➔ Entr. Est. [2/3]",
+      "text": "Avanzando por el corredor entre Estación de Trenes Once [Hall Central] y Entrada a Estación de Trenes [Zona Bloqueada].",
+      "coords": {
+        "x": 4,
+        "y": -2
+      },
+      "media": {
+        "type": "color",
+        "value": "#181d28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "tramo_estacion_trenes_entrada_estacion_trenes_1",
+        "down": "tramo_estacion_trenes_entrada_estacion_trenes_3"
+      }
+    },
+    "tramo_estacion_trenes_entrada_estacion_trenes_3": {
+      "id": "tramo_estacion_trenes_entrada_estacion_trenes_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Estación ➔ Entr. Est. [3/3]",
+      "text": "Avanzando por el corredor entre Estación de Trenes Once [Hall Central] y Entrada a Estación de Trenes [Zona Bloqueada].",
+      "coords": {
+        "x": 4,
+        "y": -3
+      },
+      "media": {
+        "type": "color",
+        "value": "#181d28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "tramo_estacion_trenes_entrada_estacion_trenes_2",
+        "down": "entrada_estacion_trenes"
+      }
+    },
+    "tramo_lateral_estacion_uno_alrededores_estacion_uno_1": {
+      "id": "tramo_lateral_estacion_uno_alrededores_estacion_uno_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lat. Est. 1 ➔ Alred. 1 [1/3]",
+      "text": "Avanzando por el corredor entre Lateral Estación 1 [Derecha de Estación] y Alrededores Estación 1 [Sur de Lateral].",
+      "coords": {
+        "x": 8,
+        "y": -1
+      },
+      "media": {
+        "type": "color",
+        "value": "#191e2b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "lateral_estacion_uno",
+        "down": "tramo_lateral_estacion_uno_alrededores_estacion_uno_2"
+      }
+    },
+    "tramo_lateral_estacion_uno_alrededores_estacion_uno_2": {
+      "id": "tramo_lateral_estacion_uno_alrededores_estacion_uno_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lat. Est. 1 ➔ Alred. 1 [2/3]",
+      "text": "Avanzando por el corredor entre Lateral Estación 1 [Derecha de Estación] y Alrededores Estación 1 [Sur de Lateral].",
+      "coords": {
+        "x": 8,
+        "y": -2
+      },
+      "media": {
+        "type": "color",
+        "value": "#191e2b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "tramo_lateral_estacion_uno_alrededores_estacion_uno_1",
+        "down": "tramo_lateral_estacion_uno_alrededores_estacion_uno_3"
+      }
+    },
+    "tramo_lateral_estacion_uno_alrededores_estacion_uno_3": {
+      "id": "tramo_lateral_estacion_uno_alrededores_estacion_uno_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lat. Est. 1 ➔ Alred. 1 [3/3]",
+      "text": "Avanzando por el corredor entre Lateral Estación 1 [Derecha de Estación] y Alrededores Estación 1 [Sur de Lateral].",
+      "coords": {
+        "x": 8,
+        "y": -3
+      },
+      "media": {
+        "type": "color",
+        "value": "#191e2b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "tramo_lateral_estacion_uno_alrededores_estacion_uno_2",
+        "down": "alrededores_estacion_uno"
+      }
+    },
+    "tramo_alrededores_estacion_uno_alrededores_estacion_dos_1": {
+      "id": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Alred. 1 ➔ Alred. 2 [1/3]",
+      "text": "Avanzando por el corredor entre Alrededores Estación 1 [Sur de Lateral] y Alrededores Estación 2 [Sur Este].",
+      "coords": {
+        "x": 9,
+        "y": -4
+      },
+      "media": {
+        "type": "color",
+        "value": "#1c1824"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "left": "alrededores_estacion_uno",
+        "right": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_2"
+      }
+    },
+    "tramo_alrededores_estacion_uno_alrededores_estacion_dos_2": {
+      "id": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Alred. 1 ➔ Alred. 2 [2/3]",
+      "text": "Avanzando por el corredor entre Alrededores Estación 1 [Sur de Lateral] y Alrededores Estación 2 [Sur Este].",
+      "coords": {
+        "x": 10,
+        "y": -4
+      },
+      "media": {
+        "type": "color",
+        "value": "#1c1824"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "left": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_1",
+        "right": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_3"
+      }
+    },
+    "tramo_alrededores_estacion_uno_alrededores_estacion_dos_3": {
+      "id": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Alred. 1 ➔ Alred. 2 [3/3]",
+      "text": "Avanzando por el corredor entre Alrededores Estación 1 [Sur de Lateral] y Alrededores Estación 2 [Sur Este].",
+      "coords": {
+        "x": 11,
+        "y": -4
+      },
+      "media": {
+        "type": "color",
+        "value": "#1c1824"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "left": "tramo_alrededores_estacion_uno_alrededores_estacion_dos_2",
+        "right": "alrededores_estacion_dos"
+      }
+    },
+    "tramo_alrededores_estacion_dos_alrededores_estacion_tres_1": {
+      "id": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Alred. 2 ➔ Alred. 3 [1/3]",
+      "text": "Avanzando por el corredor entre Alrededores Estación 2 [Sur Este] y Alrededores Estación 3 [Extremo Sur].",
+      "coords": {
+        "x": 12,
+        "y": -5
+      },
+      "media": {
+        "type": "color",
+        "value": "#1e1929"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "alrededores_estacion_dos",
+        "down": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_2"
+      }
+    },
+    "tramo_alrededores_estacion_dos_alrededores_estacion_tres_2": {
+      "id": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Alred. 2 ➔ Alred. 3 [2/3]",
+      "text": "Avanzando por el corredor entre Alrededores Estación 2 [Sur Este] y Alrededores Estación 3 [Extremo Sur].",
+      "coords": {
+        "x": 12,
+        "y": -6
+      },
+      "media": {
+        "type": "color",
+        "value": "#1e1929"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_1",
+        "down": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_3"
+      }
+    },
+    "tramo_alrededores_estacion_dos_alrededores_estacion_tres_3": {
+      "id": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Alred. 2 ➔ Alred. 3 [3/3]",
+      "text": "Avanzando por el corredor entre Alrededores Estación 2 [Sur Este] y Alrededores Estación 3 [Extremo Sur].",
+      "coords": {
+        "x": 12,
+        "y": -7
+      },
+      "media": {
+        "type": "color",
+        "value": "#1e1929"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "tramo_alrededores_estacion_dos_alrededores_estacion_tres_2",
+        "down": "alrededores_estacion_tres"
+      }
+    },
+    "tramo_parada_bus_plaza_miserere_lateral_1": {
+      "id": "tramo_parada_bus_plaza_miserere_lateral_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 1 ➔ Lateral 1 [1/3]",
+      "text": "Avanzando por el corredor entre Parada del Bus 1 [Arriba de Subte] y Lateral Plaza Miserere [Arriba 2].",
+      "coords": {
+        "x": 0,
+        "y": 5
+      },
+      "media": {
+        "type": "color",
+        "value": "#14202b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "down": "parada_bus",
+        "up": "tramo_parada_bus_plaza_miserere_lateral_2"
+      }
+    },
+    "tramo_parada_bus_plaza_miserere_lateral_2": {
+      "id": "tramo_parada_bus_plaza_miserere_lateral_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 1 ➔ Lateral 1 [2/3]",
+      "text": "Avanzando por el corredor entre Parada del Bus 1 [Arriba de Subte] y Lateral Plaza Miserere [Arriba 2].",
+      "coords": {
+        "x": 0,
+        "y": 6
+      },
+      "media": {
+        "type": "color",
+        "value": "#14202b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "down": "tramo_parada_bus_plaza_miserere_lateral_1",
+        "up": "tramo_parada_bus_plaza_miserere_lateral_3"
+      }
+    },
+    "tramo_parada_bus_plaza_miserere_lateral_3": {
+      "id": "tramo_parada_bus_plaza_miserere_lateral_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 1 ➔ Lateral 1 [3/3]",
+      "text": "Avanzando por el corredor entre Parada del Bus 1 [Arriba de Subte] y Lateral Plaza Miserere [Arriba 2].",
+      "coords": {
+        "x": 0,
+        "y": 7
+      },
+      "media": {
+        "type": "color",
+        "value": "#14202b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "down": "tramo_parada_bus_plaza_miserere_lateral_2",
+        "up": "plaza_miserere_lateral"
+      }
+    },
+    "tramo_parada_bus_parada_tres_1": {
+      "id": "tramo_parada_bus_parada_tres_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 1 ➔ Parada 3 [1/3]",
+      "text": "Avanzando por el corredor entre Parada del Bus 1 [Arriba de Subte] y Parada 3 [Derecha de Parada 1].",
+      "coords": {
+        "x": 1,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#14202b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "left": "parada_bus",
+        "right": "tramo_parada_bus_parada_tres_2"
+      }
+    },
+    "tramo_parada_bus_parada_tres_2": {
+      "id": "tramo_parada_bus_parada_tres_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 1 ➔ Parada 3 [2/3]",
+      "text": "Avanzando por el corredor entre Parada del Bus 1 [Arriba de Subte] y Parada 3 [Derecha de Parada 1].",
+      "coords": {
+        "x": 2,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#14202b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "left": "tramo_parada_bus_parada_tres_1",
+        "right": "tramo_parada_bus_parada_tres_3"
+      }
+    },
+    "tramo_parada_bus_parada_tres_3": {
+      "id": "tramo_parada_bus_parada_tres_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 1 ➔ Parada 3 [3/3]",
+      "text": "Avanzando por el corredor entre Parada del Bus 1 [Arriba de Subte] y Parada 3 [Derecha de Parada 1].",
+      "coords": {
+        "x": 3,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#14202b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "left": "tramo_parada_bus_parada_tres_2",
+        "right": "parada_tres"
+      }
+    },
+    "tramo_parada_tres_parada_cuatro_1": {
+      "id": "tramo_parada_tres_parada_cuatro_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 3 ➔ Parada 4 [1/3]",
+      "text": "Avanzando por el corredor entre Parada 3 [Derecha de Parada 1] y Parada 4 [Extremo Este de Dársenas].",
+      "coords": {
+        "x": 5,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#152430"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "left": "parada_tres",
+        "right": "tramo_parada_tres_parada_cuatro_2"
+      }
+    },
+    "tramo_parada_tres_parada_cuatro_2": {
+      "id": "tramo_parada_tres_parada_cuatro_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 3 ➔ Parada 4 [2/3]",
+      "text": "Avanzando por el corredor entre Parada 3 [Derecha de Parada 1] y Parada 4 [Extremo Este de Dársenas].",
+      "coords": {
+        "x": 6,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#152430"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "left": "tramo_parada_tres_parada_cuatro_1",
+        "right": "tramo_parada_tres_parada_cuatro_3"
+      }
+    },
+    "tramo_parada_tres_parada_cuatro_3": {
+      "id": "tramo_parada_tres_parada_cuatro_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 3 ➔ Parada 4 [3/3]",
+      "text": "Avanzando por el corredor entre Parada 3 [Derecha de Parada 1] y Parada 4 [Extremo Este de Dársenas].",
+      "coords": {
+        "x": 7,
+        "y": 4
+      },
+      "media": {
+        "type": "color",
+        "value": "#152430"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "left": "tramo_parada_tres_parada_cuatro_2",
+        "right": "parada_cuatro"
+      }
+    },
+    "tramo_parada_cuatro_parada_cinco_1": {
+      "id": "tramo_parada_cuatro_parada_cinco_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 4 ➔ Parada 5 [1/3]",
+      "text": "Avanzando por el corredor entre Parada 4 [Extremo Este de Dársenas] y Parada 5 [Arriba de Parada 4].",
+      "coords": {
+        "x": 8,
+        "y": 5
+      },
+      "media": {
+        "type": "color",
+        "value": "#162733"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "down": "parada_cuatro",
+        "up": "tramo_parada_cuatro_parada_cinco_2"
+      }
+    },
+    "tramo_parada_cuatro_parada_cinco_2": {
+      "id": "tramo_parada_cuatro_parada_cinco_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 4 ➔ Parada 5 [2/3]",
+      "text": "Avanzando por el corredor entre Parada 4 [Extremo Este de Dársenas] y Parada 5 [Arriba de Parada 4].",
+      "coords": {
+        "x": 8,
+        "y": 6
+      },
+      "media": {
+        "type": "color",
+        "value": "#162733"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "down": "tramo_parada_cuatro_parada_cinco_1",
+        "up": "tramo_parada_cuatro_parada_cinco_3"
+      }
+    },
+    "tramo_parada_cuatro_parada_cinco_3": {
+      "id": "tramo_parada_cuatro_parada_cinco_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 4 ➔ Parada 5 [3/3]",
+      "text": "Avanzando por el corredor entre Parada 4 [Extremo Este de Dársenas] y Parada 5 [Arriba de Parada 4].",
+      "coords": {
+        "x": 8,
+        "y": 7
+      },
+      "media": {
+        "type": "color",
+        "value": "#162733"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "down": "tramo_parada_cuatro_parada_cinco_2",
+        "up": "parada_cinco"
+      }
+    },
+    "tramo_plaza_miserere_lateral_lateral_dos_1": {
+      "id": "tramo_plaza_miserere_lateral_lateral_dos_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lateral 1 ➔ Lateral 2 [1/3]",
+      "text": "Avanzando por el corredor entre Lateral Plaza Miserere [Arriba 2] y Lateral 2 Plaza Miserere [Arriba 3].",
+      "coords": {
+        "x": 0,
+        "y": 9
+      },
+      "media": {
+        "type": "color",
+        "value": "#112620"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
+      "exits": {
+        "down": "plaza_miserere_lateral",
+        "up": "tramo_plaza_miserere_lateral_lateral_dos_2"
+      }
+    },
+    "tramo_plaza_miserere_lateral_lateral_dos_2": {
+      "id": "tramo_plaza_miserere_lateral_lateral_dos_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lateral 1 ➔ Lateral 2 [2/3]",
+      "text": "Avanzando por el corredor entre Lateral Plaza Miserere [Arriba 2] y Lateral 2 Plaza Miserere [Arriba 3].",
+      "coords": {
+        "x": 0,
+        "y": 10
+      },
+      "media": {
+        "type": "color",
+        "value": "#112620"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
+      "exits": {
+        "down": "tramo_plaza_miserere_lateral_lateral_dos_1",
+        "up": "tramo_plaza_miserere_lateral_lateral_dos_3"
+      }
+    },
+    "tramo_plaza_miserere_lateral_lateral_dos_3": {
+      "id": "tramo_plaza_miserere_lateral_lateral_dos_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lateral 1 ➔ Lateral 2 [3/3]",
+      "text": "Avanzando por el corredor entre Lateral Plaza Miserere [Arriba 2] y Lateral 2 Plaza Miserere [Arriba 3].",
+      "coords": {
+        "x": 0,
+        "y": 11
+      },
+      "media": {
+        "type": "color",
+        "value": "#112620"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
+      "exits": {
+        "down": "tramo_plaza_miserere_lateral_lateral_dos_2",
+        "up": "lateral_dos"
+      }
+    },
+    "tramo_lateral_dos_kiosko_1": {
+      "id": "tramo_lateral_dos_kiosko_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lateral 2 ➔ Kiosko [1/3]",
+      "text": "Avanzando por el corredor entre Lateral 2 Plaza Miserere [Arriba 3] y Kiosko 24hs [Arriba 4].",
+      "coords": {
+        "x": 0,
+        "y": 13
+      },
+      "media": {
+        "type": "color",
+        "value": "#152229"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "down": "lateral_dos",
+        "up": "tramo_lateral_dos_kiosko_2"
+      }
+    },
+    "tramo_lateral_dos_kiosko_2": {
+      "id": "tramo_lateral_dos_kiosko_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lateral 2 ➔ Kiosko [2/3]",
+      "text": "Avanzando por el corredor entre Lateral 2 Plaza Miserere [Arriba 3] y Kiosko 24hs [Arriba 4].",
+      "coords": {
+        "x": 0,
+        "y": 14
+      },
+      "media": {
+        "type": "color",
+        "value": "#152229"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "down": "tramo_lateral_dos_kiosko_1",
+        "up": "tramo_lateral_dos_kiosko_3"
+      }
+    },
+    "tramo_lateral_dos_kiosko_3": {
+      "id": "tramo_lateral_dos_kiosko_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Lateral 2 ➔ Kiosko [3/3]",
+      "text": "Avanzando por el corredor entre Lateral 2 Plaza Miserere [Arriba 3] y Kiosko 24hs [Arriba 4].",
+      "coords": {
+        "x": 0,
+        "y": 15
+      },
+      "media": {
+        "type": "color",
+        "value": "#152229"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "down": "tramo_lateral_dos_kiosko_2",
+        "up": "kiosko"
+      }
+    },
+    "tramo_kiosko_parada_dos_1": {
+      "id": "tramo_kiosko_parada_dos_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Kiosko ➔ Parada 2 [1/3]",
+      "text": "Avanzando por el corredor entre Kiosko 24hs [Arriba 4] y Parada 2 [Arriba 5].",
+      "coords": {
+        "x": 0,
+        "y": 17
+      },
+      "media": {
+        "type": "color",
+        "value": "#241829"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "down": "kiosko",
+        "up": "tramo_kiosko_parada_dos_2"
+      }
+    },
+    "tramo_kiosko_parada_dos_2": {
+      "id": "tramo_kiosko_parada_dos_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Kiosko ➔ Parada 2 [2/3]",
+      "text": "Avanzando por el corredor entre Kiosko 24hs [Arriba 4] y Parada 2 [Arriba 5].",
+      "coords": {
+        "x": 0,
+        "y": 18
+      },
+      "media": {
+        "type": "color",
+        "value": "#241829"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "down": "tramo_kiosko_parada_dos_1",
+        "up": "tramo_kiosko_parada_dos_3"
+      }
+    },
+    "tramo_kiosko_parada_dos_3": {
+      "id": "tramo_kiosko_parada_dos_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Kiosko ➔ Parada 2 [3/3]",
+      "text": "Avanzando por el corredor entre Kiosko 24hs [Arriba 4] y Parada 2 [Arriba 5].",
+      "coords": {
+        "x": 0,
+        "y": 19
+      },
+      "media": {
+        "type": "color",
+        "value": "#241829"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "down": "tramo_kiosko_parada_dos_2",
+        "up": "parada_dos"
+      }
+    },
+    "tramo_parada_dos_paseo_plaza_uno_1": {
+      "id": "tramo_parada_dos_paseo_plaza_uno_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 2 ➔ Paseo 1 [1/3]",
+      "text": "Avanzando por el corredor entre Parada 2 [Arriba 5] y Paseo Plaza 1 [Derecha de Parada 2].",
+      "coords": {
+        "x": 1,
+        "y": 20
+      },
+      "media": {
+        "type": "color",
+        "value": "#18262b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "left": "parada_dos",
+        "right": "tramo_parada_dos_paseo_plaza_uno_2"
+      }
+    },
+    "tramo_parada_dos_paseo_plaza_uno_2": {
+      "id": "tramo_parada_dos_paseo_plaza_uno_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 2 ➔ Paseo 1 [2/3]",
+      "text": "Avanzando por el corredor entre Parada 2 [Arriba 5] y Paseo Plaza 1 [Derecha de Parada 2].",
+      "coords": {
+        "x": 2,
+        "y": 20
+      },
+      "media": {
+        "type": "color",
+        "value": "#18262b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "left": "tramo_parada_dos_paseo_plaza_uno_1",
+        "right": "tramo_parada_dos_paseo_plaza_uno_3"
+      }
+    },
+    "tramo_parada_dos_paseo_plaza_uno_3": {
+      "id": "tramo_parada_dos_paseo_plaza_uno_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Parada 2 ➔ Paseo 1 [3/3]",
+      "text": "Avanzando por el corredor entre Parada 2 [Arriba 5] y Paseo Plaza 1 [Derecha de Parada 2].",
+      "coords": {
+        "x": 3,
+        "y": 20
+      },
+      "media": {
+        "type": "color",
+        "value": "#18262b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "left": "tramo_parada_dos_paseo_plaza_uno_2",
+        "right": "paseo_plaza_uno"
+      }
+    },
+    "tramo_paseo_plaza_uno_paseo_plaza_dos_1": {
+      "id": "tramo_paseo_plaza_uno_paseo_plaza_dos_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Paseo 1 ➔ Paseo 2 [1/3]",
+      "text": "Avanzando por el corredor entre Paseo Plaza 1 [Derecha de Parada 2] y Paseo Plaza 2 [Arriba de Paseo 1].",
+      "coords": {
+        "x": 4,
+        "y": 21
+      },
+      "media": {
+        "type": "color",
+        "value": "#16281e"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "paseo_plaza_uno",
+        "up": "tramo_paseo_plaza_uno_paseo_plaza_dos_2"
+      }
+    },
+    "tramo_paseo_plaza_uno_paseo_plaza_dos_2": {
+      "id": "tramo_paseo_plaza_uno_paseo_plaza_dos_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Paseo 1 ➔ Paseo 2 [2/3]",
+      "text": "Avanzando por el corredor entre Paseo Plaza 1 [Derecha de Parada 2] y Paseo Plaza 2 [Arriba de Paseo 1].",
+      "coords": {
+        "x": 4,
+        "y": 22
+      },
+      "media": {
+        "type": "color",
+        "value": "#16281e"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tramo_paseo_plaza_uno_paseo_plaza_dos_1",
+        "up": "tramo_paseo_plaza_uno_paseo_plaza_dos_3"
+      }
+    },
+    "tramo_paseo_plaza_uno_paseo_plaza_dos_3": {
+      "id": "tramo_paseo_plaza_uno_paseo_plaza_dos_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Paseo 1 ➔ Paseo 2 [3/3]",
+      "text": "Avanzando por el corredor entre Paseo Plaza 1 [Derecha de Parada 2] y Paseo Plaza 2 [Arriba de Paseo 1].",
+      "coords": {
+        "x": 4,
+        "y": 23
+      },
+      "media": {
+        "type": "color",
+        "value": "#16281e"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "down": "tramo_paseo_plaza_uno_paseo_plaza_dos_2",
+        "up": "paseo_plaza_dos"
+      }
+    },
+    "tramo_paseo_plaza_dos_plaza_uno_1": {
+      "id": "tramo_paseo_plaza_dos_plaza_uno_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Paseo 2 ➔ Plaza 1 [1/3]",
+      "text": "Avanzando por el corredor entre Paseo Plaza 2 [Arriba de Paseo 1] y Plaza 1 [Centro Superior].",
+      "coords": {
+        "x": 3,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#13231a"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "paseo_plaza_dos",
+        "left": "tramo_paseo_plaza_dos_plaza_uno_2"
+      }
+    },
+    "tramo_paseo_plaza_dos_plaza_uno_2": {
+      "id": "tramo_paseo_plaza_dos_plaza_uno_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Paseo 2 ➔ Plaza 1 [2/3]",
+      "text": "Avanzando por el corredor entre Paseo Plaza 2 [Arriba de Paseo 1] y Plaza 1 [Centro Superior].",
+      "coords": {
+        "x": 2,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#13231a"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "tramo_paseo_plaza_dos_plaza_uno_1",
+        "left": "tramo_paseo_plaza_dos_plaza_uno_3"
+      }
+    },
+    "tramo_paseo_plaza_dos_plaza_uno_3": {
+      "id": "tramo_paseo_plaza_dos_plaza_uno_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Paseo 2 ➔ Plaza 1 [3/3]",
+      "text": "Avanzando por el corredor entre Paseo Plaza 2 [Arriba de Paseo 1] y Plaza 1 [Centro Superior].",
+      "coords": {
+        "x": 1,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#13231a"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "tramo_paseo_plaza_dos_plaza_uno_2",
+        "left": "plaza_uno"
+      }
+    },
+    "tramo_plaza_uno_plaza_dos_1": {
+      "id": "tramo_plaza_uno_plaza_dos_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 1 ➔ Plaza 2 [1/3]",
+      "text": "Avanzando por el corredor entre Plaza 1 [Centro Superior] y Plaza 2 [Sector Noroeste].",
+      "coords": {
+        "x": -1,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#122922"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
+      "exits": {
+        "right": "plaza_uno",
+        "left": "tramo_plaza_uno_plaza_dos_2"
+      }
+    },
+    "tramo_plaza_uno_plaza_dos_2": {
+      "id": "tramo_plaza_uno_plaza_dos_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 1 ➔ Plaza 2 [2/3]",
+      "text": "Avanzando por el corredor entre Plaza 1 [Centro Superior] y Plaza 2 [Sector Noroeste].",
+      "coords": {
+        "x": -2,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#122922"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
+      "exits": {
+        "right": "tramo_plaza_uno_plaza_dos_1",
+        "left": "tramo_plaza_uno_plaza_dos_3"
+      }
+    },
+    "tramo_plaza_uno_plaza_dos_3": {
+      "id": "tramo_plaza_uno_plaza_dos_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 1 ➔ Plaza 2 [3/3]",
+      "text": "Avanzando por el corredor entre Plaza 1 [Centro Superior] y Plaza 2 [Sector Noroeste].",
+      "coords": {
+        "x": -3,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#122922"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
+      "exits": {
+        "right": "tramo_plaza_uno_plaza_dos_2",
+        "left": "plaza_dos"
+      }
+    },
+    "tramo_plaza_dos_plaza_tres_1": {
+      "id": "tramo_plaza_dos_plaza_tres_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 2 ➔ Plaza 3 [1/3]",
+      "text": "Avanzando por el corredor entre Plaza 2 [Sector Noroeste] y Plaza 3 [Esquina Noroeste].",
+      "coords": {
+        "x": -5,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#142c22"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "plaza_dos",
+        "left": "tramo_plaza_dos_plaza_tres_2"
+      }
+    },
+    "tramo_plaza_dos_plaza_tres_2": {
+      "id": "tramo_plaza_dos_plaza_tres_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 2 ➔ Plaza 3 [2/3]",
+      "text": "Avanzando por el corredor entre Plaza 2 [Sector Noroeste] y Plaza 3 [Esquina Noroeste].",
+      "coords": {
+        "x": -6,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#142c22"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "tramo_plaza_dos_plaza_tres_1",
+        "left": "tramo_plaza_dos_plaza_tres_3"
+      }
+    },
+    "tramo_plaza_dos_plaza_tres_3": {
+      "id": "tramo_plaza_dos_plaza_tres_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 2 ➔ Plaza 3 [3/3]",
+      "text": "Avanzando por el corredor entre Plaza 2 [Sector Noroeste] y Plaza 3 [Esquina Noroeste].",
+      "coords": {
+        "x": -7,
+        "y": 24
+      },
+      "media": {
+        "type": "color",
+        "value": "#142c22"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "right": "tramo_plaza_dos_plaza_tres_2",
+        "left": "plaza_tres"
+      }
+    },
+    "tramo_plaza_dos_plaza_cinco_1": {
+      "id": "tramo_plaza_dos_plaza_cinco_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 2 ➔ Plaza 5 [1/3]",
+      "text": "Avanzando por el corredor entre Plaza 2 [Sector Noroeste] y Plaza 5 [Interior Plaza].",
+      "coords": {
+        "x": -4,
+        "y": 23
+      },
+      "media": {
+        "type": "color",
+        "value": "#142c22"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "plaza_dos",
+        "down": "tramo_plaza_dos_plaza_cinco_2"
+      }
+    },
+    "tramo_plaza_dos_plaza_cinco_2": {
+      "id": "tramo_plaza_dos_plaza_cinco_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 2 ➔ Plaza 5 [2/3]",
+      "text": "Avanzando por el corredor entre Plaza 2 [Sector Noroeste] y Plaza 5 [Interior Plaza].",
+      "coords": {
+        "x": -4,
+        "y": 22
+      },
+      "media": {
+        "type": "color",
+        "value": "#142c22"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "tramo_plaza_dos_plaza_cinco_1",
+        "down": "tramo_plaza_dos_plaza_cinco_3"
+      }
+    },
+    "tramo_plaza_dos_plaza_cinco_3": {
+      "id": "tramo_plaza_dos_plaza_cinco_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 2 ➔ Plaza 5 [3/3]",
+      "text": "Avanzando por el corredor entre Plaza 2 [Sector Noroeste] y Plaza 5 [Interior Plaza].",
+      "coords": {
+        "x": -4,
+        "y": 21
+      },
+      "media": {
+        "type": "color",
+        "value": "#142c22"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "tramo_plaza_dos_plaza_cinco_2",
+        "down": "plaza_cinco"
+      }
+    },
+    "tramo_plaza_tres_plaza_cuatro_1": {
+      "id": "tramo_plaza_tres_plaza_cuatro_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 3 ➔ Plaza 4 [1/3]",
+      "text": "Avanzando por el corredor entre Plaza 3 [Esquina Noroeste] y Plaza 4 [Área Oeste Central].",
+      "coords": {
+        "x": -8,
+        "y": 23
+      },
+      "media": {
+        "type": "color",
+        "value": "#153326"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "up": "plaza_tres",
+        "down": "tramo_plaza_tres_plaza_cuatro_2"
+      }
+    },
+    "tramo_plaza_tres_plaza_cuatro_2": {
+      "id": "tramo_plaza_tres_plaza_cuatro_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 3 ➔ Plaza 4 [2/3]",
+      "text": "Avanzando por el corredor entre Plaza 3 [Esquina Noroeste] y Plaza 4 [Área Oeste Central].",
+      "coords": {
+        "x": -8,
+        "y": 22
+      },
+      "media": {
+        "type": "color",
+        "value": "#153326"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "up": "tramo_plaza_tres_plaza_cuatro_1",
+        "down": "tramo_plaza_tres_plaza_cuatro_3"
+      }
+    },
+    "tramo_plaza_tres_plaza_cuatro_3": {
+      "id": "tramo_plaza_tres_plaza_cuatro_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 3 ➔ Plaza 4 [3/3]",
+      "text": "Avanzando por el corredor entre Plaza 3 [Esquina Noroeste] y Plaza 4 [Área Oeste Central].",
+      "coords": {
+        "x": -8,
+        "y": 21
+      },
+      "media": {
+        "type": "color",
+        "value": "#153326"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "up": "tramo_plaza_tres_plaza_cuatro_2",
+        "down": "plaza_cuatro"
+      }
+    },
+    "tramo_plaza_cuatro_plaza_cinco_1": {
+      "id": "tramo_plaza_cuatro_plaza_cinco_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 4 ➔ Plaza 5 [1/3]",
+      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 5 [Interior Plaza].",
+      "coords": {
+        "x": -7,
+        "y": 20
+      },
+      "media": {
+        "type": "color",
+        "value": "#132820"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "left": "plaza_cuatro",
+        "right": "tramo_plaza_cuatro_plaza_cinco_2"
+      }
+    },
+    "tramo_plaza_cuatro_plaza_cinco_2": {
+      "id": "tramo_plaza_cuatro_plaza_cinco_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 4 ➔ Plaza 5 [2/3]",
+      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 5 [Interior Plaza].",
+      "coords": {
+        "x": -6,
+        "y": 20
+      },
+      "media": {
+        "type": "color",
+        "value": "#132820"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "left": "tramo_plaza_cuatro_plaza_cinco_1",
+        "right": "tramo_plaza_cuatro_plaza_cinco_3"
+      }
+    },
+    "tramo_plaza_cuatro_plaza_cinco_3": {
+      "id": "tramo_plaza_cuatro_plaza_cinco_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 4 ➔ Plaza 5 [3/3]",
+      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 5 [Interior Plaza].",
+      "coords": {
+        "x": -5,
+        "y": 20
+      },
+      "media": {
+        "type": "color",
+        "value": "#132820"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "left": "tramo_plaza_cuatro_plaza_cinco_2",
+        "right": "plaza_cinco"
+      }
+    },
+    "tramo_plaza_cuatro_plaza_seis_1": {
+      "id": "tramo_plaza_cuatro_plaza_seis_1",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 4 ➔ Plaza 6 [1/3]",
+      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 6 [Suroeste de Plaza].",
+      "coords": {
+        "x": -8,
+        "y": 19
+      },
+      "media": {
+        "type": "color",
+        "value": "#132820"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "up": "plaza_cuatro",
+        "down": "tramo_plaza_cuatro_plaza_seis_2"
+      }
+    },
+    "tramo_plaza_cuatro_plaza_seis_2": {
+      "id": "tramo_plaza_cuatro_plaza_seis_2",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 4 ➔ Plaza 6 [2/3]",
+      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 6 [Suroeste de Plaza].",
+      "coords": {
+        "x": -8,
+        "y": 18
+      },
+      "media": {
+        "type": "color",
+        "value": "#132820"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "up": "tramo_plaza_cuatro_plaza_seis_1",
+        "down": "tramo_plaza_cuatro_plaza_seis_3"
+      }
+    },
+    "tramo_plaza_cuatro_plaza_seis_3": {
+      "id": "tramo_plaza_cuatro_plaza_seis_3",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Tramo Plaza 4 ➔ Plaza 6 [3/3]",
+      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 6 [Suroeste de Plaza].",
+      "coords": {
+        "x": -8,
+        "y": 17
+      },
+      "media": {
+        "type": "color",
+        "value": "#132820"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "fisura_mauri"
+      ],
+      "exits": {
+        "up": "tramo_plaza_cuatro_plaza_seis_2",
+        "down": "plaza_seis"
+      }
     }
   }
 }

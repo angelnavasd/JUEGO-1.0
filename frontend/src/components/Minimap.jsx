@@ -3,69 +3,91 @@ import gameData from '../data/gameData.json';
 
 const allScenes = Object.values(gameData.scenes).filter((s) => s.coords);
 
-const VIEW_SIZE = 240; // 240px x 240px de visor cuadrado
-const CELL_SIZE = 38;  // 38px cada nodo
-const GAP = 18;        // 18px de separación más espaciosa y clara
-const STEP = CELL_SIZE + GAP; // 56px por unidad de coordenada
+const VIEW_SIZE = 240;  // 240px x 240px de visor cuadrado
+const STEP = 22;        // 22px por paso en la cuadrícula expandida
+const MACRO_SIZE = 26;  // 26px para Macro-Nodos (Landmarks)
+const MICRO_SIZE = 10;  // 10px para Micro-Nodos (Steps)
 
-const ZOOM_LEVELS = [0.6, 0.8, 1.0, 1.25, 1.5];
+const ZOOM_LEVELS = [0.5, 0.75, 1.0, 1.25, 1.5, 2.0];
 
-// Función para obtener el color según la zona y piso del mapa
-function getZoneStyles(sceneId, isCurrent) {
+// Función para obtener el color según la zona y tipo de nodo
+function getZoneStyles(sceneId, isCurrent, nodeType) {
   if (isCurrent) {
-    return 'bg-emerald-950 border-emerald-400 shadow-[0_0_18px_rgba(52,211,153,0.95)] z-30 text-white font-extrabold scale-105';
+    return 'bg-emerald-950 border-emerald-400 shadow-[0_0_18px_rgba(52,211,153,0.95)] z-30 text-white font-extrabold scale-110';
   }
 
   const sceneObj = gameData.scenes[sceneId];
+  const isStep = nodeType === 'step';
 
-  // 1. Zona Andenes y Vías Línea A (Nivel -2): Azul Claro / Celeste Subte
-  if (sceneObj?.floor === -2 || sceneId.startsWith('anden_linea_a_') || sceneId.startsWith('linea_a_nivel_')) {
-    return 'bg-[#0c2b3d] border-[#38bdf8] text-[#bae6fd] hover:border-[#7dd3fc] hover:bg-[#113950] z-10';
-  }
-
-  // 2. Zona Subterránea (Nivel -1): Línea A (Azul Claro), Línea H (Amarilla), Sarmiento (Gris), Túneles (Púrpura)
-  if (sceneId === 'subte_linea_a') {
-    return 'bg-[#0c2b3d] border-[#38bdf8] text-[#bae6fd] hover:border-[#7dd3fc] hover:bg-[#113950] z-10';
-  }
-  if (sceneId === 'subte_linea_h') {
-    return 'bg-[#2e260a] border-[#eab308] text-[#fef08a] hover:border-[#fde047] hover:bg-[#3d330e] z-10';
-  }
-  if (sceneId === 'subte_tren_sarmiento') {
-    return 'bg-[#27272a] border-[#a1a1aa] text-[#f4f4f5] hover:border-[#d4d4d8] hover:bg-[#3f3f46] z-10';
+  // 1. Andenes y Vías Línea A (Nivel -2)
+  if (
+    sceneObj?.floor === -2 ||
+    sceneId.includes('linea_a_') ||
+    sceneId.includes('anden_linea_a')
+  ) {
+    return isStep
+      ? 'bg-[#082030] border-[#38bdf8]/60 hover:border-[#38bdf8] z-10'
+      : 'bg-[#0c2b3d] border-[#38bdf8] text-[#bae6fd] hover:border-[#7dd3fc] hover:bg-[#113950] z-20';
   }
 
-  if (sceneObj?.floor === -1 || sceneId.startsWith('subte_') || sceneId.startsWith('tunel_') || sceneId === 'molinete') {
-    return 'bg-[#260e33] border-[#a855f7] text-[#e9d5ff] hover:border-[#c084fc] hover:bg-[#38144b] z-10';
+  // 2. Línea H (Amarillo)
+  if (sceneId.includes('linea_h')) {
+    return isStep
+      ? 'bg-[#201d08] border-[#eab308]/60 hover:border-[#eab308] z-10'
+      : 'bg-[#2e260a] border-[#eab308] text-[#fef08a] hover:border-[#fde047] hover:bg-[#3d330e] z-20';
   }
 
-  // 2. Zona Celeste / Cyan: Lateral Estación 1, Entrada Estación y Alrededores 1, 2, 3
-  const isCyanStationZone = [
-    'lateral_estacion_uno',
-    'entrada_estacion_trenes',
-    'alrededores_estacion_uno',
-    'alrededores_estacion_dos',
-    'alrededores_estacion_tres',
-  ].includes(sceneId);
-  if (isCyanStationZone) {
-    return 'bg-[#062630] border-[#06b6d4] text-[#a5f3fc] hover:border-[#22d3ee] hover:bg-[#0c3846] z-10';
+  // 3. Tren Sarmiento (Gris)
+  if (sceneId.includes('sarmiento')) {
+    return isStep
+      ? 'bg-[#18181b] border-[#a1a1aa]/60 hover:border-[#a1a1aa] z-10'
+      : 'bg-[#27272a] border-[#a1a1aa] text-[#f4f4f5] hover:border-[#d4d4d8] hover:bg-[#3f3f46] z-20';
   }
 
-  // 3. Zona Amarilla Suave: Parada 3, 4 y 5
-  const isYellowBusZone = ['parada_tres', 'parada_cuatro', 'parada_cinco'].includes(sceneId);
-  if (isYellowBusZone) {
-    return 'bg-[#2a290d] border-[#eab308] text-[#fef08a] hover:border-[#fde047] hover:bg-[#383612] z-10';
+  // 4. Vestíbulo Subte / Túneles (Nivel -1 Púrpura)
+  if (
+    sceneObj?.floor === -1 ||
+    sceneId.includes('subte_') ||
+    sceneId.includes('tunel_') ||
+    sceneId.includes('molinete')
+  ) {
+    return isStep
+      ? 'bg-[#1c0a26] border-[#a855f7]/60 hover:border-[#a855f7] z-10'
+      : 'bg-[#260e33] border-[#a855f7] text-[#e9d5ff] hover:border-[#c084fc] hover:bg-[#38144b] z-20';
   }
 
-  // 4. Zona Naranja / Cobre: Paseos y Plazas 1 a 6
-  const isPlazaZone =
-    (sceneId.startsWith('plaza_') || sceneId.startsWith('paseo_')) &&
-    sceneId !== 'plaza_miserere_lateral';
-  if (isPlazaZone) {
-    return 'bg-[#331707] border-[#ea580c] text-[#fdba74] hover:border-[#fb923c] hover:bg-[#431f0a] z-10';
+  // 5. Estación de Trenes y Alrededores (Celeste / Cyan)
+  if (sceneId.includes('estacion') || sceneId.includes('alrededores')) {
+    return isStep
+      ? 'bg-[#041c24] border-[#06b6d4]/60 hover:border-[#06b6d4] z-10'
+      : 'bg-[#062630] border-[#06b6d4] text-[#a5f3fc] hover:border-[#22d3ee] hover:bg-[#0c3846] z-20';
   }
 
-  // 5. Zona Azulada: Subte, vereda lateral hasta Parada 2 y Hall de Estación
-  return 'bg-[#0b1c33] border-[#2563eb] text-[#93c5fd] hover:border-[#60a5fa] hover:bg-[#102747] z-10';
+  // 6. Dársenas Este (Paradas 3, 4 y 5 - Amarillo)
+  if (
+    sceneId.includes('parada_tres') ||
+    sceneId.includes('parada_cuatro') ||
+    sceneId.includes('parada_cinco')
+  ) {
+    return isStep
+      ? 'bg-[#1f1e0a] border-[#eab308]/60 hover:border-[#eab308] z-10'
+      : 'bg-[#2a290d] border-[#eab308] text-[#fef08a] hover:border-[#fde047] hover:bg-[#383612] z-20';
+  }
+
+  // 7. Plaza Once & Paseos (Naranja / Cobre)
+  if (
+    (sceneId.includes('plaza_') || sceneId.includes('paseo_')) &&
+    !sceneId.includes('plaza_miserere_lateral')
+  ) {
+    return isStep
+      ? 'bg-[#241005] border-[#ea580c]/60 hover:border-[#ea580c] z-10'
+      : 'bg-[#331707] border-[#ea580c] text-[#fdba74] hover:border-[#fb923c] hover:bg-[#431f0a] z-20';
+  }
+
+  // 8. Vía Pública / Subte Superficie / Paradas 1 y 2 (Azul)
+  return isStep
+    ? 'bg-[#081526] border-[#2563eb]/60 hover:border-[#2563eb] z-10'
+    : 'bg-[#0b1c33] border-[#2563eb] text-[#93c5fd] hover:border-[#60a5fa] hover:bg-[#102747] z-20';
 }
 
 function MinimapComponent({ currentSceneId, onNavigate }) {
@@ -77,12 +99,12 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
   const currentFloor = currentScene?.floor ?? 0;
   const playerPos = currentScene?.coords || { x: 0, y: 0 };
 
-  // Filtrar ÚNICAMENTE las escenas que pertenecen al piso actual (Nivel 0 o Nivel -1)
+  // Filtrar ÚNICAMENTE las escenas del piso actual (0, -1 o -2)
   const floorScenes = useMemo(() => {
     return allScenes.filter((s) => (s.floor ?? 0) === currentFloor);
   }, [currentFloor]);
 
-  // Calcular las líneas de conexión (pasillos transitables) del piso actual
+  // Calcular las líneas de conexión entre escenas del piso actual
   const connections = useMemo(() => {
     const lines = [];
     const processedPairs = new Set();
@@ -98,10 +120,10 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
             processedPairs.add(pairKey);
             lines.push({
               key: pairKey,
-              x1: scene.coords.x * STEP + CELL_SIZE / 2,
-              y1: -scene.coords.y * STEP + CELL_SIZE / 2,
-              x2: targetScene.coords.x * STEP + CELL_SIZE / 2,
-              y2: -targetScene.coords.y * STEP + CELL_SIZE / 2,
+              x1: scene.coords.x * STEP + STEP / 2,
+              y1: -scene.coords.y * STEP + STEP / 2,
+              x2: targetScene.coords.x * STEP + STEP / 2,
+              y2: -targetScene.coords.y * STEP + STEP / 2,
             });
           }
         }
@@ -130,8 +152,8 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
   };
 
   // Posición centrada en la celda activa considerando el factor de escala
-  const centerX = Math.round(VIEW_SIZE / 2 - (playerPos.x * STEP + CELL_SIZE / 2));
-  const centerY = Math.round(VIEW_SIZE / 2 - (-playerPos.y * STEP + CELL_SIZE / 2));
+  const centerX = Math.round(VIEW_SIZE / 2 - (playerPos.x * STEP + STEP / 2));
+  const centerY = Math.round(VIEW_SIZE / 2 - (-playerPos.y * STEP + STEP / 2));
 
   return (
     <div
@@ -209,17 +231,29 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-20">
               <div
                 className={`w-10 h-10 border rounded-full ${
-                  currentFloor < 0 ? 'border-purple-500/40' : 'border-emerald-500/35'
+                  currentFloor === -2
+                    ? 'border-sky-400/40'
+                    : currentFloor === -1
+                    ? 'border-purple-500/40'
+                    : 'border-emerald-500/35'
                 }`}
               />
               <div
                 className={`absolute w-full h-[1px] ${
-                  currentFloor < 0 ? 'bg-purple-500/25' : 'bg-emerald-500/20'
+                  currentFloor === -2
+                    ? 'bg-sky-400/25'
+                    : currentFloor === -1
+                    ? 'bg-purple-500/25'
+                    : 'bg-emerald-500/20'
                 }`}
               />
               <div
                 className={`absolute h-full w-[1px] ${
-                  currentFloor < 0 ? 'bg-purple-500/25' : 'bg-emerald-500/20'
+                  currentFloor === -2
+                    ? 'bg-sky-400/25'
+                    : currentFloor === -1
+                    ? 'bg-purple-500/25'
+                    : 'bg-emerald-500/20'
                 }`}
               />
             </div>
@@ -239,7 +273,7 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
                   transform: `translate3d(${centerX}px, ${centerY}px, 0)`,
                 }}
               >
-                {/* CAPA SVG: LÍNEAS DE CONEXIÓN DEL PISO ACTUAL */}
+                {/* CAPA SVG: LÍNEAS DE CONEXIÓN ENTRE ESCENAS */}
                 <svg className="absolute inset-0 pointer-events-none overflow-visible z-0">
                   {connections.map((conn) => (
                     <line
@@ -248,46 +282,51 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
                       y1={conn.y1}
                       x2={conn.x2}
                       y2={conn.y2}
-                      stroke="#4b5563"
-                      strokeWidth="3.5"
+                      stroke="#475569"
+                      strokeWidth="2.5"
                       strokeLinecap="round"
                     />
                   ))}
                 </svg>
 
-                {/* NODOS DEL PISO ACTUAL */}
+                {/* NODOS DE CADA ESCENA (LANDMARKS GRANDES vs STEPS CHICOS) */}
                 {floorScenes.map((scene) => {
                   const isCurrent = scene.id === currentSceneId;
-                  const left = scene.coords.x * STEP;
-                  const top = -scene.coords.y * STEP;
-                  const zoneStyle = getZoneStyles(scene.id, isCurrent);
+                  const isStep = scene.nodeType === 'step';
+                  const size = isStep ? MICRO_SIZE : MACRO_SIZE;
+                  const left = scene.coords.x * STEP + (STEP - size) / 2;
+                  const top = -scene.coords.y * STEP + (STEP - size) / 2;
+                  const zoneStyle = getZoneStyles(scene.id, isCurrent, scene.nodeType);
 
                   return (
                     <div
                       key={scene.id}
                       onClick={() => onNavigate && onNavigate(scene.id)}
                       title={`${scene.title} (${scene.coords.x}, ${scene.coords.y})`}
-                      className={`absolute rounded-xs flex flex-col items-center justify-center p-1 cursor-pointer border-2 select-none ${zoneStyle}`}
+                      className={`absolute rounded-xs flex flex-col items-center justify-center cursor-pointer select-none transition-transform ${
+                        isStep ? 'border' : 'border-2 p-0.5'
+                      } ${zoneStyle}`}
                       style={{
                         left: `${left}px`,
                         top: `${top}px`,
-                        width: `${CELL_SIZE}px`,
-                        height: `${CELL_SIZE}px`,
+                        width: `${size}px`,
+                        height: `${size}px`,
                         boxSizing: 'border-box',
                       }}
                     >
-                      {/* Punto verde indicador en la celda activa */}
+                      {/* Punto indicador en la celda activa */}
                       {isCurrent && (
                         <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399] absolute -top-1 -right-1" />
                       )}
 
-                      {/* Iniciales de la escena */}
-                      <span className="font-mono text-[9px] font-bold text-center leading-none truncate w-full">
-                        {scene.navTitle ? scene.navTitle.slice(0, 5).toUpperCase() : scene.id.slice(0, 5)}
-                      </span>
-                      <span className="text-[7px] font-mono opacity-70 mt-0.5 font-semibold">
-                        {scene.coords.x},{scene.coords.y}
-                      </span>
+                      {/* Iniciales en Landmark o punto en Step */}
+                      {!isStep ? (
+                        <span className="font-mono text-[8px] font-bold text-center leading-none truncate w-full">
+                          {scene.navTitle ? scene.navTitle.slice(0, 4).toUpperCase() : scene.id.slice(0, 4)}
+                        </span>
+                      ) : (
+                        <span className="w-1 h-1 rounded-full bg-current opacity-70" />
+                      )}
                     </div>
                   );
                 })}

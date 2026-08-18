@@ -202,9 +202,9 @@ export default function GameEngine() {
   const handleNavigateRequest = (targetSceneId) => {
     // REGLA 1: Zonas Bloqueadas (Entrada a Estación, Línea H y Transbordo Subterráneo Sarmiento)
     if (
-      targetSceneId === 'entrada_estacion_trenes' ||
-      targetSceneId === 'subte_tren_sarmiento' ||
-      targetSceneId === 'subte_linea_h'
+      targetSceneId.includes('entrada_estacion_trenes') ||
+      targetSceneId.includes('subte_tren_sarmiento') ||
+      targetSceneId.includes('subte_linea_h')
     ) {
       setDangerWarning({
         isBlocked: true,
@@ -215,10 +215,13 @@ export default function GameEngine() {
     }
 
     // REGLA 2: Advertencia de zona de alto nivel de Paseo Plaza 1 -> Paseo Plaza 2
-    if (currentSceneId === 'paseo_plaza_uno' && targetSceneId === 'paseo_plaza_dos') {
+    if (
+      (currentSceneId === 'paseo_plaza_uno' && targetSceneId.includes('paseo_plaza_dos')) ||
+      targetSceneId === 'paseo_plaza_dos'
+    ) {
       setDangerWarning({
         isBlocked: false,
-        targetScene: 'paseo_plaza_dos',
+        targetScene: targetSceneId,
         fallbackScene: 'parada_dos',
         title: '⚠️ ZONA DE ALTO PELIGRO',
         text: 'Los hostiles a partir de Paseo Plaza 2 son de nivel alto.',
@@ -586,7 +589,9 @@ export default function GameEngine() {
                 >
                   <span className="text-xs group-hover:-translate-y-0.5 transition-transform">▲</span>
                   <span className="font-mono text-[10px] uppercase tracking-wider font-bold">
-                    {gameData.scenes[currentScene.exits.up]?.navTitle || 'Arriba'}
+                    {gameData.scenes[currentScene.exits.up]?.nodeType === 'landmark'
+                      ? gameData.scenes[currentScene.exits.up]?.navTitle
+                      : 'Arriba'}
                   </span>
                 </button>
               )}
@@ -601,7 +606,9 @@ export default function GameEngine() {
                   className="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-0.5 px-4 py-1.5 rounded-sm bg-zinc-950/80 hover:bg-zinc-900 border border-zinc-800 hover:border-red-800 text-zinc-400 hover:text-white transition-all cursor-pointer backdrop-blur-md shadow-lg group"
                 >
                   <span className="font-mono text-[10px] uppercase tracking-wider font-bold">
-                    {gameData.scenes[currentScene.exits.down]?.navTitle || 'Abajo'}
+                    {gameData.scenes[currentScene.exits.down]?.nodeType === 'landmark'
+                      ? gameData.scenes[currentScene.exits.down]?.navTitle
+                      : 'Abajo'}
                   </span>
                   <span className="text-xs group-hover:translate-y-0.5 transition-transform">▼</span>
                 </button>
@@ -614,14 +621,17 @@ export default function GameEngine() {
                     e.stopPropagation();
                     navigateDirection('left');
                   }}
-                  className="absolute left-2 top-1/2 -translate-y-1/2 z-20 flex items-center gap-1 px-3 py-2 rounded-sm bg-zinc-950/80 hover:bg-zinc-900 border border-zinc-800 hover:border-red-800 text-zinc-400 hover:text-white transition-all cursor-pointer backdrop-blur-md shadow-lg group"
+                  className="absolute left-2 top-1/2 -translate-y-1/2 z-20 flex items-center gap-1.5 px-3 py-2 rounded-sm bg-zinc-950/80 hover:bg-zinc-900 border border-zinc-800 hover:border-red-800 text-zinc-400 hover:text-white transition-all cursor-pointer backdrop-blur-md shadow-lg group"
                 >
                   <span className="text-xs group-hover:-translate-x-0.5 transition-transform">◀</span>
                   <span className="font-mono text-[10px] uppercase tracking-wider font-bold">
-                    {gameData.scenes[currentScene.exits.left]?.navTitle || 'Izquierda'}
+                    {gameData.scenes[currentScene.exits.left]?.nodeType === 'landmark'
+                      ? gameData.scenes[currentScene.exits.left]?.navTitle
+                      : 'Izquierda'}
                   </span>
                 </button>
               )}
+
               {/* Derecha */}
               {currentScene.exits.right && (
                 <button
@@ -632,7 +642,9 @@ export default function GameEngine() {
                   className="absolute right-2 top-1/2 -translate-y-1/2 z-20 flex items-center gap-1.5 px-3 py-2 rounded-sm bg-zinc-950/80 hover:bg-zinc-900 border border-zinc-800 hover:border-red-800 text-zinc-400 hover:text-white transition-all cursor-pointer backdrop-blur-md shadow-lg group"
                 >
                   <span className="font-mono text-[10px] uppercase tracking-wider font-bold">
-                    {gameData.scenes[currentScene.exits.right]?.navTitle || 'Derecha'}
+                    {gameData.scenes[currentScene.exits.right]?.nodeType === 'landmark'
+                      ? gameData.scenes[currentScene.exits.right]?.navTitle
+                      : 'Derecha'}
                   </span>
                   <span className="text-xs group-hover:translate-x-0.5 transition-transform">▶</span>
                 </button>
