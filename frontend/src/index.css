@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    background-color: #050508;
+    color: #f4f4f5;
+    user-select: none;
+  }
+
+  .font-title {
+    font-family: 'Cinzel', serif;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+}
+
+/* Transición de escena */
+@keyframes scene-fade {
+  from {
+    opacity: 0;
+    transform: scale(0.995);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.scene-fade {
+  animation: scene-fade 0.35s ease-out forwards;
+}
+
+/* Viñeta de pantalla de juego estilo terror */
+.game-vignette {
+  background: radial-gradient(circle at center,
+      transparent 35%,
+      rgba(3, 3, 6, 0.6) 70%,
+      rgba(0, 0, 0, 0.95) 100%);
+  pointer-events: none;
+}
+
+/* Efecto de líneas de escaneo CRT sutil */
+.crt-overlay {
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%,
+      rgba(0, 0, 0, 0.25) 50%);
+  background-size: 100% 4px;
+  pointer-events: none;
+}
+
+/* Resplandor de texto digital rojo */
+.text-glow-red {
+  text-shadow: 0 0 6px rgba(239, 68, 68, 0.7);
+}
+
+.text-glow-amber {
+  text-shadow: 0 0 6px rgba(245, 158, 11, 0.7);
+}
+
+/* Animación de niebla nocturna sutil en la parte inferior */
+@keyframes fog-drift-slow {
+  0% {
+    transform: translateX(-8%);
+  }
+
+  50% {
+    transform: translateX(8%);
+  }
+
+  100% {
+    transform: translateX(-8%);
+  }
+}
+
+@keyframes fog-drift-fast {
+  0% {
+    transform: translateX(6%) scaleY(1);
+  }
+
+  50% {
+    transform: translateX(-10%) scaleY(1.08);
+  }
+
+  100% {
+    transform: translateX(6%) scaleY(1);
+  }
+}
+
+.subtle-fog-layer-1 {
+  background: linear-gradient(to top,
+      rgba(200, 215, 230, 0.12) 0%,
+      rgba(180, 195, 210, 0.04) 55%,
+      transparent 100%);
+  filter: blur(10px);
+  animation: fog-drift-slow 35s ease-in-out infinite;
+}
+
+.subtle-fog-layer-2 {
+  background: radial-gradient(ellipse at 50% 100%,
+      rgba(220, 230, 240, 0.07) 0%,
+      rgba(160, 175, 190, 0.02) 65%,
+      transparent 100%);
+  filter: blur(16px);
+  animation: fog-drift-fast 48s ease-in-out infinite;
+}
+
+/* Pulso de hotspot interactivo */
+@keyframes hotspot-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.6);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(245, 158, 11, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0);
+  }
+}
+
+.hotspot-spark {
+  animation: hotspot-pulse 2s infinite;
+}
+
+/* Resplandor de hover */
+.game-glow-hover {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.game-glow-hover:hover {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.35);
+  border-color: rgba(245, 158, 11, 0.8);
+}
+
+/* Desplazamiento sutil de flechas */
+@keyframes bounce-x-left {
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(-4px);
+  }
+}
+
+@keyframes bounce-x-right {
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+.animate-arrow-left {
+  animation: bounce-x-left 1.5s infinite;
+}
+
+.animate-arrow-right {
+  animation: bounce-x-right 1.5s infinite;
+}

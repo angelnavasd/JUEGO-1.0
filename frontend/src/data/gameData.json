@@ -1,0 +1,789 @@
+{
+  "initialScene": "vista_subte",
+  "gameOverScene": "game_over",
+  "initialState": {
+    "dinero": 0,
+    "cautela": 2,
+    "inventory": []
+  },
+  "enemies": {
+    "fisura_mauri": {
+      "id": "fisura_mauri",
+      "name": "El Mauri",
+      "hp": 40,
+      "atk": 8,
+      "xp": 30,
+      "money": 0,
+      "loot": null,
+      "description": "Un fisura territorial parado en la boca del subte. No quiere que pases.",
+      "image": null
+    },
+    "chorro_kiosco": {
+      "id": "chorro_kiosco",
+      "name": "El Chorro",
+      "hp": 45,
+      "atk": 12,
+      "xp": 40,
+      "money": 300,
+      "loot": "GAS_PIMIENTA",
+      "description": "Merodeando en la esquina. Te ve como un objetivo fácil.",
+      "image": null
+    },
+    "borracho_parada": {
+      "id": "borracho_parada",
+      "name": "El Borracho",
+      "hp": 25,
+      "atk": 6,
+      "xp": 20,
+      "money": 150,
+      "loot": null,
+      "description": "Un tipo en pedo que agarra a las trompadas por nada.",
+      "image": null
+    },
+    "vigilante_sarmiento": {
+      "id": "vigilante_sarmiento",
+      "name": "El Vigilante",
+      "hp": 65,
+      "atk": 18,
+      "xp": 60,
+      "money": 300,
+      "loot": null,
+      "description": "Seguridad privada corrupta. No le gustan los curiosos.",
+      "image": null
+    },
+    "punguista_once": {
+      "id": "punguista_once",
+      "name": "El Punguista",
+      "hp": 50,
+      "atk": 14,
+      "xp": 45,
+      "money": 200,
+      "loot": null,
+      "description": "Se mueve en las sombras del lateral de la plaza buscando bolsillos distraídos.",
+      "image": null
+    },
+    "el_chino_boss": {
+      "id": "el_chino_boss",
+      "name": "El Chino",
+      "hp": 150,
+      "atk": 25,
+      "xp": 150,
+      "money": 0,
+      "loot": "SUBE",
+      "description": "Nunca habló. Nunca parpadeó. Ahora se mueve.",
+      "image": null
+    }
+  },
+  "scenes": {
+    "entrada_subte_uno": {
+      "id": "entrada_subte_uno",
+      "navTitle": "Entr. Subte 1",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Entrada Subte 1 [Superficie - Nivel 0]",
+      "text": "Boca secundaria del Subte Línea A. La reja hacia las escaleras mecánicas apagadas está abierta.",
+      "coords": { "x": -1, "y": 0 },
+      "media": {
+        "type": "color",
+        "value": "#141720"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "right": "vista_subte"
+      }
+    },
+    "subte_nivel_menos_uno_entrada": {
+      "id": "subte_nivel_menos_uno_entrada",
+      "navTitle": "Entr. -1",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Entrada Subte 1 [Nivel -1]",
+      "text": "La base de la escalera de entrada en penumbras. Azulejos rotos y un aire frío e inmóvil.",
+      "coords": { "x": -1, "y": 0 },
+      "media": {
+        "type": "color",
+        "value": "#160f24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "left": "tunel_entrada_uno"
+      }
+    },
+    "tunel_entrada_uno": {
+      "id": "tunel_entrada_uno",
+      "navTitle": "Túnel 1",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Túnel de Entrada 1 [Nivel -1]",
+      "text": "Pasillo subterráneo abovedado. Luces fluorescentes parpadean con un zumbido seco.",
+      "coords": { "x": -2, "y": 0 },
+      "media": {
+        "type": "color",
+        "value": "#1a0f28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["chorro_kiosco"],
+      "exits": {
+        "right": "subte_nivel_menos_uno_entrada",
+        "left": "tunel_dos"
+      }
+    },
+    "tunel_dos": {
+      "id": "tunel_dos",
+      "navTitle": "Túnel 2",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Túnel 2 [Nivel -1]",
+      "text": "Cruce de corredores bajo tierra. Viejos carteles de chapa indican la dirección a Plaza de Mayo.",
+      "coords": { "x": -3, "y": 0 },
+      "media": {
+        "type": "color",
+        "value": "#1e112d"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["fisura_mauri"],
+      "exits": {
+        "right": "tunel_entrada_uno",
+        "up": "molinete"
+      }
+    },
+    "molinete": {
+      "id": "molinete",
+      "navTitle": "Molinete",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Molinete [Acceso a Andenes - Nivel -1]",
+      "text": "Batería de molinetes de acero inoxidable gastados. Hacia el norte la Línea H, al oeste la Línea A y al este el transbordo al Sarmiento.",
+      "coords": { "x": -3, "y": 1 },
+      "media": {
+        "type": "color",
+        "value": "#221233"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["el_chino_boss"],
+      "exits": {
+        "down": "tunel_dos",
+        "left": "subte_linea_a",
+        "up": "subte_linea_h",
+        "right": "subte_tren_sarmiento"
+      }
+    },
+    "subte_linea_a": {
+      "id": "subte_linea_a",
+      "navTitle": "Línea A",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Vestíbulo Subte Línea A [Nivel -1]",
+      "text": "Pasillo de acceso a la Línea A con cartelería celeste. La escalera hacia el andén subterráneo profundo está al frente.",
+      "coords": { "x": -4, "y": 1 },
+      "media": {
+        "type": "color",
+        "value": "#0c2738"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["borracho_parada"],
+      "exits": {
+        "right": "molinete"
+      }
+    },
+    "linea_a_nivel_menos_dos_entrada": {
+      "id": "linea_a_nivel_menos_dos_entrada",
+      "navTitle": "Entr. Andén",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Entrada al Andén (Línea A) [Nivel -2]",
+      "text": "El andén profundo de la Línea A a las 03:00 AM. Bancos de madera centenarios, vías electrificadas y aire denso.",
+      "coords": { "x": -4, "y": 1 },
+      "media": {
+        "type": "color",
+        "value": "#061a29"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "left": "anden_linea_a_uno"
+      }
+    },
+    "anden_linea_a_uno": {
+      "id": "anden_linea_a_uno",
+      "navTitle": "Andén A1",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Andén Línea A 1 [Sur]",
+      "text": "Extremo sur del andén frente a la entrada. Carteles oxidados de combinación y baldosas amarillas podotáctiles.",
+      "coords": { "x": -5, "y": 1 },
+      "media": {
+        "type": "color",
+        "value": "#072033"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["chorro_kiosco"],
+      "exits": {
+        "right": "linea_a_nivel_menos_dos_entrada",
+        "up": "anden_linea_a_dos"
+      }
+    },
+    "anden_linea_a_dos": {
+      "id": "anden_linea_a_dos",
+      "navTitle": "Andén A2",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Andén Línea A 2 [Centro-Sur]",
+      "text": "Zona media del andén. Columnas de hierro remachadas y viejos afiches publicitarios rasgados.",
+      "coords": { "x": -5, "y": 2 },
+      "media": {
+        "type": "color",
+        "value": "#09263c"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["fisura_mauri"],
+      "exits": {
+        "down": "anden_linea_a_uno",
+        "up": "anden_linea_a_tres"
+      }
+    },
+    "anden_linea_a_tres": {
+      "id": "anden_linea_a_tres",
+      "navTitle": "Andén A3",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Andén Línea A 3 [Centro-Norte]",
+      "text": "Sector norte del andén. El eco del goteo de las vías resuena en la oscuridad del túnel.",
+      "coords": { "x": -5, "y": 3 },
+      "media": {
+        "type": "color",
+        "value": "#0a2c46"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["borracho_parada"],
+      "exits": {
+        "down": "anden_linea_a_dos",
+        "up": "anden_linea_a_cuatro"
+      }
+    },
+    "anden_linea_a_cuatro": {
+      "id": "anden_linea_a_cuatro",
+      "navTitle": "Andén A4",
+      "ui": "immersive",
+      "floor": -2,
+      "title": "Andén Línea A 4 [Norte - Cabecera de Andén]",
+      "text": "Punta de andén hacia el túnel norte. Los semáforos ferroviarios titilan en rojo sobre los rieles.",
+      "coords": { "x": -5, "y": 4 },
+      "media": {
+        "type": "color",
+        "value": "#0c3350"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["el_chino_boss"],
+      "exits": {
+        "down": "anden_linea_a_tres"
+      }
+    },
+    "subte_linea_h": {
+      "id": "subte_linea_h",
+      "navTitle": "Línea H",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Combinación Subte Línea H [Nivel -1]",
+      "text": "El túnel moderno de combinación con señalética amarilla. Corrientes de aire frío recorren los pasillos hacia Facultad de Derecho.",
+      "coords": { "x": -3, "y": 2 },
+      "media": {
+        "type": "color",
+        "value": "#2b270c"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["vigilante_sarmiento"],
+      "exits": {
+        "down": "molinete"
+      }
+    },
+    "subte_tren_sarmiento": {
+      "id": "subte_tren_sarmiento",
+      "navTitle": "Sarmiento",
+      "ui": "immersive",
+      "floor": -1,
+      "title": "Transbordo a Tren Sarmiento [Nivel -1 - Zona Bloqueada]",
+      "text": "Túnel subterráneo que conecta con los andenes del ferrocarril. Reja metálica trabada con candado.",
+      "coords": { "x": -2, "y": 1 },
+      "media": {
+        "type": "color",
+        "value": "#27272a"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [],
+      "exits": {
+        "left": "molinete"
+      }
+    },
+    "vista_subte": {
+      "id": "vista_subte",
+      "navTitle": "Boca de Subte",
+      "ui": "immersive",
+      "title": "Boca de Subte [Centro]",
+      "text": "Escaleras oscuras del Subte A. La esquina central de Plaza Miserere a las 03:00 AM.",
+      "coords": { "x": 0, "y": 0 },
+      "media": {
+        "type": "color",
+        "value": "#161a24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["fisura_mauri"],
+      "exits": {
+        "up": "parada_bus",
+        "right": "estacion_trenes",
+        "left": "entrada_subte_uno"
+      }
+    },
+    "estacion_trenes": {
+      "id": "estacion_trenes",
+      "navTitle": "Estación",
+      "ui": "immersive",
+      "title": "Estación de Trenes Once [Hall Central]",
+      "text": "El imponente hall de la Estación Once. Techos altos de hierro, andenes vacíos y ecos lejanos.",
+      "coords": { "x": 1, "y": 0 },
+      "media": {
+        "type": "color",
+        "value": "#181d28"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["chorro_kiosco"],
+      "exits": {
+        "left": "vista_subte",
+        "right": "lateral_estacion_uno",
+        "down": "entrada_estacion_trenes"
+      }
+    },
+    "entrada_estacion_trenes": {
+      "id": "entrada_estacion_trenes",
+      "navTitle": "Entr. Est.",
+      "ui": "immersive",
+      "title": "Entrada a Estación de Trenes [Zona Bloqueada]",
+      "text": "Portón principal de acceso a la estación de trenes. Persianas metálicas bajadas y candado pesado.",
+      "coords": { "x": 1, "y": -1 },
+      "media": {
+        "type": "color",
+        "value": "#201824"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [],
+      "exits": {
+        "up": "estacion_trenes"
+      }
+    },
+    "lateral_estacion_uno": {
+      "id": "lateral_estacion_uno",
+      "navTitle": "Lat. Est. 1",
+      "ui": "immersive",
+      "title": "Lateral Estación 1 [Derecha de Estación]",
+      "text": "La vereda amplia frente a los arcos de entrada de la Estación Once. Persianas bajas y farolas titilantes.",
+      "coords": { "x": 2, "y": 0 },
+      "media": {
+        "type": "color",
+        "value": "#191e2b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "left": "estacion_trenes",
+        "down": "alrededores_estacion_uno"
+      }
+    },
+    "alrededores_estacion_uno": {
+      "id": "alrededores_estacion_uno",
+      "navTitle": "Alred. 1",
+      "ui": "immersive",
+      "title": "Alrededores Estación 1 [Sur de Lateral]",
+      "text": "El callejón lateral sur de la estación. Contenedores de basura desbordados y olor a humedad.",
+      "coords": { "x": 2, "y": -1 },
+      "media": {
+        "type": "color",
+        "value": "#1c1824"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "up": "lateral_estacion_uno",
+        "right": "alrededores_estacion_dos"
+      }
+    },
+    "alrededores_estacion_dos": {
+      "id": "alrededores_estacion_dos",
+      "navTitle": "Alred. 2",
+      "ui": "immersive",
+      "title": "Alrededores Estación 2 [Sur Este]",
+      "text": "Salida de carga de la terminal ferroviaria. Portones de hierro cerrados con cadenas.",
+      "coords": { "x": 3, "y": -1 },
+      "media": {
+        "type": "color",
+        "value": "#1e1929"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["chorro_kiosco"],
+      "exits": {
+        "left": "alrededores_estacion_uno",
+        "down": "alrededores_estacion_tres"
+      }
+    },
+    "alrededores_estacion_tres": {
+      "id": "alrededores_estacion_tres",
+      "navTitle": "Alred. 3",
+      "ui": "immersive",
+      "title": "Alrededores Estación 3 [Extremo Sur]",
+      "text": "El paso bajo nivel cercano a las vías del tren. Charcos oscuros y vías en desuso.",
+      "coords": { "x": 3, "y": -2 },
+      "media": {
+        "type": "color",
+        "value": "#201b2c"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["vigilante_sarmiento"],
+      "exits": {
+        "up": "alrededores_estacion_dos"
+      }
+    },
+    "parada_bus": {
+      "id": "parada_bus",
+      "navTitle": "Parada 1",
+      "ui": "immersive",
+      "title": "Parada del Bus 1 [Arriba de Subte]",
+      "text": "La primera marquesina de colectivos sobre Rivadavia a las 03:00 AM.",
+      "coords": { "x": 0, "y": 1 },
+      "media": {
+        "type": "color",
+        "value": "#14202b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["borracho_parada"],
+      "exits": {
+        "down": "vista_subte",
+        "up": "plaza_miserere_lateral",
+        "right": "parada_tres"
+      }
+    },
+    "parada_tres": {
+      "id": "parada_tres",
+      "navTitle": "Parada 3",
+      "ui": "immersive",
+      "title": "Parada 3 [Derecha de Parada 1]",
+      "text": "Tercera dársena de colectivos sobre la avenida. Refugio de acrílico gastado.",
+      "coords": { "x": 1, "y": 1 },
+      "media": {
+        "type": "color",
+        "value": "#152430"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["chorro_kiosco"],
+      "exits": {
+        "left": "parada_bus",
+        "right": "parada_cuatro"
+      }
+    },
+    "parada_cuatro": {
+      "id": "parada_cuatro",
+      "navTitle": "Parada 4",
+      "ui": "immersive",
+      "title": "Parada 4 [Extremo Este de Dársenas]",
+      "text": "Extremo este de las paradas frente a la plaza. Los colectivos pasan vacíos a toda velocidad.",
+      "coords": { "x": 2, "y": 1 },
+      "media": {
+        "type": "color",
+        "value": "#162733"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "left": "parada_tres",
+        "up": "parada_cinco"
+      }
+    },
+    "parada_cinco": {
+      "id": "parada_cinco",
+      "navTitle": "Parada 5",
+      "ui": "immersive",
+      "title": "Parada 5 [Arriba de Parada 4]",
+      "text": "Dársena norte de colectivos que bordea el este de la plaza.",
+      "coords": { "x": 2, "y": 2 },
+      "media": {
+        "type": "color",
+        "value": "#182a36"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["vigilante_sarmiento"],
+      "exits": {
+        "down": "parada_cuatro"
+      }
+    },
+    "plaza_miserere_lateral": {
+      "id": "plaza_miserere_lateral",
+      "navTitle": "Lateral 1",
+      "ui": "immersive",
+      "title": "Lateral Plaza Miserere [Arriba 2]",
+      "text": "El borde enrejado de la plaza bajo las luces tenues de sodio.",
+      "coords": { "x": 0, "y": 2 },
+      "media": {
+        "type": "color",
+        "value": "#112620"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["vigilante_sarmiento"],
+      "exits": {
+        "down": "parada_bus",
+        "up": "lateral_dos"
+      }
+    },
+    "lateral_dos": {
+      "id": "lateral_dos",
+      "navTitle": "Lateral 2",
+      "ui": "immersive",
+      "title": "Lateral 2 Plaza Miserere [Arriba 3]",
+      "text": "Continuación de la vereda lateral frente a las rejas cerradas de la plaza.",
+      "coords": { "x": 0, "y": 3 },
+      "media": {
+        "type": "color",
+        "value": "#152229"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "down": "plaza_miserere_lateral",
+        "up": "kiosko"
+      }
+    },
+    "kiosko": {
+      "id": "kiosko",
+      "navTitle": "Kiosko",
+      "ui": "immersive",
+      "title": "Kiosko 24hs [Arriba 4]",
+      "text": "Un kiosco de chapa iluminado con un tubo fluorescente parpadeante en la esquina.",
+      "coords": { "x": 0, "y": 4 },
+      "media": {
+        "type": "color",
+        "value": "#241829"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["chorro_kiosco"],
+      "exits": {
+        "down": "lateral_dos",
+        "up": "parada_dos"
+      }
+    },
+    "parada_dos": {
+      "id": "parada_dos",
+      "navTitle": "Parada 2",
+      "ui": "immersive",
+      "title": "Parada 2 [Arriba 5]",
+      "text": "Segunda parada de colectivos sobre la avenida. Refugio de chapa oxidada.",
+      "coords": { "x": 0, "y": 5 },
+      "media": {
+        "type": "color",
+        "value": "#18262b"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["borracho_parada"],
+      "exits": {
+        "down": "kiosko",
+        "right": "paseo_plaza_uno"
+      }
+    },
+    "paseo_plaza_uno": {
+      "id": "paseo_plaza_uno",
+      "navTitle": "Paseo 1",
+      "ui": "immersive",
+      "title": "Paseo Plaza 1 [Derecha de Parada 2]",
+      "text": "Un corredor peatonal que bordea la plaza entre bancos de cemento y árboles oscuros.",
+      "coords": { "x": 1, "y": 5 },
+      "media": {
+        "type": "color",
+        "value": "#16281e"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["fisura_mauri"],
+      "exits": {
+        "left": "parada_dos",
+        "up": "paseo_plaza_dos"
+      }
+    },
+    "paseo_plaza_dos": {
+      "id": "paseo_plaza_dos",
+      "navTitle": "Paseo 2",
+      "ui": "immersive",
+      "title": "Paseo Plaza 2 [Arriba de Paseo 1]",
+      "text": "Sendero central dentro de Plaza Miserere. Silencio denso bajo la arboleda.",
+      "coords": { "x": 1, "y": 6 },
+      "media": {
+        "type": "color",
+        "value": "#13231a"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "down": "paseo_plaza_uno",
+        "left": "plaza_uno"
+      }
+    },
+    "plaza_uno": {
+      "id": "plaza_uno",
+      "navTitle": "Plaza 1",
+      "ui": "immersive",
+      "title": "Plaza 1 [Centro Superior]",
+      "text": "El corazón de Plaza Miserere entre canteros secos, farolas viejas y árboles antiguos.",
+      "coords": { "x": 0, "y": 6 },
+      "media": {
+        "type": "color",
+        "value": "#122922"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["vigilante_sarmiento"],
+      "exits": {
+        "right": "paseo_plaza_dos",
+        "left": "plaza_dos"
+      }
+    },
+    "plaza_dos": {
+      "id": "plaza_dos",
+      "navTitle": "Plaza 2",
+      "ui": "immersive",
+      "title": "Plaza 2 [Sector Noroeste]",
+      "text": "Sector central oeste de la plaza. Bancos de madera rota y vegetación oscura.",
+      "coords": { "x": -1, "y": 6 },
+      "media": {
+        "type": "color",
+        "value": "#142c22"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "right": "plaza_uno",
+        "left": "plaza_tres",
+        "down": "plaza_cinco"
+      }
+    },
+    "plaza_tres": {
+      "id": "plaza_tres",
+      "navTitle": "Plaza 3",
+      "ui": "immersive",
+      "title": "Plaza 3 [Esquina Noroeste]",
+      "text": "El límite noroeste de la plaza junto a las rejas cerradas de la avenida.",
+      "coords": { "x": -2, "y": 6 },
+      "media": {
+        "type": "color",
+        "value": "#153326"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["borracho_parada"],
+      "exits": {
+        "right": "plaza_dos",
+        "down": "plaza_cuatro"
+      }
+    },
+    "plaza_cuatro": {
+      "id": "plaza_cuatro",
+      "navTitle": "Plaza 4",
+      "ui": "immersive",
+      "title": "Plaza 4 [Área Oeste Central]",
+      "text": "Centro de la arboleda oeste. Canteros antiguos y sombras alargadas.",
+      "coords": { "x": -2, "y": 5 },
+      "media": {
+        "type": "color",
+        "value": "#132820"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["fisura_mauri"],
+      "exits": {
+        "up": "plaza_tres",
+        "right": "plaza_cinco",
+        "down": "plaza_seis"
+      }
+    },
+    "plaza_cinco": {
+      "id": "plaza_cinco",
+      "navTitle": "Plaza 5",
+      "ui": "immersive",
+      "title": "Plaza 5 [Interior Plaza]",
+      "text": "Espacio abierto interior cerca de las pérgolas de la plaza.",
+      "coords": { "x": -1, "y": 5 },
+      "media": {
+        "type": "color",
+        "value": "#152e24"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["vigilante_sarmiento"],
+      "exits": {
+        "up": "plaza_dos",
+        "left": "plaza_cuatro"
+      }
+    },
+    "plaza_seis": {
+      "id": "plaza_seis",
+      "navTitle": "Plaza 6",
+      "ui": "immersive",
+      "title": "Plaza 6 [Suroeste de Plaza]",
+      "text": "La salida suroeste hacia la vereda de la estación.",
+      "coords": { "x": -2, "y": 4 },
+      "media": {
+        "type": "color",
+        "value": "#11261e"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": ["punguista_once"],
+      "exits": {
+        "up": "plaza_cuatro"
+      }
+    },
+    "game_over": {
+      "id": "game_over",
+      "title": "GAME OVER",
+      "text": "El peligro te alcanzó. La noche de Once no perdona a los descuidados.",
+      "media": {
+        "type": "color",
+        "value": "#330d0d"
+      },
+      "ending": true,
+      "options": [
+        {
+          "text": "Reiniciar",
+          "targetScene": "vista_subte",
+          "reset": true
+        }
+      ]
+    }
+  }
+}
