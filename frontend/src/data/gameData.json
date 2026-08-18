@@ -596,8 +596,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#14202b"
+        "type": "image",
+        "url": "/images/parada_bus_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2450,8 +2452,10 @@
         "y": 5
       },
       "media": {
-        "type": "color",
-        "value": "#14202b"
+        "type": "image",
+        "url": "/images/parada_bus_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2476,8 +2480,10 @@
         "y": 6
       },
       "media": {
-        "type": "color",
-        "value": "#14202b"
+        "type": "image",
+        "url": "/images/parada_bus_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2502,8 +2508,10 @@
         "y": 7
       },
       "media": {
-        "type": "color",
-        "value": "#14202b"
+        "type": "image",
+        "url": "/images/parada_bus_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2528,8 +2536,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#14202b"
+        "type": "image",
+        "url": "/images/parada_bus_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2554,8 +2564,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#14202b"
+        "type": "image",
+        "url": "/images/parada_bus_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2580,8 +2592,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#14202b"
+        "type": "image",
+        "url": "/images/parada_bus_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
