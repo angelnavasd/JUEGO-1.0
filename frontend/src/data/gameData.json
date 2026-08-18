@@ -754,8 +754,10 @@
         "y": 16
       },
       "media": {
-        "type": "color",
-        "value": "#241829"
+        "type": "image",
+        "url": "/images/kiosko_24hs.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2950,8 +2952,10 @@
         "y": 17
       },
       "media": {
-        "type": "color",
-        "value": "#241829"
+        "type": "image",
+        "url": "/images/kiosko_24hs.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2976,8 +2980,10 @@
         "y": 18
       },
       "media": {
-        "type": "color",
-        "value": "#241829"
+        "type": "image",
+        "url": "/images/kiosko_24hs.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -3002,8 +3008,10 @@
         "y": 19
       },
       "media": {
-        "type": "color",
-        "value": "#241829"
+        "type": "image",
+        "url": "/images/kiosko_24hs.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
