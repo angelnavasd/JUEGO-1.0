@@ -954,8 +954,7 @@
       ],
       "exits": {
         "up": "tramo_plaza_tres_plaza_cuatro_3",
-        "right": "tramo_plaza_cuatro_plaza_cinco_1",
-        "down": "tramo_plaza_cuatro_plaza_seis_1"
+        "right": "tramo_plaza_cuatro_plaza_cinco_1"
       },
       "nodeType": "landmark"
     },
@@ -981,30 +980,6 @@
       "exits": {
         "up": "tramo_plaza_dos_plaza_cinco_3",
         "left": "tramo_plaza_cuatro_plaza_cinco_3"
-      },
-      "nodeType": "landmark"
-    },
-    "plaza_seis": {
-      "id": "plaza_seis",
-      "navTitle": "Plaza 6",
-      "ui": "immersive",
-      "title": "Plaza 6 [Suroeste de Plaza]",
-      "text": "La salida suroeste hacia la vereda de la estación.",
-      "coords": {
-        "x": -8,
-        "y": 16
-      },
-      "media": {
-        "type": "color",
-        "value": "#11261e"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "punguista_once"
-      ],
-      "exits": {
-        "up": "tramo_plaza_cuatro_plaza_seis_3"
       },
       "nodeType": "landmark"
     },
@@ -3687,84 +3662,6 @@
       "exits": {
         "left": "tramo_plaza_cuatro_plaza_cinco_2",
         "right": "plaza_cinco"
-      }
-    },
-    "tramo_plaza_cuatro_plaza_seis_1": {
-      "id": "tramo_plaza_cuatro_plaza_seis_1",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Tramo Plaza 4 ➔ Plaza 6 [1/3]",
-      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 6 [Suroeste de Plaza].",
-      "coords": {
-        "x": -8,
-        "y": 19
-      },
-      "media": {
-        "type": "color",
-        "value": "#132820"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "plaza_cuatro",
-        "down": "tramo_plaza_cuatro_plaza_seis_2"
-      }
-    },
-    "tramo_plaza_cuatro_plaza_seis_2": {
-      "id": "tramo_plaza_cuatro_plaza_seis_2",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Tramo Plaza 4 ➔ Plaza 6 [2/3]",
-      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 6 [Suroeste de Plaza].",
-      "coords": {
-        "x": -8,
-        "y": 18
-      },
-      "media": {
-        "type": "color",
-        "value": "#132820"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "tramo_plaza_cuatro_plaza_seis_1",
-        "down": "tramo_plaza_cuatro_plaza_seis_3"
-      }
-    },
-    "tramo_plaza_cuatro_plaza_seis_3": {
-      "id": "tramo_plaza_cuatro_plaza_seis_3",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Tramo Plaza 4 ➔ Plaza 6 [3/3]",
-      "text": "Avanzando por el corredor entre Plaza 4 [Área Oeste Central] y Plaza 6 [Suroeste de Plaza].",
-      "coords": {
-        "x": -8,
-        "y": 17
-      },
-      "media": {
-        "type": "color",
-        "value": "#132820"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "tramo_plaza_cuatro_plaza_seis_2",
-        "down": "plaza_seis"
       }
     }
   }
