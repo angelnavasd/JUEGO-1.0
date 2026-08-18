@@ -112,8 +112,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#160f24"
+        "type": "image",
+        "url": "/images/tunel_entrada_subte.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -137,8 +139,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#1a0f28"
+        "type": "image",
+        "url": "/images/tunel_entrada_subte.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1096,8 +1100,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#160f24"
+        "type": "image",
+        "url": "/images/tunel_entrada_subte.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1122,8 +1128,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#160f24"
+        "type": "image",
+        "url": "/images/tunel_entrada_subte.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1148,8 +1156,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#160f24"
+        "type": "image",
+        "url": "/images/tunel_entrada_subte.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1174,8 +1184,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#1a0f28"
+        "type": "image",
+        "url": "/images/tunel_entrada_subte.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1200,8 +1212,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#1a0f28"
+        "type": "image",
+        "url": "/images/tunel_entrada_subte.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1226,8 +1240,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#1a0f28"
+        "type": "image",
+        "url": "/images/tunel_entrada_subte.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
