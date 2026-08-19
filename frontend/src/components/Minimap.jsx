@@ -57,7 +57,11 @@ function getZoneStyles(sceneId, isCurrent, nodeType) {
   }
 
   // 5. Estación de Trenes y Alrededores (Celeste / Cyan)
-  if (sceneId.includes('estacion') || sceneId.includes('alrededores')) {
+  if (
+    sceneId.includes('estacion') ||
+    sceneId.includes('alrededores') ||
+    (sceneObj?.coords?.x >= 4 && sceneObj?.coords?.y <= 0 && sceneObj?.floor === 0)
+  ) {
     return isStep
       ? 'bg-[#041c24] border-[#06b6d4]/60 hover:border-[#06b6d4] z-10'
       : 'bg-[#062630] border-[#06b6d4] text-[#a5f3fc] hover:border-[#22d3ee] hover:bg-[#0c3846] z-20';
@@ -67,7 +71,8 @@ function getZoneStyles(sceneId, isCurrent, nodeType) {
   if (
     sceneId.includes('parada_tres') ||
     sceneId.includes('parada_cuatro') ||
-    sceneId.includes('parada_cinco')
+    sceneId.includes('parada_cinco') ||
+    (sceneObj?.coords?.x >= 2 && sceneObj?.coords?.y >= 1 && sceneObj?.coords?.y <= 8 && sceneObj?.floor === 0)
   ) {
     return isStep
       ? 'bg-[#1f1e0a] border-[#eab308]/60 hover:border-[#eab308] z-10'
@@ -76,8 +81,9 @@ function getZoneStyles(sceneId, isCurrent, nodeType) {
 
   // 7. Plaza Once & Paseos (Naranja / Cobre)
   if (
-    (sceneId.includes('plaza_') || sceneId.includes('paseo_')) &&
-    !sceneId.includes('plaza_miserere_lateral')
+    ((sceneId.includes('plaza_') || sceneId.includes('paseo_')) &&
+      !sceneId.includes('plaza_miserere_lateral')) ||
+    (sceneObj?.coords?.y >= 20 && sceneObj?.coords?.x <= 4 && sceneObj?.floor === 0)
   ) {
     return isStep
       ? 'bg-[#241005] border-[#ea580c]/60 hover:border-[#ea580c] z-10'
