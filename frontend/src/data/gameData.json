@@ -342,33 +342,7 @@
         "borracho_parada"
       ],
       "exits": {
-        "down": "tramo_anden_linea_a_dos_anden_linea_a_tres_3",
-        "up": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_1"
-      },
-      "nodeType": "landmark"
-    },
-    "anden_linea_a_cuatro": {
-      "id": "anden_linea_a_cuatro",
-      "navTitle": "Andén A4",
-      "ui": "immersive",
-      "floor": -2,
-      "title": "Andén Línea A 4 [Norte - Cabecera de Andén]",
-      "text": "Punta de andén hacia el túnel norte. Los semáforos ferroviarios titilan en rojo sobre los rieles.",
-      "coords": {
-        "x": -20,
-        "y": 16
-      },
-      "media": {
-        "type": "color",
-        "value": "#0c3350"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "el_chino_boss"
-      ],
-      "exits": {
-        "down": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_3"
+        "down": "tramo_anden_linea_a_dos_anden_linea_a_tres_3"
       },
       "nodeType": "landmark"
     },
@@ -1854,84 +1828,6 @@
       "exits": {
         "down": "tramo_anden_linea_a_dos_anden_linea_a_tres_2",
         "up": "anden_linea_a_tres"
-      }
-    },
-    "tramo_anden_linea_a_tres_anden_linea_a_cuatro_1": {
-      "id": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_1",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": -2,
-      "title": "Tramo Andén A3 ➔ Andén A4 [1/3]",
-      "text": "Avanzando por el corredor entre Andén Línea A 3 [Centro-Norte] y Andén Línea A 4 [Norte - Cabecera de Andén].",
-      "coords": {
-        "x": -20,
-        "y": 13
-      },
-      "media": {
-        "type": "color",
-        "value": "#0a2c46"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "borracho_parada"
-      ],
-      "exits": {
-        "down": "anden_linea_a_tres",
-        "up": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_2"
-      }
-    },
-    "tramo_anden_linea_a_tres_anden_linea_a_cuatro_2": {
-      "id": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_2",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": -2,
-      "title": "Tramo Andén A3 ➔ Andén A4 [2/3]",
-      "text": "Avanzando por el corredor entre Andén Línea A 3 [Centro-Norte] y Andén Línea A 4 [Norte - Cabecera de Andén].",
-      "coords": {
-        "x": -20,
-        "y": 14
-      },
-      "media": {
-        "type": "color",
-        "value": "#0a2c46"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "borracho_parada"
-      ],
-      "exits": {
-        "down": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_1",
-        "up": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_3"
-      }
-    },
-    "tramo_anden_linea_a_tres_anden_linea_a_cuatro_3": {
-      "id": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_3",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": -2,
-      "title": "Tramo Andén A3 ➔ Andén A4 [3/3]",
-      "text": "Avanzando por el corredor entre Andén Línea A 3 [Centro-Norte] y Andén Línea A 4 [Norte - Cabecera de Andén].",
-      "coords": {
-        "x": -20,
-        "y": 15
-      },
-      "media": {
-        "type": "color",
-        "value": "#0a2c46"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "borracho_parada"
-      ],
-      "exits": {
-        "down": "tramo_anden_linea_a_tres_anden_linea_a_cuatro_2",
-        "up": "anden_linea_a_cuatro"
       }
     },
     "tramo_vista_subte_parada_bus_1": {
