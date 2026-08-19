@@ -214,18 +214,11 @@ export default function GameEngine() {
       return;
     }
 
-    // REGLA 2: Advertencia de zona de alto nivel ÚNICAMENTE al ENTRAR a Plaza Once a través del portón
+    // REGLA 2: Advertencia de zona de alto nivel ÚNICAMENTE al ENTRAR a Plaza Once (Zona de Alto Peligro)
     const currentScene = gameData.scenes[currentSceneId];
     const targetScene = gameData.scenes[targetSceneId];
     
-    const isEnteringPlaza =
-      currentScene?.floor === 0 &&
-      targetScene?.floor === 0 &&
-      currentScene?.coords?.y <= 20 &&
-      targetScene?.coords?.y >= 21 &&
-      targetScene?.coords?.x <= 4;
-
-    if (isEnteringPlaza) {
+    if (!currentScene?.isDangerZone && targetScene?.isDangerZone) {
       setDangerWarning({
         isBlocked: false,
         targetScene: targetSceneId,

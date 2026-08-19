@@ -1152,6 +1152,7 @@
       "navTitle": "Boca Subte",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte [Centro]",
       "text": "Escaleras oscuras del Subte A. La esquina central de Plaza Miserere a las 03:00 AM.",
       "coords": {
@@ -1182,6 +1183,7 @@
       "navTitle": "Entr. Subte",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Entrada Subte 1 [Superficie - Nivel 0]",
       "text": "Boca secundaria del Subte Línea A. Reja hacia las escaleras mecánicas apagadas.",
       "coords": {
@@ -1212,6 +1214,7 @@
       "navTitle": "Parada 1",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada del Bus 1 [Arriba de Subte]",
       "text": "La primera marquesina de colectivos sobre Rivadavia a las 03:00 AM.",
       "coords": {
@@ -1242,6 +1245,7 @@
       "navTitle": "Lateral 1",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza Miserere [Arriba 2]",
       "text": "El borde enrejado de la plaza bajo las luces tenues de sodio.",
       "coords": {
@@ -1272,6 +1276,7 @@
       "navTitle": "Lateral 2",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral 2 Plaza Miserere [Arriba 3]",
       "text": "Continuación de la vereda lateral frente a las rejas cerradas de la plaza.",
       "coords": {
@@ -1302,6 +1307,7 @@
       "navTitle": "Kiosko",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs [Arriba 4]",
       "text": "Un kiosco de chapa iluminado con un tubo fluorescente parpadeante en la esquina.",
       "coords": {
@@ -1332,6 +1338,7 @@
       "navTitle": "Parada 2",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 [Arriba 5]",
       "text": "Segunda parada de colectivos sobre la avenida. Refugio de chapa oxidada.",
       "coords": {
@@ -1361,6 +1368,7 @@
       "navTitle": "Parada 3",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 3 [Dársena Central]",
       "text": "Tercera dársena de colectivos sobre la avenida. Refugio de acrílico gastado.",
       "coords": {
@@ -1391,6 +1399,7 @@
       "navTitle": "Parada 4",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 4 [Extremo Este de Dársenas]",
       "text": "Extremo este de las paradas frente a la plaza. Los colectivos pasan vacíos a toda velocidad.",
       "coords": {
@@ -1421,6 +1430,7 @@
       "navTitle": "Parada 5",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 5 [Norte de Dársenas]",
       "text": "Dársena norte de colectivos que bordea el este de la plaza.",
       "coords": {
@@ -1451,6 +1461,7 @@
       "navTitle": "Entr. Est.",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Entrada Estación de Trenes Once [Exterior]",
       "text": "Frente a los imponentes arcos de entrada de la Estación Once. Techos altos de hierro y andenes vacíos.",
       "coords": {
@@ -1481,6 +1492,7 @@
       "navTitle": "Hall Est.",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Hall Central Estación de Trenes [Zona Bloqueada]",
       "text": "El interior del hall central de la estación. Persianas bajas, molinetes cerrados y candado pesado.",
       "coords": {
@@ -1509,6 +1521,7 @@
       "navTitle": "Lat. Est. 1",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Estación 1 [Derecha de Estación]",
       "text": "La vereda amplia frente a los arcos de entrada de la Estación Once. Persianas bajas y farolas titilantes.",
       "coords": {
@@ -1539,6 +1552,7 @@
       "navTitle": "Alred. 1",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación 1 [Sur de Lateral]",
       "text": "El callejón lateral sur de la estación. Contenedores de basura desbordados y olor a humedad.",
       "coords": {
@@ -1569,6 +1583,7 @@
       "navTitle": "Alred. 2",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación 2 [Sur Este]",
       "text": "Salida de carga de la terminal ferroviaria. Portones de hierro cerrados con cadenas.",
       "coords": {
@@ -1598,6 +1613,7 @@
       "navTitle": "Alred. 3",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación 3 [Extremo Sur]",
       "text": "El paso bajo nivel cercano a las vías del tren. Charcos oscuros y vías en desuso.",
       "coords": {
@@ -1626,6 +1642,7 @@
       "navTitle": "Paseo 1",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Paseo Plaza 1 [Portón de Entrada Exterior]",
       "text": "Un corredor peatonal que bordea la plaza frente al portón principal de hierro.",
       "coords": {
@@ -1656,11 +1673,12 @@
       "navTitle": "Paseo 2",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Paseo Plaza 2 [Interior Portón Este]",
       "text": "Sendero central dentro de Plaza Miserere cruzando el portón. Silencio denso bajo la arboleda.",
       "coords": {
         "x": 4,
-        "y": 24
+        "y": 22
       },
       "media": {
         "type": "image",
@@ -1674,9 +1692,9 @@
         "punguista_once"
       ],
       "exits": {
-        "down": "celda_sup_4_23",
-        "left": "celda_sup_3_24",
-        "right": "celda_sup_5_24"
+        "up": "celda_sup_4_23",
+        "down": "celda_sup_4_21",
+        "left": "celda_sup_3_22"
       }
     },
     "plaza_uno": {
@@ -1685,6 +1703,7 @@
       "navTitle": "Plaza 1",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza 1 [Centro Superior]",
       "text": "El corazón de Plaza Miserere entre canteros secos, farolas viejas y árboles antiguos.",
       "coords": {
@@ -1714,6 +1733,7 @@
       "navTitle": "Plaza 2",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza 2 [Sector Noroeste]",
       "text": "Sector central oeste de la plaza. Bancos de madera rota y vegetación oscura.",
       "coords": {
@@ -1743,6 +1763,7 @@
       "navTitle": "Plaza 3",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza 3 [Esquina Noroeste]",
       "text": "El límite noroeste de la plaza junto a las rejas cerradas de la avenida.",
       "coords": {
@@ -1771,6 +1792,7 @@
       "navTitle": "Plaza 4",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza 4 [Área Oeste Central]",
       "text": "Centro de la arboleda oeste. Canteros antiguos y sombras alargadas.",
       "coords": {
@@ -1799,6 +1821,7 @@
       "navTitle": "Plaza 5",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza 5 [Interior Plaza]",
       "text": "Espacio abierto interior cerca de las pérgolas de la plaza.",
       "coords": {
@@ -1828,6 +1851,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (7, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -1858,6 +1882,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, -4)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -1888,6 +1913,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (8, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -1918,6 +1944,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (0, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -1948,6 +1975,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (11, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -1978,6 +2006,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (8, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2008,6 +2037,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2037,6 +2067,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (0, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2067,6 +2098,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (11, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2097,6 +2129,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (0, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2127,6 +2160,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (11, 23)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2157,6 +2191,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (12, -3)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2186,6 +2221,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (4, -7)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2216,6 +2252,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (4, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2246,6 +2283,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (3, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2276,6 +2314,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (3, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2306,6 +2345,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Paseo Plaza (3, 24)",
       "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2326,7 +2366,7 @@
       "exits": {
         "down": "celda_sup_3_23",
         "left": "celda_sup_2_24",
-        "right": "paseo_plaza_dos"
+        "right": "celda_sup_4_24"
       }
     },
     "celda_sup_7_-6": {
@@ -2335,6 +2375,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (7, -6)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2365,6 +2406,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2395,6 +2437,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (7, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2425,6 +2468,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (7, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2455,6 +2499,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (7, 21)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2485,6 +2530,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (8, -5)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2515,6 +2561,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, 0)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2545,6 +2592,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (0, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2575,6 +2623,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (11, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2605,6 +2654,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2634,6 +2684,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (10, 22)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2664,6 +2715,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (3, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2694,6 +2746,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (3, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2724,6 +2777,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2754,6 +2808,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (3, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2784,6 +2839,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-5, 24)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2813,6 +2869,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2842,6 +2899,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2872,6 +2930,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (7, -2)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2902,6 +2961,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (7, -1)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2932,6 +2992,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2961,6 +3022,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (7, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -2991,6 +3053,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (7, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3021,6 +3084,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, -5)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3051,6 +3115,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (11, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3081,6 +3146,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3110,6 +3176,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (10, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3140,6 +3207,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (10, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3170,6 +3238,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (2, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3200,6 +3269,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Paseo Plaza (2, 22)",
       "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3229,6 +3299,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, -4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3249,7 +3320,6 @@
       "exits": {
         "up": "celda_sup_3_-3",
         "down": "celda_sup_3_-5",
-        "left": "celda_sup_2_-4",
         "right": "entrada_estacion_trenes"
       }
     },
@@ -3259,6 +3329,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (3, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3289,6 +3360,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3319,6 +3391,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (3, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3349,6 +3422,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Paseo Plaza (3, 23)",
       "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3379,6 +3453,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (7, -7)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3409,6 +3484,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3439,6 +3515,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (7, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3469,6 +3546,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (7, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3499,6 +3577,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (6, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3529,6 +3608,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (6, 24)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3548,7 +3628,6 @@
       ],
       "exits": {
         "down": "celda_sup_6_23",
-        "left": "celda_sup_5_24",
         "right": "celda_sup_7_24"
       }
     },
@@ -3558,6 +3637,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (-2, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3577,6 +3657,7 @@
       ],
       "exits": {
         "down": "celda_sup_-2_19",
+        "left": "celda_sup_-3_20",
         "right": "celda_sup_-1_20"
       }
     },
@@ -3586,6 +3667,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (-1, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3615,6 +3697,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (10, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3645,6 +3728,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (10, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3675,6 +3759,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (2, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3705,6 +3790,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (10, 21)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3735,6 +3821,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (2, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3765,6 +3852,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3795,6 +3883,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (3, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3825,6 +3914,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3855,6 +3945,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (3, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3885,6 +3976,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-5, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3915,6 +4007,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (7, -3)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3945,6 +4038,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (6, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -3975,6 +4069,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4005,6 +4100,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4035,6 +4131,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (6, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4065,6 +4162,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (-2, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4085,6 +4183,7 @@
       "exits": {
         "up": "celda_sup_-2_16",
         "down": "celda_sup_-2_14",
+        "left": "celda_sup_-3_15",
         "right": "celda_sup_-1_15"
       }
     },
@@ -4094,6 +4193,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (-1, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4124,6 +4224,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-2, 24)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4153,6 +4254,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-1, 24)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4182,6 +4284,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, -2)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4212,6 +4315,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, -1)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4236,41 +4340,13 @@
         "right": "celda_sup_11_-1"
       }
     },
-    "celda_sup_2_-6": {
-      "id": "celda_sup_2_-6",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Boca de Subte (2, -6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
-      "coords": {
-        "x": 2,
-        "y": -6
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/boca_subte_night.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "celda_sup_2_-5",
-        "down": "celda_sup_2_-7",
-        "right": "celda_sup_3_-6"
-      }
-    },
     "celda_sup_10_7": {
       "id": "celda_sup_10_7",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (10, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4301,6 +4377,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (2, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4331,6 +4408,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (10, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4361,6 +4439,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (2, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4391,6 +4470,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, -5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4411,7 +4491,6 @@
       "exits": {
         "up": "celda_sup_3_-4",
         "down": "celda_sup_3_-6",
-        "left": "celda_sup_2_-5",
         "right": "celda_sup_4_-5"
       }
     },
@@ -4421,6 +4500,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (3, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4451,6 +4531,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4481,6 +4562,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (7, -8)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4510,6 +4592,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (9, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4540,6 +4623,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-6, 22)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4563,42 +4647,13 @@
         "right": "celda_sup_-5_22"
       }
     },
-    "celda_sup_5_22": {
-      "id": "celda_sup_5_22",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Parada 2 (5, 22)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
-      "coords": {
-        "x": 5,
-        "y": 22
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/parada_dos.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "borracho_parada"
-      ],
-      "exits": {
-        "up": "celda_sup_5_23",
-        "down": "celda_sup_5_21",
-        "left": "celda_sup_4_22",
-        "right": "celda_sup_6_22"
-      }
-    },
     "celda_sup_9_20": {
       "id": "celda_sup_9_20",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (9, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4629,6 +4684,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (6, -4)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4659,6 +4715,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (6, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4689,6 +4746,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4719,6 +4777,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4749,6 +4808,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (6, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4779,6 +4839,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-2, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4799,6 +4860,7 @@
       "exits": {
         "up": "celda_sup_-2_11",
         "down": "celda_sup_-2_9",
+        "left": "celda_sup_-3_10",
         "right": "celda_sup_-1_10"
       }
     },
@@ -4808,6 +4870,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-1, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4838,6 +4901,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (6, 23)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4858,7 +4922,6 @@
       "exits": {
         "up": "celda_sup_6_24",
         "down": "celda_sup_6_22",
-        "left": "celda_sup_5_23",
         "right": "celda_sup_7_23"
       }
     },
@@ -4868,6 +4931,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (-2, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4888,6 +4952,7 @@
       "exits": {
         "up": "celda_sup_-2_20",
         "down": "celda_sup_-2_18",
+        "left": "celda_sup_-3_19",
         "right": "celda_sup_-1_19"
       }
     },
@@ -4897,6 +4962,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (-1, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4927,6 +4993,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, -7)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4957,6 +5024,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (10, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -4987,6 +5055,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (2, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5006,7 +5075,6 @@
       ],
       "exits": {
         "up": "celda_sup_2_-1",
-        "down": "celda_sup_2_-3",
         "left": "celda_sup_1_-2",
         "right": "celda_sup_3_-2"
       }
@@ -5017,6 +5085,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (2, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5047,6 +5116,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (10, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5077,6 +5147,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (2, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5107,6 +5178,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (2, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5137,6 +5209,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (9, -3)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5167,6 +5240,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (5, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5197,6 +5271,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (9, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5227,6 +5302,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (5, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5251,12 +5327,43 @@
         "right": "celda_sup_6_17"
       }
     },
+    "celda_sup_-3_13": {
+      "id": "celda_sup_-3_13",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Lateral Plaza (-3, 13)",
+      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 13
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_14",
+        "down": "celda_sup_-3_12",
+        "right": "celda_sup_-2_13"
+      }
+    },
     "celda_sup_9_15": {
       "id": "celda_sup_9_15",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (9, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5287,6 +5394,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-3, 22)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5316,6 +5424,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (9, 24)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5345,6 +5454,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Estación (6, 0)",
       "text": "Transitando por la zona de Lateral Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5375,6 +5485,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (6, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5405,6 +5516,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5435,6 +5547,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5465,6 +5578,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (6, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5495,6 +5609,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (-2, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5515,6 +5630,7 @@
       "exits": {
         "up": "celda_sup_-2_15",
         "down": "celda_sup_-2_13",
+        "left": "celda_sup_-3_14",
         "right": "celda_sup_-1_14"
       }
     },
@@ -5524,6 +5640,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (-1, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5554,6 +5671,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-2, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5584,6 +5702,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-1, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5614,6 +5733,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, -3)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5638,41 +5758,13 @@
         "right": "celda_sup_11_-3"
       }
     },
-    "celda_sup_2_-7": {
-      "id": "celda_sup_2_-7",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Boca de Subte (2, -7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
-      "coords": {
-        "x": 2,
-        "y": -7
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/boca_subte_night.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "celda_sup_2_-6",
-        "down": "celda_sup_2_-8",
-        "right": "celda_sup_3_-7"
-      }
-    },
     "celda_sup_10_6": {
       "id": "celda_sup_10_6",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (10, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5703,6 +5795,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (2, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5733,6 +5826,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (2, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5763,6 +5857,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (1, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5793,6 +5888,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (1, 24)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5822,6 +5918,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (9, -8)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5851,6 +5948,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5881,6 +5979,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (5, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5911,6 +6010,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (9, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5941,6 +6041,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (5, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5965,12 +6066,43 @@
         "right": "celda_sup_6_12"
       }
     },
+    "celda_sup_-3_8": {
+      "id": "celda_sup_-3_8",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Boca de Subte (-3, 8)",
+      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 8
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/entrada_subte_superficie.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_9",
+        "down": "celda_sup_-3_7",
+        "right": "celda_sup_-2_8"
+      }
+    },
     "celda_sup_9_10": {
       "id": "celda_sup_9_10",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (9, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -5995,34 +6127,34 @@
         "right": "celda_sup_10_10"
       }
     },
-    "celda_sup_5_21": {
-      "id": "celda_sup_5_21",
+    "celda_sup_-3_17": {
+      "id": "celda_sup_-3_17",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (5, 21)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "isDangerZone": false,
+      "title": "Kiosko 24hs (-3, 17)",
+      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
-        "x": 5,
-        "y": 21
+        "x": -3,
+        "y": 17
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/kiosko_24hs.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "chorro_kiosco"
       ],
       "exits": {
-        "up": "celda_sup_5_22",
-        "down": "celda_sup_5_20",
-        "left": "celda_sup_4_21",
-        "right": "celda_sup_6_21"
+        "up": "celda_sup_-3_18",
+        "down": "celda_sup_-3_16",
+        "right": "celda_sup_-2_17"
       }
     },
     "celda_sup_9_19": {
@@ -6031,6 +6163,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (9, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6061,6 +6194,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (6, -5)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6091,6 +6225,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (6, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6121,6 +6256,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6151,6 +6287,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6181,6 +6318,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (6, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6211,6 +6349,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-2, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6231,6 +6370,7 @@
       "exits": {
         "up": "celda_sup_-2_10",
         "down": "celda_sup_-2_8",
+        "left": "celda_sup_-3_9",
         "right": "celda_sup_-1_9"
       }
     },
@@ -6240,6 +6380,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-1, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6270,6 +6411,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (-2, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6290,6 +6432,7 @@
       "exits": {
         "up": "celda_sup_-2_19",
         "down": "celda_sup_-2_17",
+        "left": "celda_sup_-3_18",
         "right": "celda_sup_-1_18"
       }
     },
@@ -6299,6 +6442,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (-1, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6329,6 +6473,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, -8)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6358,6 +6503,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (12, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6381,41 +6527,13 @@
         "left": "celda_sup_11_20"
       }
     },
-    "celda_sup_2_-3": {
-      "id": "celda_sup_2_-3",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Boca de Subte (2, -3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
-      "coords": {
-        "x": 2,
-        "y": -3
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/boca_subte_night.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "celda_sup_2_-2",
-        "down": "celda_sup_2_-4",
-        "right": "celda_sup_3_-3"
-      }
-    },
     "celda_sup_1_10": {
       "id": "celda_sup_1_10",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (1, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6446,6 +6564,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6476,6 +6595,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (1, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6506,6 +6626,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-7, 24)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6535,6 +6656,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6564,6 +6686,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6594,6 +6717,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, -2)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6624,6 +6748,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, -1)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6654,6 +6779,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (9, -4)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6684,6 +6810,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6713,6 +6840,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (5, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6743,6 +6871,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6773,6 +6902,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (9, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6803,6 +6933,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (5, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6827,12 +6958,43 @@
         "right": "celda_sup_6_16"
       }
     },
+    "celda_sup_-3_12": {
+      "id": "celda_sup_-3_12",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Lateral Plaza (-3, 12)",
+      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 12
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_13",
+        "down": "celda_sup_-3_11",
+        "right": "celda_sup_-2_12"
+      }
+    },
     "celda_sup_9_14": {
       "id": "celda_sup_9_14",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (9, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6863,6 +7025,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6893,6 +7056,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6923,6 +7087,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (12, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6952,6 +7117,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (12, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -6975,40 +7141,13 @@
         "left": "celda_sup_11_15"
       }
     },
-    "celda_sup_2_-8": {
-      "id": "celda_sup_2_-8",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Boca de Subte (2, -8)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
-      "coords": {
-        "x": 2,
-        "y": -8
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/boca_subte_night.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "celda_sup_2_-7",
-        "right": "celda_sup_3_-8"
-      }
-    },
     "celda_sup_4_11": {
       "id": "celda_sup_4_11",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (4, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7039,6 +7178,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (12, 24)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7067,6 +7207,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7097,6 +7238,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7127,6 +7269,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (1, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7157,6 +7300,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (1, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7187,6 +7331,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, -7)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7217,6 +7362,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7247,6 +7393,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (5, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7277,6 +7424,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7306,6 +7454,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7336,6 +7485,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (5, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7366,6 +7516,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Estación (9, 0)",
       "text": "Transitando por la zona de Lateral Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7396,6 +7547,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7414,6 +7566,7 @@
         "punguista_once"
       ],
       "exits": {
+        "up": "celda_sup_-3_8",
         "down": "celda_sup_-3_6",
         "left": "celda_sup_-4_7",
         "right": "celda_sup_-2_7"
@@ -7425,6 +7578,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (9, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7449,12 +7603,43 @@
         "right": "celda_sup_10_9"
       }
     },
+    "celda_sup_-3_16": {
+      "id": "celda_sup_-3_16",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Kiosko 24hs (-3, 16)",
+      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 16
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/kiosko_24hs.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_17",
+        "down": "celda_sup_-3_15",
+        "right": "celda_sup_-2_16"
+      }
+    },
     "celda_sup_6_-6": {
       "id": "celda_sup_6_-6",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (6, -6)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7485,6 +7670,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (8, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7515,6 +7701,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (8, 22)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7545,6 +7732,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (0, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7575,6 +7763,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (11, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7605,6 +7794,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-8, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7634,6 +7824,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (12, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7663,6 +7854,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (4, -3)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7693,6 +7885,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (12, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7722,6 +7915,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (4, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7752,6 +7946,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (12, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7781,6 +7976,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (4, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7805,12 +8001,42 @@
         "right": "celda_sup_5_15"
       }
     },
+    "celda_sup_4_24": {
+      "id": "celda_sup_4_24",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": true,
+      "title": "Paseo Plaza (4, 24)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": 4,
+        "y": 24
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/paseo_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "down": "celda_sup_4_23",
+        "left": "celda_sup_3_24"
+      }
+    },
     "celda_sup_1_0": {
       "id": "celda_sup_1_0",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7841,6 +8067,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (1, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7871,6 +8098,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7901,6 +8129,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (1, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7931,6 +8160,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-7, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7961,6 +8191,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, -3)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -7991,6 +8222,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (9, -5)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8021,6 +8253,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8051,6 +8284,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (5, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8081,6 +8315,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8105,12 +8340,43 @@
         "right": "celda_sup_-2_2"
       }
     },
+    "celda_sup_-3_11": {
+      "id": "celda_sup_-3_11",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Lateral Plaza (-3, 11)",
+      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 11
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_2.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "punguista_once"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_12",
+        "down": "celda_sup_-3_10",
+        "right": "celda_sup_-2_11"
+      }
+    },
     "celda_sup_8_17": {
       "id": "celda_sup_8_17",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (8, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8141,6 +8407,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (0, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8171,6 +8438,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (11, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8201,6 +8469,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (0, 22)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8230,6 +8499,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (11, 22)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8260,6 +8530,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (4, -8)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8289,6 +8560,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (12, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8318,6 +8590,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (4, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8348,6 +8621,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (12, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8377,6 +8651,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (4, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8407,6 +8682,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (12, 23)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8436,6 +8712,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (4, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8466,6 +8743,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8496,6 +8774,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8526,6 +8805,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (1, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8556,6 +8836,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, -8)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8585,6 +8866,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (7, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8615,6 +8897,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (8, -6)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8645,6 +8928,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (8, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8675,6 +8959,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (8, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8705,6 +8990,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (11, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8735,6 +9021,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (8, 21)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8765,6 +9052,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8794,6 +9082,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (0, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8824,6 +9113,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (11, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8854,6 +9144,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (12, 0)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8883,6 +9174,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (12, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8912,6 +9204,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (4, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8942,6 +9235,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (4, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -8972,6 +9266,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9002,6 +9297,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9032,6 +9328,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (7, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9062,6 +9359,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (7, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9092,6 +9390,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (7, 24)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9121,6 +9420,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (8, -2)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9151,6 +9451,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (8, -1)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9181,6 +9482,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, -6)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9211,6 +9513,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (8, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9241,6 +9544,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (0, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9271,6 +9575,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (11, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9301,6 +9606,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (8, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9331,6 +9637,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (11, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9361,6 +9668,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (11, 21)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9391,6 +9699,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (12, -5)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9420,6 +9729,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (12, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9449,6 +9759,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (4, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9479,6 +9790,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (3, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9509,6 +9821,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Paseo Plaza (3, 22)",
       "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9529,7 +9842,7 @@
       "exits": {
         "up": "celda_sup_3_23",
         "left": "celda_sup_2_22",
-        "right": "celda_sup_4_22"
+        "right": "paseo_plaza_dos"
       }
     },
     "celda_sup_-4_1": {
@@ -9538,6 +9851,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9568,6 +9882,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (7, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9598,6 +9913,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (7, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9628,6 +9944,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (7, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9658,6 +9975,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (8, -7)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9688,6 +10006,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (8, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9718,6 +10037,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (0, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9747,6 +10067,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (0, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9777,6 +10098,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (8, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9807,6 +10129,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, -2)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9837,6 +10160,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, -1)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9867,6 +10191,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (0, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9897,6 +10222,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (11, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9927,6 +10253,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9956,6 +10283,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (11, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -9986,6 +10314,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (10, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10016,6 +10345,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (4, -5)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10046,6 +10376,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (3, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10076,6 +10407,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10106,6 +10438,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (3, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10136,6 +10469,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-5, 22)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10165,6 +10499,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (7, -4)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10195,6 +10530,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10225,6 +10561,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (7, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10255,6 +10592,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (7, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10285,6 +10623,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-4, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10315,6 +10654,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (7, 23)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10345,6 +10685,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (8, -3)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10375,6 +10716,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, -7)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10405,6 +10747,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (0, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10435,6 +10778,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (11, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10465,6 +10809,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10493,6 +10838,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10522,6 +10868,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10550,6 +10897,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (10, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10580,6 +10928,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (10, 24)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10609,6 +10958,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (2, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10638,6 +10988,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, -6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10658,7 +11009,6 @@
       "exits": {
         "up": "celda_sup_3_-5",
         "down": "celda_sup_3_-7",
-        "left": "celda_sup_2_-6",
         "right": "celda_sup_4_-6"
       }
     },
@@ -10668,6 +11018,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (3, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10698,6 +11049,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (3, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10728,6 +11080,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Estación (7, 0)",
       "text": "Transitando por la zona de Lateral Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10758,6 +11111,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (7, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10788,6 +11142,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (8, -8)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10817,6 +11172,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (6, 22)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10837,7 +11193,6 @@
       "exits": {
         "up": "celda_sup_6_23",
         "down": "celda_sup_6_21",
-        "left": "celda_sup_5_22",
         "right": "celda_sup_7_22"
       }
     },
@@ -10847,6 +11202,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, -3)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10877,6 +11233,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10906,6 +11263,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (10, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10936,6 +11294,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (10, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10966,6 +11325,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (2, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -10996,6 +11356,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (10, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11026,6 +11387,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (2, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11056,6 +11418,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Paseo Plaza (2, 24)",
       "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11085,6 +11448,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11115,6 +11479,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11145,6 +11510,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (3, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11175,6 +11541,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11205,6 +11572,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (3, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11235,6 +11603,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (7, -5)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11265,6 +11634,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-4, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11295,6 +11665,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (7, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11325,6 +11696,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (9, 23)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11355,6 +11727,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (6, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11385,6 +11758,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (6, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11415,6 +11789,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-2, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11435,6 +11810,7 @@
       "exits": {
         "up": "celda_sup_-2_14",
         "down": "celda_sup_-2_12",
+        "left": "celda_sup_-3_13",
         "right": "celda_sup_-1_13"
       }
     },
@@ -11444,6 +11820,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-1, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11474,6 +11851,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-2, 22)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11503,6 +11881,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-1, 22)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11532,6 +11911,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, -4)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11562,6 +11942,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (10, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11592,6 +11973,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (2, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11622,6 +12004,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (10, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11652,6 +12035,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (2, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11682,6 +12066,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (10, 23)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11712,6 +12097,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (2, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11742,6 +12128,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, -7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11762,7 +12149,6 @@
       "exits": {
         "up": "celda_sup_3_-6",
         "down": "celda_sup_3_-8",
-        "left": "celda_sup_2_-7",
         "right": "celda_sup_4_-7"
       }
     },
@@ -11772,6 +12158,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (3, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11802,6 +12189,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11831,6 +12219,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11861,6 +12250,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (3, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11891,6 +12281,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11920,6 +12311,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (5, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11938,7 +12330,6 @@
         "borracho_parada"
       ],
       "exits": {
-        "up": "celda_sup_5_21",
         "down": "celda_sup_5_19",
         "left": "paseo_plaza_uno",
         "right": "celda_sup_6_20"
@@ -11950,6 +12341,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (9, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -11980,6 +12372,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (6, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12010,6 +12403,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (6, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12040,6 +12434,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 8)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12060,6 +12455,7 @@
       "exits": {
         "up": "celda_sup_-2_9",
         "down": "celda_sup_-2_7",
+        "left": "celda_sup_-3_8",
         "right": "celda_sup_-1_8"
       }
     },
@@ -12069,6 +12465,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 8)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12099,6 +12496,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (6, 21)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12119,7 +12517,6 @@
       "exits": {
         "up": "celda_sup_6_22",
         "down": "celda_sup_6_20",
-        "left": "celda_sup_5_21",
         "right": "celda_sup_7_21"
       }
     },
@@ -12129,6 +12526,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (-2, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12149,6 +12547,7 @@
       "exits": {
         "up": "celda_sup_-2_18",
         "down": "celda_sup_-2_16",
+        "left": "celda_sup_-3_17",
         "right": "celda_sup_-1_17"
       }
     },
@@ -12158,6 +12557,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (-1, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12188,6 +12588,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, 0)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12212,41 +12613,13 @@
         "right": "celda_sup_11_0"
       }
     },
-    "celda_sup_2_-4": {
-      "id": "celda_sup_2_-4",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Boca de Subte (2, -4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
-      "coords": {
-        "x": 2,
-        "y": -4
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/boca_subte_night.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "celda_sup_2_-3",
-        "down": "celda_sup_2_-5",
-        "right": "celda_sup_3_-4"
-      }
-    },
     "celda_sup_10_9": {
       "id": "celda_sup_10_9",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (10, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12277,6 +12650,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (2, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12307,6 +12681,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (10, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12337,6 +12712,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (2, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12367,6 +12743,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Paseo Plaza (2, 23)",
       "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12397,6 +12774,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, -3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12417,7 +12795,6 @@
       "exits": {
         "up": "celda_sup_3_-2",
         "down": "celda_sup_3_-4",
-        "left": "celda_sup_2_-3",
         "right": "celda_sup_4_-3"
       }
     },
@@ -12427,6 +12804,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-5, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12457,6 +12835,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (9, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12487,6 +12866,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (5, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12517,6 +12897,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (9, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12547,6 +12928,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-6, 24)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12570,17 +12952,18 @@
         "right": "celda_sup_-5_24"
       }
     },
-    "celda_sup_5_24": {
-      "id": "celda_sup_5_24",
+    "celda_sup_-3_20": {
+      "id": "celda_sup_-3_20",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (5, 24)",
+      "isDangerZone": false,
+      "title": "Parada 2 (-3, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
-        "x": 5,
-        "y": 24
+        "x": -3,
+        "y": 20
       },
       "media": {
         "type": "image",
@@ -12594,9 +12977,8 @@
         "borracho_parada"
       ],
       "exits": {
-        "down": "celda_sup_5_23",
-        "left": "paseo_plaza_dos",
-        "right": "celda_sup_6_24"
+        "down": "celda_sup_-3_19",
+        "right": "celda_sup_-2_20"
       }
     },
     "celda_sup_9_22": {
@@ -12605,6 +12987,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (9, 22)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12635,6 +13018,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (6, -2)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12665,6 +13049,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (6, -1)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12695,6 +13080,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (6, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12725,6 +13111,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12755,6 +13142,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12785,6 +13173,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (6, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12815,6 +13204,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-2, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12835,6 +13225,7 @@
       "exits": {
         "up": "celda_sup_-2_13",
         "down": "celda_sup_-2_11",
+        "left": "celda_sup_-3_12",
         "right": "celda_sup_-1_12"
       }
     },
@@ -12844,6 +13235,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-1, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12874,6 +13266,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, -5)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12904,6 +13297,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (10, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12934,6 +13328,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (2, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12964,6 +13359,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (10, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -12994,6 +13390,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (2, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13024,6 +13421,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (2, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13054,6 +13452,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (3, -8)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13073,7 +13472,6 @@
       ],
       "exits": {
         "up": "celda_sup_3_-7",
-        "left": "celda_sup_2_-8",
         "right": "celda_sup_4_-8"
       }
     },
@@ -13083,6 +13481,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (1, 22)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13112,6 +13511,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13142,6 +13542,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (5, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13172,6 +13573,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (5, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13202,6 +13604,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13232,6 +13635,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (9, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13262,6 +13666,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (5, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13286,12 +13691,43 @@
         "right": "celda_sup_6_19"
       }
     },
+    "celda_sup_-3_15": {
+      "id": "celda_sup_-3_15",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Kiosko 24hs (-3, 15)",
+      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 15
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/kiosko_24hs.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_16",
+        "down": "celda_sup_-3_14",
+        "right": "celda_sup_-2_15"
+      }
+    },
     "celda_sup_9_17": {
       "id": "celda_sup_9_17",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (9, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13322,6 +13758,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (6, -7)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13352,6 +13789,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-3, 24)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13381,6 +13819,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (6, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13411,6 +13850,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13440,6 +13880,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13470,6 +13911,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13499,6 +13941,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13529,6 +13972,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (6, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13559,6 +14003,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13589,6 +14034,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13619,6 +14065,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (6, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13649,6 +14096,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (-2, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13669,6 +14117,7 @@
       "exits": {
         "up": "celda_sup_-2_17",
         "down": "celda_sup_-2_15",
+        "left": "celda_sup_-3_16",
         "right": "celda_sup_-1_16"
       }
     },
@@ -13678,6 +14127,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (-1, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13708,6 +14158,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (12, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13731,41 +14182,13 @@
         "left": "celda_sup_11_18"
       }
     },
-    "celda_sup_2_-5": {
-      "id": "celda_sup_2_-5",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Boca de Subte (2, -5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
-      "coords": {
-        "x": 2,
-        "y": -5
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/boca_subte_night.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "fisura_mauri"
-      ],
-      "exits": {
-        "up": "celda_sup_2_-4",
-        "down": "celda_sup_2_-6",
-        "right": "celda_sup_3_-5"
-      }
-    },
     "celda_sup_2_4": {
       "id": "celda_sup_2_4",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (2, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13796,6 +14219,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Paseo Plaza (4, 23)",
       "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13814,10 +14238,9 @@
         "punguista_once"
       ],
       "exits": {
-        "up": "paseo_plaza_dos",
-        "down": "celda_sup_4_22",
-        "left": "celda_sup_3_23",
-        "right": "celda_sup_5_23"
+        "up": "celda_sup_4_24",
+        "down": "paseo_plaza_dos",
+        "left": "celda_sup_3_23"
       }
     },
     "celda_sup_1_8": {
@@ -13826,6 +14249,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 8)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13856,6 +14280,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (1, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13886,6 +14311,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-7, 22)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13915,6 +14341,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, -4)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13945,6 +14372,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (9, -6)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -13975,6 +14403,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14005,6 +14434,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (5, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14035,6 +14465,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14065,6 +14496,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (9, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14095,6 +14527,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (5, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14119,12 +14552,43 @@
         "right": "celda_sup_6_14"
       }
     },
+    "celda_sup_-3_10": {
+      "id": "celda_sup_-3_10",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Lateral Plaza (-3, 10)",
+      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 10
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_11",
+        "down": "celda_sup_-3_9",
+        "right": "celda_sup_-2_10"
+      }
+    },
     "celda_sup_9_12": {
       "id": "celda_sup_9_12",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (9, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14155,6 +14619,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-6, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14179,17 +14644,18 @@
         "right": "celda_sup_-5_23"
       }
     },
-    "celda_sup_5_23": {
-      "id": "celda_sup_5_23",
+    "celda_sup_-3_19": {
+      "id": "celda_sup_-3_19",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (5, 23)",
+      "isDangerZone": false,
+      "title": "Parada 2 (-3, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
-        "x": 5,
-        "y": 23
+        "x": -3,
+        "y": 19
       },
       "media": {
         "type": "image",
@@ -14203,10 +14669,9 @@
         "borracho_parada"
       ],
       "exits": {
-        "up": "celda_sup_5_24",
-        "down": "celda_sup_5_22",
-        "left": "celda_sup_4_23",
-        "right": "celda_sup_6_23"
+        "up": "celda_sup_-3_20",
+        "down": "celda_sup_-3_18",
+        "right": "celda_sup_-2_19"
       }
     },
     "celda_sup_9_21": {
@@ -14215,6 +14680,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (9, 21)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14245,6 +14711,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (6, -3)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14275,6 +14742,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (6, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14305,6 +14773,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-2, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14335,6 +14804,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-1, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14365,6 +14835,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-2, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14385,6 +14856,7 @@
       "exits": {
         "up": "celda_sup_-2_12",
         "down": "celda_sup_-2_10",
+        "left": "celda_sup_-3_11",
         "right": "celda_sup_-1_11"
       }
     },
@@ -14394,6 +14866,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (-1, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14424,6 +14897,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (10, -6)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14454,6 +14928,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (12, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14483,6 +14958,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (12, 22)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14512,6 +14988,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (4, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14542,6 +15019,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14572,6 +15050,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (1, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14602,6 +15081,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14632,6 +15112,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, 0)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14662,6 +15143,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (9, -2)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14692,6 +15174,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (9, -1)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14722,6 +15205,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (5, 9)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14752,6 +15236,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, 5)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14782,6 +15267,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (9, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14812,6 +15298,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (5, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14836,12 +15323,43 @@
         "right": "celda_sup_6_18"
       }
     },
+    "celda_sup_-3_14": {
+      "id": "celda_sup_-3_14",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Kiosko 24hs (-3, 14)",
+      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 14
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/kiosko_24hs.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "chorro_kiosco"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_15",
+        "down": "celda_sup_-3_13",
+        "right": "celda_sup_-2_14"
+      }
+    },
     "celda_sup_9_16": {
       "id": "celda_sup_9_16",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (9, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14872,6 +15390,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (6, -8)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14901,6 +15420,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": true,
       "title": "Plaza Miserere (-3, 23)",
       "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14931,6 +15451,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (6, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14961,6 +15482,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (8, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -14991,6 +15513,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (12, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15020,6 +15543,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (12, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15049,6 +15573,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (4, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15073,42 +15598,13 @@
         "right": "celda_sup_5_13"
       }
     },
-    "celda_sup_4_22": {
-      "id": "celda_sup_4_22",
-      "nodeType": "step",
-      "navTitle": "·",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Paseo Plaza (4, 22)",
-      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
-      "coords": {
-        "x": 4,
-        "y": 22
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/paseo_plaza_2.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [
-        "punguista_once"
-      ],
-      "exits": {
-        "up": "celda_sup_4_23",
-        "down": "celda_sup_4_21",
-        "left": "celda_sup_3_22",
-        "right": "celda_sup_5_22"
-      }
-    },
     "celda_sup_1_-2": {
       "id": "celda_sup_1_-2",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15138,6 +15634,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15168,6 +15665,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15198,6 +15696,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, 3)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15228,6 +15727,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (1, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15258,6 +15758,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, -5)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15288,6 +15789,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (9, -7)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15318,6 +15820,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-6, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15348,6 +15851,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (5, 4)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15378,6 +15882,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, 0)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15408,6 +15913,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (9, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15438,6 +15944,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (5, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15462,12 +15969,43 @@
         "right": "celda_sup_6_13"
       }
     },
+    "celda_sup_-3_9": {
+      "id": "celda_sup_-3_9",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Lateral Plaza (-3, 9)",
+      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 9
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "vigilante_sarmiento"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_10",
+        "down": "celda_sup_-3_8",
+        "right": "celda_sup_-2_9"
+      }
+    },
     "celda_sup_8_6": {
       "id": "celda_sup_8_6",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (8, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15492,12 +16030,43 @@
         "right": "celda_sup_9_6"
       }
     },
+    "celda_sup_-3_18": {
+      "id": "celda_sup_-3_18",
+      "nodeType": "step",
+      "navTitle": "·",
+      "ui": "immersive",
+      "floor": 0,
+      "isDangerZone": false,
+      "title": "Parada 2 (-3, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "coords": {
+        "x": -3,
+        "y": 18
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/parada_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [
+        "borracho_parada"
+      ],
+      "exits": {
+        "up": "celda_sup_-3_19",
+        "down": "celda_sup_-3_17",
+        "right": "celda_sup_-2_18"
+      }
+    },
     "celda_sup_8_15": {
       "id": "celda_sup_8_15",
       "nodeType": "step",
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (8, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15528,6 +16097,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (0, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15558,6 +16128,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (11, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15588,6 +16159,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (8, 24)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15617,6 +16189,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (11, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15647,6 +16220,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (12, -6)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15676,6 +16250,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (12, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15705,6 +16280,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (12, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15734,6 +16310,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (4, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15764,6 +16341,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (12, 21)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15793,6 +16371,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (4, 17)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15823,6 +16402,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15853,6 +16433,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, -2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15882,6 +16463,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, -1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15912,6 +16494,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (1, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15942,6 +16525,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, 7)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -15971,6 +16555,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (1, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16000,6 +16585,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (7, 18)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16030,6 +16616,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-3, 4)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16060,6 +16647,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (8, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16090,6 +16678,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (8, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16120,6 +16709,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (0, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16150,6 +16740,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (11, 6)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16180,6 +16771,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (8, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16210,6 +16802,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (0, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16240,6 +16833,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (11, 15)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16270,6 +16864,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (11, 24)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16299,6 +16894,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (12, -2)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16328,6 +16924,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (12, -1)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16357,6 +16954,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (4, -6)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16387,6 +16985,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (12, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16416,6 +17015,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (4, 3)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16446,6 +17046,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (12, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16475,6 +17076,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (4, 12)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16505,6 +17107,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Portón de Entrada Plaza (4, 21)",
       "text": "Transitando por la zona de Portón de Entrada Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16523,9 +17126,8 @@
         "fisura_mauri"
       ],
       "exits": {
-        "up": "celda_sup_4_22",
-        "down": "paseo_plaza_uno",
-        "right": "celda_sup_5_21"
+        "up": "paseo_plaza_dos",
+        "down": "paseo_plaza_uno"
       }
     },
     "celda_sup_1_6": {
@@ -16534,6 +17136,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16564,6 +17167,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-7, 2)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16594,6 +17198,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (5, -6)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16624,6 +17229,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (7, 13)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16654,6 +17260,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (7, 22)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16684,6 +17291,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (11, -8)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16713,6 +17321,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (8, 5)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16743,6 +17352,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (0, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16773,6 +17383,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (11, 1)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16803,6 +17414,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (8, 14)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16833,6 +17445,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (0, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16863,6 +17476,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (11, 10)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16893,6 +17507,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (8, 23)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16923,6 +17538,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (-8, 6)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16952,6 +17568,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (0, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -16982,6 +17599,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (11, 19)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17012,6 +17630,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Alrededores Estación (12, -7)",
       "text": "Transitando por la zona de Alrededores Estación. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17041,6 +17660,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (12, 2)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17070,6 +17690,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (4, -2)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17100,6 +17721,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Estación Once (4, -1)",
       "text": "Transitando por la zona de Estación Once. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17130,6 +17752,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Lateral Plaza (12, 11)",
       "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17159,6 +17782,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (4, 7)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17189,6 +17813,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Kiosko 24hs (4, 16)",
       "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17219,6 +17844,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Boca de Subte (1, 1)",
       "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17249,6 +17875,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Parada 2 (3, 20)",
       "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17278,6 +17905,7 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
+      "isDangerZone": false,
       "title": "Dársena Paradas (7, 8)",
       "text": "Transitando por la zona de Dársena Paradas. Noche fría y sombras alargadas en Once.",
       "coords": {
@@ -17394,6 +18022,29 @@
       "enemies": [],
       "exits": {}
     },
+    "muro_sup_2_-7": {
+      "id": "muro_sup_2_-7",
+      "nodeType": "barrier",
+      "navTitle": "Edif.",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Edificio / Muro Urbano",
+      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
+      "coords": {
+        "x": 2,
+        "y": -7
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [],
+      "exits": {}
+    },
     "muro_sup_-6_10": {
       "id": "muro_sup_-6_10",
       "nodeType": "barrier",
@@ -17474,29 +18125,6 @@
       "coords": {
         "x": -5,
         "y": 18
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
-    "muro_sup_-3_15": {
-      "id": "muro_sup_-3_15",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 15
       },
       "media": {
         "type": "image",
@@ -17670,8 +18298,8 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-6_12": {
-      "id": "muro_sup_-6_12",
+    "muro_sup_2_-5": {
+      "id": "muro_sup_2_-5",
       "nodeType": "barrier",
       "navTitle": "Edif.",
       "ui": "immersive",
@@ -17679,8 +18307,8 @@
       "title": "Edificio / Muro Urbano",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -6,
-        "y": 12
+        "x": 2,
+        "y": -5
       },
       "media": {
         "type": "image",
@@ -17739,8 +18367,8 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-5_11": {
-      "id": "muro_sup_-5_11",
+    "muro_sup_-6_12": {
+      "id": "muro_sup_-6_12",
       "nodeType": "barrier",
       "navTitle": "Edif.",
       "ui": "immersive",
@@ -17748,8 +18376,8 @@
       "title": "Edificio / Muro Urbano",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -5,
-        "y": 11
+        "x": -6,
+        "y": 12
       },
       "media": {
         "type": "image",
@@ -17762,8 +18390,8 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-3_8": {
-      "id": "muro_sup_-3_8",
+    "muro_sup_-5_11": {
+      "id": "muro_sup_-5_11",
       "nodeType": "barrier",
       "navTitle": "Edif.",
       "ui": "immersive",
@@ -17771,8 +18399,8 @@
       "title": "Edificio / Muro Urbano",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -3,
-        "y": 8
+        "x": -5,
+        "y": 11
       },
       "media": {
         "type": "image",
@@ -17808,17 +18436,17 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-5_20": {
-      "id": "muro_sup_-5_20",
+    "muro_sup_5_21": {
+      "id": "muro_sup_5_21",
       "nodeType": "barrier",
-      "navTitle": "Edif.",
+      "navTitle": "Reja",
       "ui": "immersive",
       "floor": 0,
-      "title": "Edificio / Muro Urbano",
+      "title": "Reja Perimetral de Plaza Miserere",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -5,
-        "y": 20
+        "x": 5,
+        "y": 21
       },
       "media": {
         "type": "image",
@@ -17831,8 +18459,8 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-3_17": {
-      "id": "muro_sup_-3_17",
+    "muro_sup_-5_20": {
+      "id": "muro_sup_-5_20",
       "nodeType": "barrier",
       "navTitle": "Edif.",
       "ui": "immersive",
@@ -17840,8 +18468,8 @@
       "title": "Edificio / Muro Urbano",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -3,
-        "y": 17
+        "x": -5,
+        "y": 20
       },
       "media": {
         "type": "image",
@@ -18015,6 +18643,29 @@
       "enemies": [],
       "exits": {}
     },
+    "muro_sup_2_-3": {
+      "id": "muro_sup_2_-3",
+      "nodeType": "barrier",
+      "navTitle": "Edif.",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Edificio / Muro Urbano",
+      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
+      "coords": {
+        "x": 2,
+        "y": -3
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [],
+      "exits": {}
+    },
     "muro_sup_-6_14": {
       "id": "muro_sup_-6_14",
       "nodeType": "barrier",
@@ -18084,40 +18735,17 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-3_10": {
-      "id": "muro_sup_-3_10",
+    "muro_sup_5_23": {
+      "id": "muro_sup_5_23",
       "nodeType": "barrier",
-      "navTitle": "Edif.",
+      "navTitle": "Reja",
       "ui": "immersive",
       "floor": 0,
-      "title": "Edificio / Muro Urbano",
+      "title": "Reja Perimetral de Plaza Miserere",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -3,
-        "y": 10
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
-    "muro_sup_-3_19": {
-      "id": "muro_sup_-3_19",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 19
+        "x": 5,
+        "y": 23
       },
       "media": {
         "type": "image",
@@ -18360,29 +18988,6 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-3_12": {
-      "id": "muro_sup_-3_12",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 12
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
     "muro_sup_-3_21": {
       "id": "muro_sup_-3_21",
       "nodeType": "barrier",
@@ -18590,6 +19195,29 @@
       "enemies": [],
       "exits": {}
     },
+    "muro_sup_2_-8": {
+      "id": "muro_sup_2_-8",
+      "nodeType": "barrier",
+      "navTitle": "Edif.",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Edificio / Muro Urbano",
+      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
+      "coords": {
+        "x": 2,
+        "y": -8
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [],
+      "exits": {}
+    },
     "muro_sup_-6_9": {
       "id": "muro_sup_-6_9",
       "nodeType": "barrier",
@@ -18693,29 +19321,6 @@
       "coords": {
         "x": -5,
         "y": 17
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
-    "muro_sup_-3_14": {
-      "id": "muro_sup_-3_14",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 14
       },
       "media": {
         "type": "image",
@@ -19027,29 +19632,6 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-3_16": {
-      "id": "muro_sup_-3_16",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 16
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
     "muro_sup_-7_-6": {
       "id": "muro_sup_-7_-6",
       "nodeType": "barrier",
@@ -19234,29 +19816,6 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-3_9": {
-      "id": "muro_sup_-3_9",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 9
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
     "muro_sup_-5_21": {
       "id": "muro_sup_-5_21",
       "nodeType": "barrier",
@@ -19268,29 +19827,6 @@
       "coords": {
         "x": -5,
         "y": 21
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
-    "muro_sup_-3_18": {
-      "id": "muro_sup_-3_18",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 18
       },
       "media": {
         "type": "image",
@@ -19533,29 +20069,6 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-3_11": {
-      "id": "muro_sup_-3_11",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 11
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
     "muro_sup_1_-7": {
       "id": "muro_sup_1_-7",
       "nodeType": "barrier",
@@ -19751,6 +20264,29 @@
       "coords": {
         "x": 1,
         "y": -5
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [],
+      "exits": {}
+    },
+    "muro_sup_2_-6": {
+      "id": "muro_sup_2_-6",
+      "nodeType": "barrier",
+      "navTitle": "Edif.",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Edificio / Muro Urbano",
+      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
+      "coords": {
+        "x": 2,
+        "y": -6
       },
       "media": {
         "type": "image",
@@ -20062,8 +20598,8 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-6_13": {
-      "id": "muro_sup_-6_13",
+    "muro_sup_2_-4": {
+      "id": "muro_sup_2_-4",
       "nodeType": "barrier",
       "navTitle": "Edif.",
       "ui": "immersive",
@@ -20071,8 +20607,8 @@
       "title": "Edificio / Muro Urbano",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -6,
-        "y": 13
+        "x": 2,
+        "y": -4
       },
       "media": {
         "type": "image",
@@ -20096,6 +20632,52 @@
       "coords": {
         "x": -7,
         "y": -7
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [],
+      "exits": {}
+    },
+    "muro_sup_-6_13": {
+      "id": "muro_sup_-6_13",
+      "nodeType": "barrier",
+      "navTitle": "Edif.",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Edificio / Muro Urbano",
+      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
+      "coords": {
+        "x": -6,
+        "y": 13
+      },
+      "media": {
+        "type": "image",
+        "url": "/images/lateral_plaza_1.jpg",
+        "position": "center center",
+        "fit": "cover"
+      },
+      "audio": "/audio/dark_ambient_loop.mp3",
+      "hotspots": [],
+      "enemies": [],
+      "exits": {}
+    },
+    "muro_sup_5_22": {
+      "id": "muro_sup_5_22",
+      "nodeType": "barrier",
+      "navTitle": "Reja",
+      "ui": "immersive",
+      "floor": 0,
+      "title": "Reja Perimetral de Plaza Miserere",
+      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
+      "coords": {
+        "x": 5,
+        "y": 22
       },
       "media": {
         "type": "image",
@@ -20292,17 +20874,17 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-3_20": {
-      "id": "muro_sup_-3_20",
+    "muro_sup_5_24": {
+      "id": "muro_sup_5_24",
       "nodeType": "barrier",
-      "navTitle": "Edif.",
+      "navTitle": "Reja",
       "ui": "immersive",
       "floor": 0,
-      "title": "Edificio / Muro Urbano",
+      "title": "Reja Perimetral de Plaza Miserere",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -3,
-        "y": 20
+        "x": 5,
+        "y": 24
       },
       "media": {
         "type": "image",
@@ -20453,8 +21035,8 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-2_21": {
-      "id": "muro_sup_-2_21",
+    "muro_sup_-1_21": {
+      "id": "muro_sup_-1_21",
       "nodeType": "barrier",
       "navTitle": "Reja",
       "ui": "immersive",
@@ -20462,7 +21044,7 @@
       "title": "Reja Perimetral de Plaza Miserere",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -2,
+        "x": -1,
         "y": 21
       },
       "media": {
@@ -20476,8 +21058,8 @@
       "enemies": [],
       "exits": {}
     },
-    "muro_sup_-1_21": {
-      "id": "muro_sup_-1_21",
+    "muro_sup_-2_21": {
+      "id": "muro_sup_-2_21",
       "nodeType": "barrier",
       "navTitle": "Reja",
       "ui": "immersive",
@@ -20485,7 +21067,7 @@
       "title": "Reja Perimetral de Plaza Miserere",
       "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
       "coords": {
-        "x": -1,
+        "x": -2,
         "y": 21
       },
       "media": {
@@ -20602,29 +21184,6 @@
       "coords": {
         "x": -7,
         "y": -3
-      },
-      "media": {
-        "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
-        "position": "center center",
-        "fit": "cover"
-      },
-      "audio": "/audio/dark_ambient_loop.mp3",
-      "hotspots": [],
-      "enemies": [],
-      "exits": {}
-    },
-    "muro_sup_-3_13": {
-      "id": "muro_sup_-3_13",
-      "nodeType": "barrier",
-      "navTitle": "Edif.",
-      "ui": "immersive",
-      "floor": 0,
-      "title": "Edificio / Muro Urbano",
-      "text": "Un muro infranqueable y rejas de hierro forjado de 3 metros de altura. No hay paso.",
-      "coords": {
-        "x": -3,
-        "y": 13
       },
       "media": {
         "type": "image",
