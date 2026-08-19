@@ -501,8 +501,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#191e2b"
+        "type": "image",
+        "url": "/images/lateral_estacion_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -526,8 +528,10 @@
         "y": -4
       },
       "media": {
-        "type": "color",
-        "value": "#1c1824"
+        "type": "image",
+        "url": "/images/alrededores_estacion_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -551,8 +555,10 @@
         "y": -4
       },
       "media": {
-        "type": "color",
-        "value": "#1e1929"
+        "type": "image",
+        "url": "/images/alrededores_estacion_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -576,8 +582,10 @@
         "y": -8
       },
       "media": {
-        "type": "color",
-        "value": "#201b2c"
+        "type": "image",
+        "url": "/images/alrededores_estacion_3.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2237,8 +2245,10 @@
         "y": -1
       },
       "media": {
-        "type": "color",
-        "value": "#191e2b"
+        "type": "image",
+        "url": "/images/lateral_estacion_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2263,8 +2273,10 @@
         "y": -2
       },
       "media": {
-        "type": "color",
-        "value": "#191e2b"
+        "type": "image",
+        "url": "/images/lateral_estacion_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2289,8 +2301,10 @@
         "y": -3
       },
       "media": {
-        "type": "color",
-        "value": "#191e2b"
+        "type": "image",
+        "url": "/images/lateral_estacion_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2315,8 +2329,10 @@
         "y": -4
       },
       "media": {
-        "type": "color",
-        "value": "#1c1824"
+        "type": "image",
+        "url": "/images/alrededores_estacion_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2341,8 +2357,10 @@
         "y": -4
       },
       "media": {
-        "type": "color",
-        "value": "#1c1824"
+        "type": "image",
+        "url": "/images/alrededores_estacion_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2367,8 +2385,10 @@
         "y": -4
       },
       "media": {
-        "type": "color",
-        "value": "#1c1824"
+        "type": "image",
+        "url": "/images/alrededores_estacion_1.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2393,8 +2413,10 @@
         "y": -5
       },
       "media": {
-        "type": "color",
-        "value": "#1e1929"
+        "type": "image",
+        "url": "/images/alrededores_estacion_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2419,8 +2441,10 @@
         "y": -6
       },
       "media": {
-        "type": "color",
-        "value": "#1e1929"
+        "type": "image",
+        "url": "/images/alrededores_estacion_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2445,8 +2469,10 @@
         "y": -7
       },
       "media": {
-        "type": "color",
-        "value": "#1e1929"
+        "type": "image",
+        "url": "/images/alrededores_estacion_2.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
