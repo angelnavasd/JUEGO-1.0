@@ -200,9 +200,9 @@ export default function GameEngine() {
 
   // Solicitud de navegación con intercepción de reglas y zonas peligrosas/bloqueadas
   const handleNavigateRequest = (targetSceneId) => {
-    // REGLA 1: Zonas Bloqueadas (Entrada a Estación, Línea H y Transbordo Subterráneo Sarmiento)
+    // REGLA 1: Zonas Bloqueadas (Hall de Estación, Línea H y Transbordo Subterráneo Sarmiento)
     if (
-      targetSceneId.includes('entrada_estacion_trenes') ||
+      targetSceneId === 'entrada_estacion_trenes' ||
       targetSceneId.includes('subte_tren_sarmiento') ||
       targetSceneId.includes('subte_linea_h')
     ) {

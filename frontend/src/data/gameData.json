@@ -442,17 +442,19 @@
     },
     "estacion_trenes": {
       "id": "estacion_trenes",
-      "navTitle": "Estación",
+      "navTitle": "Entr. Est.",
       "ui": "immersive",
-      "title": "Estación de Trenes Once [Hall Central]",
-      "text": "El imponente hall de la Estación Once. Techos altos de hierro, andenes vacíos y ecos lejanos.",
+      "title": "Entrada Estación de Trenes Once [Exterior]",
+      "text": "Frente a los imponentes arcos de entrada de la Estación Once. Techos altos de hierro, andenes vacíos y ecos lejanos.",
       "coords": {
         "x": 4,
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#181d28"
+        "type": "image",
+        "url": "/images/estacion_trenes_entrada.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -468,10 +470,10 @@
     },
     "entrada_estacion_trenes": {
       "id": "entrada_estacion_trenes",
-      "navTitle": "Entr. Est.",
+      "navTitle": "Hall Est.",
       "ui": "immersive",
-      "title": "Entrada a Estación de Trenes [Zona Bloqueada]",
-      "text": "Portón principal de acceso a la estación de trenes. Persianas metálicas bajadas y candado pesado.",
+      "title": "Hall Central Estación de Trenes [Zona Bloqueada]",
+      "text": "El interior del hall central de la estación. Persianas bajas, molinetes cerrados y candado pesado.",
       "coords": {
         "x": 4,
         "y": -4
@@ -2067,8 +2069,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#181d28"
+        "type": "image",
+        "url": "/images/estacion_trenes_entrada.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2093,8 +2097,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#181d28"
+        "type": "image",
+        "url": "/images/estacion_trenes_entrada.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2119,8 +2125,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#181d28"
+        "type": "image",
+        "url": "/images/estacion_trenes_entrada.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2145,8 +2153,10 @@
         "y": -1
       },
       "media": {
-        "type": "color",
-        "value": "#181d28"
+        "type": "image",
+        "url": "/images/estacion_trenes_entrada.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2171,8 +2181,10 @@
         "y": -2
       },
       "media": {
-        "type": "color",
-        "value": "#181d28"
+        "type": "image",
+        "url": "/images/estacion_trenes_entrada.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2197,8 +2209,10 @@
         "y": -3
       },
       "media": {
-        "type": "color",
-        "value": "#181d28"
+        "type": "image",
+        "url": "/images/estacion_trenes_entrada.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
