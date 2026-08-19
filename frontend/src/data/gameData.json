@@ -237,7 +237,7 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs [Arriba 4]",
+      "title": "Kiosko 24hs [Tienda / Shop]",
       "text": "Un kiosco de chapa iluminado con un tubo fluorescente parpadeante en la esquina.",
       "coords": {
         "x": 0,
@@ -902,15 +902,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (0, 14)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (0, 14)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 0,
         "y": 14
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -1086,15 +1086,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (3, 15)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (3, 15)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 3,
         "y": 15
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -1943,15 +1943,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (3, 14)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (3, 14)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 3,
         "y": 14
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -2188,15 +2188,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (2, 17)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (2, 17)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 2,
         "y": 17
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -2466,15 +2466,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (-1, 15)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (-1, 15)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": -1,
         "y": 15
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -3138,15 +3138,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (2, 16)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (2, 16)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 2,
         "y": 16
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -3262,15 +3262,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (5, 17)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (5, 17)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 5,
         "y": 17
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -3415,15 +3415,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (-1, 14)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (-1, 14)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": -1,
         "y": 14
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -3631,15 +3631,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (1, 15)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (1, 15)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 1,
         "y": 15
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -4365,15 +4365,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (5, 16)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (5, 16)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 5,
         "y": 16
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -4580,15 +4580,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (1, 14)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (1, 14)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 1,
         "y": 14
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -4977,15 +4977,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (4, 15)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (4, 15)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 4,
         "y": 15
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -5744,15 +5744,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (0, 17)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (0, 17)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 0,
         "y": 17
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -5836,15 +5836,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (4, 14)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (4, 14)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 4,
         "y": 14
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -6698,15 +6698,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (3, 17)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (3, 17)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 3,
         "y": 17
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -7370,15 +7370,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (2, 15)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (2, 15)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 2,
         "y": 15
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -7554,15 +7554,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (3, 16)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (3, 16)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 3,
         "y": 16
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -8194,15 +8194,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (-1, 17)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (-1, 17)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": -1,
         "y": 17
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -8286,15 +8286,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (2, 14)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (2, 14)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 2,
         "y": 14
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -8440,15 +8440,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (5, 15)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (5, 15)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 5,
         "y": 15
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -9232,15 +9232,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (-1, 16)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (-1, 16)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": -1,
         "y": 16
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -9354,15 +9354,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (1, 17)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (1, 17)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 1,
         "y": 17
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -9570,15 +9570,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (5, 14)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (5, 14)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 5,
         "y": 14
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -10338,15 +10338,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (1, 16)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (1, 16)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 1,
         "y": 16
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -10707,15 +10707,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (4, 17)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (4, 17)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 4,
         "y": 17
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -11014,15 +11014,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (0, 15)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (0, 15)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 0,
         "y": 15
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
@@ -11685,15 +11685,15 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Kiosko 24hs (4, 16)",
-      "text": "Transitando por la zona de Kiosko 24hs. Noche fría y sombras alargadas en Once.",
+      "title": "Avenida Rivadavia (4, 16)",
+      "text": "Transitando por la vereda de Avenida Rivadavia frente al Kiosko 24hs.",
       "coords": {
         "x": 4,
         "y": 16
       },
       "media": {
         "type": "image",
-        "url": "/images/kiosko_24hs.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
