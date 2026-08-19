@@ -169,8 +169,10 @@
         "y": 0
       },
       "media": {
-        "type": "color",
-        "value": "#1e112d"
+        "type": "image",
+        "url": "/images/tunel_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -195,8 +197,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1285,8 +1289,10 @@
         "y": 1
       },
       "media": {
-        "type": "color",
-        "value": "#1e112d"
+        "type": "image",
+        "url": "/images/tunel_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1311,8 +1317,10 @@
         "y": 2
       },
       "media": {
-        "type": "color",
-        "value": "#1e112d"
+        "type": "image",
+        "url": "/images/tunel_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1337,8 +1345,10 @@
         "y": 3
       },
       "media": {
-        "type": "color",
-        "value": "#1e112d"
+        "type": "image",
+        "url": "/images/tunel_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1363,8 +1373,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1389,8 +1401,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1415,8 +1429,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1441,8 +1457,10 @@
         "y": 5
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1467,8 +1485,10 @@
         "y": 6
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1493,8 +1513,10 @@
         "y": 7
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1519,8 +1541,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1545,8 +1569,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1571,8 +1597,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#221233"
+        "type": "image",
+        "url": "/images/molinete.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
