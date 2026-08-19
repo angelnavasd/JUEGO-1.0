@@ -335,8 +335,10 @@
         "y": 12
       },
       "media": {
-        "type": "color",
-        "value": "#0a2c46"
+        "type": "image",
+        "url": "/images/anden_linea_a_tres.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
