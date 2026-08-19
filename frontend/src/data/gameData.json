@@ -626,8 +626,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#152430"
+        "type": "image",
+        "url": "/images/parada_tres.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2619,8 +2621,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#152430"
+        "type": "image",
+        "url": "/images/parada_tres.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2645,8 +2649,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#152430"
+        "type": "image",
+        "url": "/images/parada_tres.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -2671,8 +2677,10 @@
         "y": 4
       },
       "media": {
-        "type": "color",
-        "value": "#152430"
+        "type": "image",
+        "url": "/images/parada_tres.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
