@@ -309,8 +309,10 @@
         "y": 8
       },
       "media": {
-        "type": "color",
-        "value": "#09263c"
+        "type": "image",
+        "url": "/images/anden_linea_a_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1775,8 +1777,10 @@
         "y": 9
       },
       "media": {
-        "type": "color",
-        "value": "#09263c"
+        "type": "image",
+        "url": "/images/anden_linea_a_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1801,8 +1805,10 @@
         "y": 10
       },
       "media": {
-        "type": "color",
-        "value": "#09263c"
+        "type": "image",
+        "url": "/images/anden_linea_a_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
@@ -1827,8 +1833,10 @@
         "y": 11
       },
       "media": {
-        "type": "color",
-        "value": "#09263c"
+        "type": "image",
+        "url": "/images/anden_linea_a_dos.jpg",
+        "position": "center center",
+        "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
