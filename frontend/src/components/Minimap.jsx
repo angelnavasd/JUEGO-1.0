@@ -22,9 +22,9 @@ function getZoneStyles(sceneId, isCurrent, nodeType) {
     return 'bg-[#0d0d12] border border-[#1f1f28] text-zinc-600/80 cursor-default select-none z-0';
   }
 
-  // 2. Kiosko 24hs (Shop / Tienda - Verde Esmeralda Mercader Único)
+  // 2. Kiosko 24hs (Shop / Tienda - Rosa Neón 24hs 100% Único)
   if (sceneId === 'kiosko') {
-    return 'bg-[#064e3b] border-[#10b981] text-[#a7f3d0] hover:border-[#34d399] shadow-[0_0_14px_rgba(16,185,129,0.7)] font-black z-25';
+    return 'bg-[#3b0724] border-[#ec4899] text-[#fbcfe8] hover:border-[#f472b6] shadow-[0_0_14px_rgba(236,72,153,0.75)] font-black z-25';
   }
 
   const sceneObj = gameData.scenes[sceneId];
@@ -396,8 +396,8 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
                 <span className="flex items-center gap-1 text-[7.5px] text-blue-400">
                   <span className="w-1.5 h-1.5 rounded-full bg-blue-500" /> Vía Pública
                 </span>
-                <span className="flex items-center gap-1 text-[7.5px] text-emerald-400">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" /> Kiosco (Shop)
+                <span className="flex items-center gap-1 text-[7.5px] text-pink-400">
+                  <span className="w-1.5 h-1.5 rounded-full bg-pink-500" /> Kiosco (Shop)
                 </span>
                 <span className="flex items-center gap-1 text-[7.5px] text-cyan-300">
                   <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" /> Estación
