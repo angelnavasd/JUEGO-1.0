@@ -3,48 +3,40 @@ import gameData from '../data/gameData.json';
 
 const allScenes = Object.values(gameData.scenes).filter((s) => s.coords);
 
-const VIEW_SIZE = 240;  // 240px x 240px de visor cuadrado
-const STEP = 22;        // 22px por paso en la cuadrícula expandida
-const MACRO_SIZE = 26;  // 26px para Macro-Nodos (Landmarks)
-const MICRO_SIZE = 10;  // 10px para Micro-Nodos (Steps)
+const VIEW_SIZE = 240;   // 240px x 240px de visor cuadrado
+const STEP = 18;         // 18px por celda de cuadrícula
+const MACRO_SIZE = 24;   // 24px para Landmarks destacados
+const MICRO_SIZE = 16;   // 16px para celdas/baldosas de tránsito
+const BARRIER_SIZE = 16; // 16px para bloques de muros/rejas
 
-const ZOOM_LEVELS = [0.5, 0.75, 1.0, 1.25, 1.5, 2.0];
+const ZOOM_LEVELS = [0.6, 0.8, 1.0, 1.25, 1.5, 2.0];
 
-// Función para obtener el color según la zona y tipo de nodo
+// Función para obtener el color y estilo táctico según la zona y tipo de nodo
 function getZoneStyles(sceneId, isCurrent, nodeType) {
   if (isCurrent) {
-    return 'bg-emerald-950 border-emerald-400 shadow-[0_0_18px_rgba(52,211,153,0.95)] z-30 text-white font-extrabold scale-110';
+    return 'bg-emerald-600 border-emerald-300 shadow-[0_0_14px_rgba(52,211,153,0.9)] z-30 text-white font-extrabold scale-105';
+  }
+
+  // 1. Bloques de Barreras Físicas / Muros / Rejas
+  if (nodeType === 'barrier' || sceneId.startsWith('muro_')) {
+    return 'bg-[#0a0a0d] border border-[#1e1e24] text-zinc-700/80 cursor-default opacity-80 select-none z-0';
   }
 
   const sceneObj = gameData.scenes[sceneId];
   const isStep = nodeType === 'step';
 
-  // 1. Andenes y Vías Línea A (Nivel -2)
+  // 2. Andenes y Vías Línea A (Nivel -2)
   if (
     sceneObj?.floor === -2 ||
     sceneId.includes('linea_a_') ||
     sceneId.includes('anden_linea_a')
   ) {
     return isStep
-      ? 'bg-[#082030] border-[#38bdf8]/60 hover:border-[#38bdf8] z-10'
-      : 'bg-[#0c2b3d] border-[#38bdf8] text-[#bae6fd] hover:border-[#7dd3fc] hover:bg-[#113950] z-20';
+      ? 'bg-[#081e2b] border-[#0e3a53] text-[#7dd3fc] hover:bg-[#0c2b3d] z-10'
+      : 'bg-[#0c2e42] border-[#38bdf8] text-[#bae6fd] hover:border-[#7dd3fc] shadow-[0_0_8px_rgba(56,189,248,0.3)] z-20';
   }
 
-  // 2. Línea H (Amarillo)
-  if (sceneId.includes('linea_h')) {
-    return isStep
-      ? 'bg-[#201d08] border-[#eab308]/60 hover:border-[#eab308] z-10'
-      : 'bg-[#2e260a] border-[#eab308] text-[#fef08a] hover:border-[#fde047] hover:bg-[#3d330e] z-20';
-  }
-
-  // 3. Tren Sarmiento (Gris)
-  if (sceneId.includes('sarmiento')) {
-    return isStep
-      ? 'bg-[#18181b] border-[#a1a1aa]/60 hover:border-[#a1a1aa] z-10'
-      : 'bg-[#27272a] border-[#a1a1aa] text-[#f4f4f5] hover:border-[#d4d4d8] hover:bg-[#3f3f46] z-20';
-  }
-
-  // 4. Vestíbulo Subte / Túneles (Nivel -1 Púrpura)
+  // 3. Vestíbulo Subte / Túneles (Nivel -1 Púrpura)
   if (
     sceneObj?.floor === -1 ||
     sceneId.includes('subte_') ||
@@ -52,22 +44,22 @@ function getZoneStyles(sceneId, isCurrent, nodeType) {
     sceneId.includes('molinete')
   ) {
     return isStep
-      ? 'bg-[#1c0a26] border-[#a855f7]/60 hover:border-[#a855f7] z-10'
-      : 'bg-[#260e33] border-[#a855f7] text-[#e9d5ff] hover:border-[#c084fc] hover:bg-[#38144b] z-20';
+      ? 'bg-[#180a22] border-[#2e1442] text-[#d8b4fe] hover:bg-[#220d30] z-10'
+      : 'bg-[#260e33] border-[#a855f7] text-[#f3e8ff] hover:border-[#c084fc] shadow-[0_0_8px_rgba(168,85,247,0.3)] z-20';
   }
 
-  // 5. Estación de Trenes y Alrededores (Celeste / Cyan)
+  // 4. Estación de Trenes y Alrededores (Cyan Táctico)
   if (
     sceneId.includes('estacion') ||
     sceneId.includes('alrededores') ||
     (sceneObj?.coords?.x >= 4 && sceneObj?.coords?.y <= 0 && sceneObj?.floor === 0)
   ) {
     return isStep
-      ? 'bg-[#041c24] border-[#06b6d4]/60 hover:border-[#06b6d4] z-10'
-      : 'bg-[#062630] border-[#06b6d4] text-[#a5f3fc] hover:border-[#22d3ee] hover:bg-[#0c3846] z-20';
+      ? 'bg-[#041a22] border-[#083344] text-[#67e8f9] hover:bg-[#062430] z-10'
+      : 'bg-[#083344] border-[#06b6d4] text-[#cffafe] hover:border-[#22d3ee] shadow-[0_0_8px_rgba(6,182,212,0.3)] z-20';
   }
 
-  // 6. Dársenas Este (Paradas 3, 4 y 5 - Amarillo)
+  // 5. Dársenas Centrales (Amarillo Cálido)
   if (
     sceneId.includes('parada_tres') ||
     sceneId.includes('parada_cuatro') ||
@@ -75,25 +67,25 @@ function getZoneStyles(sceneId, isCurrent, nodeType) {
     (sceneObj?.coords?.x >= 2 && sceneObj?.coords?.y >= 1 && sceneObj?.coords?.y <= 8 && sceneObj?.floor === 0)
   ) {
     return isStep
-      ? 'bg-[#1f1e0a] border-[#eab308]/60 hover:border-[#eab308] z-10'
-      : 'bg-[#2a290d] border-[#eab308] text-[#fef08a] hover:border-[#fde047] hover:bg-[#383612] z-20';
+      ? 'bg-[#1a1705] border-[#362e08] text-[#fde047] hover:bg-[#242008] z-10'
+      : 'bg-[#2e260a] border-[#eab308] text-[#fef08a] hover:border-[#fde047] shadow-[0_0_8px_rgba(234,179,8,0.3)] z-20';
   }
 
-  // 7. Plaza Once & Paseos (Naranja / Cobre)
+  // 6. Plaza Once & Paseos (Naranja / Cobre Suave)
   if (
     ((sceneId.includes('plaza_') || sceneId.includes('paseo_')) &&
       !sceneId.includes('plaza_miserere_lateral')) ||
-    (sceneObj?.coords?.y >= 20 && sceneObj?.coords?.x <= 4 && sceneObj?.floor === 0)
+    (sceneObj?.coords?.y >= 21 && sceneObj?.coords?.x <= 4 && sceneObj?.floor === 0)
   ) {
     return isStep
-      ? 'bg-[#241005] border-[#ea580c]/60 hover:border-[#ea580c] z-10'
-      : 'bg-[#331707] border-[#ea580c] text-[#fdba74] hover:border-[#fb923c] hover:bg-[#431f0a] z-20';
+      ? 'bg-[#1e0e05] border-[#3d1d0a] text-[#fdba74] hover:bg-[#2b1307] z-10'
+      : 'bg-[#3b1708] border-[#ea580c] text-[#ffedd5] hover:border-[#fb923c] shadow-[0_0_8px_rgba(234,88,12,0.3)] z-20';
   }
 
-  // 8. Vía Pública / Subte Superficie / Paradas 1 y 2 (Azul)
+  // 7. Vía Pública / Calles y Avenidas (Gris Azulado Suave)
   return isStep
-    ? 'bg-[#081526] border-[#2563eb]/60 hover:border-[#2563eb] z-10'
-    : 'bg-[#0b1c33] border-[#2563eb] text-[#93c5fd] hover:border-[#60a5fa] hover:bg-[#102747] z-20';
+    ? 'bg-[#09111c] border-[#132238] text-[#93c5fd] hover:bg-[#0f1d30] z-10'
+    : 'bg-[#0f233d] border-[#2563eb] text-[#dbeafe] hover:border-[#60a5fa] shadow-[0_0_8px_rgba(37,99,235,0.3)] z-20';
 }
 
 function MinimapComponent({ currentSceneId, onNavigate }) {
@@ -110,8 +102,10 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
     return allScenes.filter((s) => (s.floor ?? 0) === currentFloor);
   }, [currentFloor]);
 
-  // Calcular las líneas de conexión entre escenas del piso actual
+  // Líneas de conexión solo para pisos subterráneos donde hay pasillos aislados
   const connections = useMemo(() => {
+    if (currentFloor === 0) return []; // En superficie la grilla continua se lee por celdas sin líneas que generen efecto moiré
+
     const lines = [];
     const processedPairs = new Set();
     const floorSceneMap = new Map(floorScenes.map((s) => [s.id, s]));
@@ -137,7 +131,7 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
     });
 
     return lines;
-  }, [floorScenes]);
+  }, [floorScenes, currentFloor]);
 
   const handleZoomIn = (e) => {
     e.stopPropagation();
@@ -191,7 +185,7 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
               ? 'RADAR · NIVEL -2 (ANDÉN A)'
               : currentFloor === -1
               ? 'RADAR · NIVEL -1 (SUBTE)'
-              : 'RADAR · NIVEL 0'}
+              : 'RADAR · SUPERFICIE ONCE'}
           </span>
         </div>
 
@@ -229,37 +223,37 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
       {/* Visor Cuadrado Grande con Zoom */}
       {!isCollapsed && (
         <>
-          <div className="relative w-full h-60 bg-black/95 rounded-xs border border-zinc-800 overflow-hidden">
-            {/* Retícula de fondo */}
-            <div className="absolute inset-0 bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:16px_16px] opacity-25 pointer-events-none" />
+          <div className="relative w-full h-60 bg-[#050508] rounded-xs border border-zinc-800/90 overflow-hidden shadow-inner">
+            {/* Retícula suave táctica */}
+            <div className="absolute inset-0 bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:18px_18px] opacity-20 pointer-events-none" />
 
-            {/* Mira central fija */}
+            {/* Mira central táctica */}
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-20">
               <div
-                className={`w-10 h-10 border rounded-full ${
+                className={`w-8 h-8 border rounded-full ${
                   currentFloor === -2
-                    ? 'border-sky-400/40'
+                    ? 'border-sky-400/30'
                     : currentFloor === -1
-                    ? 'border-purple-500/40'
-                    : 'border-emerald-500/35'
+                    ? 'border-purple-500/30'
+                    : 'border-emerald-500/25'
                 }`}
               />
               <div
                 className={`absolute w-full h-[1px] ${
                   currentFloor === -2
-                    ? 'bg-sky-400/25'
+                    ? 'bg-sky-400/20'
                     : currentFloor === -1
-                    ? 'bg-purple-500/25'
-                    : 'bg-emerald-500/20'
+                    ? 'bg-purple-500/20'
+                    : 'bg-emerald-500/15'
                 }`}
               />
               <div
                 className={`absolute h-full w-[1px] ${
                   currentFloor === -2
-                    ? 'bg-sky-400/25'
+                    ? 'bg-sky-400/20'
                     : currentFloor === -1
-                    ? 'bg-purple-500/25'
-                    : 'bg-emerald-500/20'
+                    ? 'bg-purple-500/20'
+                    : 'bg-emerald-500/15'
                 }`}
               />
             </div>
@@ -279,27 +273,35 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
                   transform: `translate3d(${centerX}px, ${centerY}px, 0)`,
                 }}
               >
-                {/* CAPA SVG: LÍNEAS DE CONEXIÓN ENTRE ESCENAS */}
-                <svg className="absolute inset-0 pointer-events-none overflow-visible z-0">
-                  {connections.map((conn) => (
-                    <line
-                      key={conn.key}
-                      x1={conn.x1}
-                      y1={conn.y1}
-                      x2={conn.x2}
-                      y2={conn.y2}
-                      stroke="#475569"
-                      strokeWidth="2.5"
-                      strokeLinecap="round"
-                    />
-                  ))}
-                </svg>
+                {/* CAPA SVG: LÍNEAS DE CONEXIÓN SUBTERRÁNEAS */}
+                {connections.length > 0 && (
+                  <svg className="absolute inset-0 pointer-events-none overflow-visible z-0">
+                    {connections.map((conn) => (
+                      <line
+                        key={conn.key}
+                        x1={conn.x1}
+                        y1={conn.y1}
+                        x2={conn.x2}
+                        y2={conn.y2}
+                        stroke="#334155"
+                        strokeWidth="1.5"
+                        strokeLinecap="round"
+                      />
+                    ))}
+                  </svg>
+                )}
 
-                {/* NODOS DE CADA ESCENA (LANDMARKS GRANDES vs STEPS CHICOS) */}
+                {/* NODOS DE CADA ESCENA (LANDMARKS, CELDAS Y BARRERAS/MUROS) */}
                 {floorScenes.map((scene) => {
                   const isCurrent = scene.id === currentSceneId;
+                  const isBarrier = scene.nodeType === 'barrier' || scene.id.startsWith('muro_');
                   const isStep = scene.nodeType === 'step';
-                  const size = isStep ? MICRO_SIZE : MACRO_SIZE;
+                  const isLandmark = scene.nodeType === 'landmark' && !isBarrier;
+
+                  let size = MICRO_SIZE;
+                  if (isLandmark) size = MACRO_SIZE;
+                  if (isBarrier) size = BARRIER_SIZE;
+
                   const left = scene.coords.x * STEP + (STEP - size) / 2;
                   const top = -scene.coords.y * STEP + (STEP - size) / 2;
                   const zoneStyle = getZoneStyles(scene.id, isCurrent, scene.nodeType);
@@ -307,10 +309,14 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
                   return (
                     <div
                       key={scene.id}
-                      onClick={() => onNavigate && onNavigate(scene.id)}
+                      onClick={() => !isBarrier && onNavigate && onNavigate(scene.id)}
                       title={`${scene.title} (${scene.coords.x}, ${scene.coords.y})`}
-                      className={`absolute rounded-xs flex flex-col items-center justify-center cursor-pointer select-none transition-transform ${
-                        isStep ? 'border' : 'border-2 p-0.5'
+                      className={`absolute rounded-[2px] flex flex-col items-center justify-center select-none transition-all ${
+                        isBarrier
+                          ? 'border border-[#1a1a22]'
+                          : isLandmark
+                          ? 'border-2 p-0.5 shadow-md cursor-pointer'
+                          : 'border border-black/30 cursor-pointer'
                       } ${zoneStyle}`}
                       style={{
                         left: `${left}px`,
@@ -320,18 +326,22 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
                         boxSizing: 'border-box',
                       }}
                     >
-                      {/* Punto indicador en la celda activa */}
+                      {/* Indicador de posición activa del jugador */}
                       {isCurrent && (
-                        <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399] absolute -top-1 -right-1" />
+                        <span className="w-2 h-2 rounded-full bg-white shadow-[0_0_6px_#fff] absolute -top-1 -right-1" />
                       )}
 
-                      {/* Iniciales en Landmark o punto en Step */}
-                      {!isStep ? (
-                        <span className="font-mono text-[8px] font-bold text-center leading-none truncate w-full">
+                      {/* Icono de Muro / Reja */}
+                      {isBarrier ? (
+                        <span className="font-mono text-[7px] text-zinc-600 font-bold select-none">
+                          ✕
+                        </span>
+                      ) : isLandmark ? (
+                        <span className="font-mono text-[8px] font-black text-center leading-none truncate w-full tracking-tighter">
                           {scene.navTitle ? scene.navTitle.slice(0, 4).toUpperCase() : scene.id.slice(0, 4)}
                         </span>
                       ) : (
-                        <span className="w-1 h-1 rounded-full bg-current opacity-70" />
+                        <span className="w-1 h-1 rounded-full bg-current opacity-40" />
                       )}
                     </div>
                   );
@@ -364,7 +374,7 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
             ) : (
               <div className="flex flex-wrap items-center gap-2">
                 <span className="flex items-center gap-1 text-[7.5px] text-blue-400">
-                  <span className="w-1.5 h-1.5 rounded-full bg-blue-500" /> Vía Pública
+                  <span className="w-1.5 h-1.5 rounded-full bg-blue-500" /> Calles
                 </span>
                 <span className="flex items-center gap-1 text-[7.5px] text-cyan-300">
                   <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" /> Estación
@@ -373,7 +383,10 @@ function MinimapComponent({ currentSceneId, onNavigate }) {
                   <span className="w-1.5 h-1.5 rounded-full bg-yellow-400" /> Dársenas
                 </span>
                 <span className="flex items-center gap-1 text-[7.5px] text-orange-400">
-                  <span className="w-1.5 h-1.5 rounded-full bg-orange-500" /> Plazas
+                  <span className="w-1.5 h-1.5 rounded-full bg-orange-500" /> Plaza
+                </span>
+                <span className="flex items-center gap-1 text-[7.5px] text-zinc-500">
+                  <span className="font-bold">✕</span> Muro/Reja
                 </span>
               </div>
             )}
