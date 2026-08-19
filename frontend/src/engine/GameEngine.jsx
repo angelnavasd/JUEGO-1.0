@@ -214,17 +214,24 @@ export default function GameEngine() {
       return;
     }
 
-    // REGLA 2: Advertencia de zona de alto nivel ÚNICAMENTE al ENTRAR desde Paseo Plaza 1 hacia Paseo Plaza 2
-    if (
-      currentSceneId === 'paseo_plaza_uno' &&
-      (targetSceneId === 'tramo_paseo_plaza_uno_paseo_plaza_dos_1' || targetSceneId.includes('paseo_plaza_dos'))
-    ) {
+    // REGLA 2: Advertencia de zona de alto nivel ÚNICAMENTE al ENTRAR a Plaza Once a través del portón
+    const currentScene = gameData.scenes[currentSceneId];
+    const targetScene = gameData.scenes[targetSceneId];
+    
+    const isEnteringPlaza =
+      currentScene?.floor === 0 &&
+      targetScene?.floor === 0 &&
+      currentScene?.coords?.y <= 20 &&
+      targetScene?.coords?.y >= 21 &&
+      targetScene?.coords?.x <= 4;
+
+    if (isEnteringPlaza) {
       setDangerWarning({
         isBlocked: false,
         targetScene: targetSceneId,
-        fallbackScene: 'parada_dos',
+        fallbackScene: currentSceneId || 'parada_dos',
         title: '⚠️ ZONA DE ALTO PELIGRO',
-        text: 'Los hostiles a partir de Paseo Plaza 2 son de nivel alto.',
+        text: 'Los hostiles dentro de Plaza Miserere son de nivel alto.',
       });
       return;
     }

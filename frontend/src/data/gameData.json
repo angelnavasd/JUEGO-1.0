@@ -1350,7 +1350,6 @@
         "borracho_parada"
       ],
       "exits": {
-        "up": "celda_sup_0_21",
         "down": "celda_sup_0_19",
         "left": "celda_sup_-1_20",
         "right": "celda_sup_1_20"
@@ -1676,8 +1675,7 @@
       ],
       "exits": {
         "down": "celda_sup_4_23",
-        "left": "celda_sup_3_24",
-        "right": "celda_sup_5_24"
+        "left": "celda_sup_3_24"
       }
     },
     "plaza_uno": {
@@ -1790,7 +1788,6 @@
         "fisura_mauri"
       ],
       "exits": {
-        "up": "celda_sup_-8_21",
         "down": "celda_sup_-8_19",
         "right": "celda_sup_-7_20"
       }
@@ -1819,7 +1816,6 @@
         "vigilante_sarmiento"
       ],
       "exits": {
-        "up": "celda_sup_-4_21",
         "down": "celda_sup_-4_19",
         "left": "celda_sup_-5_20",
         "right": "celda_sup_-3_20"
@@ -2277,22 +2273,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-8, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-8, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -8,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "plaza_cuatro",
@@ -2543,8 +2539,8 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-5, 20)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Vereda Exterior Plaza (-5, 20)",
+      "text": "Transitando por la zona de Vereda Exterior Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -5,
         "y": 20
@@ -2561,7 +2557,6 @@
         "vigilante_sarmiento"
       ],
       "exits": {
-        "up": "celda_sup_-5_21",
         "down": "celda_sup_-5_19",
         "left": "celda_sup_-6_20",
         "right": "plaza_cinco"
@@ -2761,18 +2756,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_-4_22",
-        "down": "plaza_cinco",
         "left": "celda_sup_-5_21",
         "right": "celda_sup_-3_21"
       }
@@ -3140,22 +3134,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Paseo Plaza (3, 19)",
-      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (3, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 3,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_3_20",
@@ -3917,22 +3911,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-5, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-5, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -5,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-5_20",
@@ -4156,8 +4150,8 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-2, 20)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Vereda Exterior Plaza (-2, 20)",
+      "text": "Transitando por la zona de Vereda Exterior Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -2,
         "y": 20
@@ -4174,7 +4168,6 @@
         "vigilante_sarmiento"
       ],
       "exits": {
-        "up": "celda_sup_-2_21",
         "down": "celda_sup_-2_19",
         "left": "celda_sup_-3_20",
         "right": "celda_sup_-1_20"
@@ -4186,25 +4179,24 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-1, 20)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-1, 20)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -1,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
-        "up": "celda_sup_-1_21",
         "down": "celda_sup_-1_19",
         "left": "celda_sup_-2_20",
         "right": "parada_dos"
@@ -4515,22 +4507,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Paseo Plaza (3, 18)",
-      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (3, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 3,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_3_19",
@@ -5121,18 +5113,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/paseo_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_2_22",
-        "down": "celda_sup_2_20",
         "left": "celda_sup_1_21",
         "right": "celda_sup_3_21"
       }
@@ -5402,7 +5393,6 @@
       "exits": {
         "up": "celda_sup_5_23",
         "down": "celda_sup_5_21",
-        "left": "celda_sup_4_22",
         "right": "celda_sup_6_22"
       }
     },
@@ -5412,22 +5402,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (9, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "title": "Paseo Plaza (9, 20)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 9,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/paseo_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "fisura_mauri"
       ],
       "exits": {
         "up": "celda_sup_9_21",
@@ -5682,22 +5672,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-2, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-2, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -2,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-2_20",
@@ -5712,22 +5702,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-1, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-1, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -1,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-1_20",
@@ -6820,8 +6810,8 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-7, 20)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Vereda Exterior Plaza (-7, 20)",
+      "text": "Transitando por la zona de Vereda Exterior Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -7,
         "y": 20
@@ -6838,7 +6828,6 @@
         "fisura_mauri"
       ],
       "exits": {
-        "up": "celda_sup_-7_21",
         "down": "celda_sup_-7_19",
         "left": "plaza_cuatro",
         "right": "celda_sup_-6_20"
@@ -7127,18 +7116,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/plaza_3.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-6_22",
-        "down": "celda_sup_-6_20",
         "left": "celda_sup_-7_21",
         "right": "celda_sup_-5_21"
       }
@@ -7169,7 +7157,6 @@
       "exits": {
         "up": "celda_sup_5_22",
         "down": "celda_sup_5_20",
-        "left": "celda_sup_4_21",
         "right": "celda_sup_6_21"
       }
     },
@@ -7449,22 +7436,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-2, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-2, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -2,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-2_19",
@@ -7479,22 +7466,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-1, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-1, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -1,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-1_19",
@@ -7538,22 +7525,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (12, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "title": "Paseo Plaza (12, 20)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 12,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/paseo_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "fisura_mauri"
       ],
       "exits": {
         "up": "celda_sup_12_21",
@@ -7657,22 +7644,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (1, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (1, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 1,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_1_20",
@@ -8174,18 +8161,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_-3_22",
-        "down": "celda_sup_-3_20",
         "left": "celda_sup_-4_21",
         "right": "celda_sup_-2_21"
       }
@@ -8641,22 +8627,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-7, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-7, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -7,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-7_20",
@@ -9121,22 +9107,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (0, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (0, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 0,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_0_19",
@@ -9507,22 +9493,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (1, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (1, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 1,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_1_19",
@@ -10016,22 +10002,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-8, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-8, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -8,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-8_19",
@@ -10221,22 +10207,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Paseo Plaza (4, 19)",
-      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (4, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 4,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "paseo_plaza_uno",
@@ -10401,22 +10387,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-7, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-7, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -7,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-7_19",
@@ -10519,22 +10505,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (7, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "title": "Paseo Plaza (7, 20)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 7,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/paseo_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "fisura_mauri"
       ],
       "exits": {
         "up": "celda_sup_7_21",
@@ -11550,7 +11536,6 @@
       ],
       "exits": {
         "up": "celda_sup_0_22",
-        "down": "parada_dos",
         "left": "celda_sup_-1_21",
         "right": "celda_sup_1_21"
       }
@@ -11798,22 +11783,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-5, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-5, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -5,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-5_19",
@@ -11977,22 +11962,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-4, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-4, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -4,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "plaza_cinco",
@@ -12432,18 +12417,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/plaza_3.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-8_22",
-        "down": "plaza_cuatro",
         "right": "celda_sup_-7_21"
       }
     },
@@ -12453,22 +12437,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (10, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "title": "Paseo Plaza (10, 20)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 10,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/paseo_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "fisura_mauri"
       ],
       "exits": {
         "up": "celda_sup_10_21",
@@ -13217,7 +13201,6 @@
         "fisura_mauri"
       ],
       "exits": {
-        "up": "celda_sup_2_21",
         "down": "celda_sup_2_19",
         "left": "celda_sup_1_20",
         "right": "celda_sup_3_20"
@@ -13357,18 +13340,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/paseo_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_3_22",
-        "down": "celda_sup_3_20",
         "left": "celda_sup_2_21",
         "right": "celda_sup_4_21"
       }
@@ -14103,18 +14085,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_-5_22",
-        "down": "celda_sup_-5_20",
         "left": "celda_sup_-6_21",
         "right": "celda_sup_-4_21"
       }
@@ -14635,22 +14616,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Paseo Plaza (2, 19)",
-      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (2, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 2,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_2_20",
@@ -14875,8 +14856,8 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-6, 20)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Vereda Exterior Plaza (-6, 20)",
+      "text": "Transitando por la zona de Vereda Exterior Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -6,
         "y": 20
@@ -14893,7 +14874,6 @@
         "fisura_mauri"
       ],
       "exits": {
-        "up": "celda_sup_-6_21",
         "down": "celda_sup_-6_19",
         "left": "celda_sup_-7_20",
         "right": "celda_sup_-5_20"
@@ -14905,22 +14885,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (5, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "title": "Paseo Plaza (5, 20)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 5,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/paseo_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "fisura_mauri"
       ],
       "exits": {
         "up": "celda_sup_5_21",
@@ -15643,7 +15623,6 @@
       ],
       "exits": {
         "down": "celda_sup_5_23",
-        "left": "paseo_plaza_dos",
         "right": "celda_sup_6_24"
       }
     },
@@ -15653,8 +15632,8 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-3, 20)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Vereda Exterior Plaza (-3, 20)",
+      "text": "Transitando por la zona de Vereda Exterior Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -3,
         "y": 20
@@ -15671,7 +15650,6 @@
         "vigilante_sarmiento"
       ],
       "exits": {
-        "up": "celda_sup_-3_21",
         "down": "celda_sup_-3_19",
         "left": "plaza_cinco",
         "right": "celda_sup_-2_20"
@@ -16021,18 +15999,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_-2_22",
-        "down": "celda_sup_-2_20",
         "left": "celda_sup_-3_21",
         "right": "celda_sup_-1_21"
       }
@@ -16062,7 +16039,6 @@
       ],
       "exits": {
         "up": "celda_sup_-1_22",
-        "down": "celda_sup_-1_20",
         "left": "celda_sup_-2_21",
         "right": "celda_sup_0_21"
       }
@@ -16223,22 +16199,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Paseo Plaza (2, 18)",
-      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (2, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 2,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_2_19",
@@ -16522,22 +16498,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-6, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-6, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -6,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-6_20",
@@ -16941,22 +16917,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (6, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "title": "Paseo Plaza (6, 20)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 6,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/paseo_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "fisura_mauri"
       ],
       "exits": {
         "up": "celda_sup_6_21",
@@ -17140,8 +17116,7 @@
       "exits": {
         "up": "paseo_plaza_dos",
         "down": "celda_sup_4_22",
-        "left": "celda_sup_3_23",
-        "right": "celda_sup_5_23"
+        "left": "celda_sup_3_23"
       }
     },
     "celda_sup_1_8": {
@@ -17650,7 +17625,6 @@
       "exits": {
         "up": "celda_sup_5_24",
         "down": "celda_sup_5_22",
-        "left": "celda_sup_4_23",
         "right": "celda_sup_6_23"
       }
     },
@@ -17660,22 +17634,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-3, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-3, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -3,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-3_20",
@@ -18048,22 +18022,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Paseo Plaza (4, 18)",
-      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (4, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 4,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_4_19",
@@ -18187,7 +18161,6 @@
       ],
       "exits": {
         "up": "celda_sup_1_22",
-        "down": "celda_sup_1_20",
         "left": "celda_sup_0_21",
         "right": "celda_sup_2_21"
       }
@@ -18498,22 +18471,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-6, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-6, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -6,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-6_19",
@@ -18707,22 +18680,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (8, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "title": "Paseo Plaza (8, 20)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 8,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/paseo_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "fisura_mauri"
       ],
       "exits": {
         "up": "celda_sup_8_21",
@@ -18905,8 +18878,7 @@
       "exits": {
         "up": "celda_sup_4_23",
         "down": "celda_sup_4_21",
-        "left": "celda_sup_3_22",
-        "right": "celda_sup_5_22"
+        "left": "celda_sup_3_22"
       }
     },
     "celda_sup_1_-2": {
@@ -19133,18 +19105,17 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_4.jpg",
+        "url": "/images/plaza_3.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-7_22",
-        "down": "celda_sup_-7_20",
         "left": "celda_sup_-8_21",
         "right": "celda_sup_-6_21"
       }
@@ -19455,22 +19426,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-3, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-3, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -3,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-3_19",
@@ -19662,22 +19633,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Parada 2 (11, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "title": "Paseo Plaza (11, 20)",
+      "text": "Transitando por la zona de Paseo Plaza. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 11,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/parada_dos.jpg",
+        "url": "/images/paseo_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "borracho_parada"
+        "fisura_mauri"
       ],
       "exits": {
         "up": "celda_sup_11_21",
@@ -20077,25 +20048,24 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (1, 20)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (1, 20)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 1,
         "y": 20
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
-        "up": "celda_sup_1_21",
         "down": "celda_sup_1_19",
         "left": "parada_dos",
         "right": "celda_sup_2_20"
@@ -20137,22 +20107,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (-4, 18)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (-4, 18)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": -4,
         "y": 18
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_5.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-4_19",
@@ -20739,20 +20709,19 @@
       },
       "media": {
         "type": "image",
-        "url": "/images/paseo_plaza_1.jpg",
+        "url": "/images/paseo_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_4_22",
         "down": "paseo_plaza_uno",
-        "left": "celda_sup_3_21",
-        "right": "celda_sup_5_21"
+        "left": "celda_sup_3_21"
       }
     },
     "celda_sup_1_-3": {
@@ -21387,22 +21356,22 @@
       "navTitle": "·",
       "ui": "immersive",
       "floor": 0,
-      "title": "Plaza Miserere (0, 19)",
-      "text": "Transitando por la zona de Plaza Miserere. Noche fría y sombras alargadas en Once.",
+      "title": "Parada 2 (0, 19)",
+      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
       "coords": {
         "x": 0,
         "y": 19
       },
       "media": {
         "type": "image",
-        "url": "/images/plaza_1.jpg",
+        "url": "/images/parada_dos.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "borracho_parada"
       ],
       "exits": {
         "up": "parada_dos",
@@ -21760,7 +21729,6 @@
         "fisura_mauri"
       ],
       "exits": {
-        "up": "celda_sup_3_21",
         "down": "celda_sup_3_19",
         "left": "celda_sup_2_20",
         "right": "paseo_plaza_uno"
