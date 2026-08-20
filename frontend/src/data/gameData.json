@@ -842,22 +842,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (0, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (0, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_0_6",
@@ -935,8 +935,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (0, 14)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (0, 14)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 14
@@ -1302,22 +1302,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-4, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-4, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -4,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-4_4",
@@ -1457,8 +1457,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (0, 9)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (0, 9)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 9
@@ -1488,22 +1488,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-8, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-8, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -8,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-8_6",
@@ -1643,22 +1643,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-5, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-5, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -5,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-5_7",
@@ -1858,22 +1858,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-4, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-4, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -4,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-4_6",
@@ -2440,22 +2440,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-4, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-4, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -4,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-4_3",
@@ -2503,7 +2503,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Parada 2 (-1, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Parada 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 20
@@ -2840,22 +2840,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-5, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-5, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -5,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-5_6",
@@ -2994,22 +2994,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-2, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-2, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -2,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-2_7",
@@ -3025,22 +3025,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-1, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-1, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-1_7",
@@ -3057,7 +3057,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (-1, 15)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 15
@@ -3271,22 +3271,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-9, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-9, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -9,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-9_4",
@@ -3701,8 +3701,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (-1, 10)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-1, 10)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 10
@@ -3731,22 +3731,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-10, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-10, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -10,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-10_7",
@@ -3762,7 +3762,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Parada 2 (-1, 19)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Parada 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 19
@@ -4005,22 +4005,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-9, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-9, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -9,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-9_6",
@@ -4374,22 +4374,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-1, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-1, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-1_6",
@@ -4405,22 +4405,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-2, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-2, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -2,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-2_6",
@@ -4466,8 +4466,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (-1, 14)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (-1, 14)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 14
@@ -4650,22 +4650,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-9, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-9, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -9,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-9_3",
@@ -4774,7 +4774,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (1, 15)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 15
@@ -4896,22 +4896,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-6, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-6, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -6,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-6_4",
@@ -5174,8 +5174,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (-1, 9)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-1, 9)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 9
@@ -5204,22 +5204,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-10, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-10, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -10,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-10_6",
@@ -5235,7 +5235,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (-1, 18)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 18
@@ -5354,8 +5354,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (1, 10)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (1, 10)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 10
@@ -5385,22 +5385,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-7, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-7, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -7,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-7_7",
@@ -5417,7 +5417,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Parada 2 (1, 19)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Parada 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 19
@@ -5600,22 +5600,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-6, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-6, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -6,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-6_6",
@@ -5661,22 +5661,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-3, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-3, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -3,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-3_4",
@@ -5815,22 +5815,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-2, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-2, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -2,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-2_5",
@@ -5846,22 +5846,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-1, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-1, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-1_5",
@@ -6059,22 +6059,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (1, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (1, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_1_6",
@@ -6121,8 +6121,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (1, 14)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (1, 14)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 14
@@ -6244,22 +6244,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-6, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-6, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -6,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-6_3",
@@ -6397,22 +6397,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-3, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-3, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -3,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-3_6",
@@ -6428,7 +6428,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (0, 18)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 18
@@ -6489,22 +6489,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-10, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-10, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -10,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-10_5",
@@ -6763,8 +6763,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (1, 9)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (1, 9)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 9
@@ -6794,22 +6794,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-7, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-7, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -7,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-7_6",
@@ -6826,7 +6826,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (1, 18)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 18
@@ -6918,22 +6918,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-6, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-6, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -6,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-6_7",
@@ -7011,22 +7011,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-3, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-3, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -3,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-3_3",
@@ -7042,8 +7042,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (0, 13)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (0, 13)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 13
@@ -7347,22 +7347,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (1, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (1, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_1_5",
@@ -7409,8 +7409,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (1, 13)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (1, 13)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 13
@@ -7593,22 +7593,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-8, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-8, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -8,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-8_5",
@@ -7625,7 +7625,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (0, 17)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 17
@@ -7870,22 +7870,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-7, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-7, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -7,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-7_5",
@@ -7931,22 +7931,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-4, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-4, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -4,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-4_7",
@@ -8148,22 +8148,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (0, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (0, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "parada_bus",
@@ -8702,22 +8702,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (0, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (0, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "plaza_miserere_lateral",
@@ -8764,22 +8764,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-8, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-8, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -8,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-8_4",
@@ -8918,22 +8918,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-5, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-5, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -5,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-5_5",
@@ -9102,22 +9102,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-4, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-4, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -4,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-4_6",
@@ -9257,22 +9257,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (0, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (0, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_0_3",
@@ -9409,22 +9409,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-8, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-8, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -8,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-8_6",
@@ -9839,22 +9839,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-8, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-8, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -8,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-8_3",
@@ -9901,22 +9901,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-9, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-9, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -9,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-9_7",
@@ -10148,22 +10148,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-5, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-5, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -5,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-5_4",
@@ -10271,22 +10271,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-4, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-4, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -4,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-4_5",
@@ -10363,8 +10363,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (-1, 13)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (-1, 13)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 13
@@ -10885,22 +10885,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-5, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-5, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -5,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-5_6",
@@ -11037,22 +11037,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-1, 8)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-1, 8)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 8
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-1_9",
@@ -11068,7 +11068,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (-1, 17)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 17
@@ -11249,22 +11249,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-9, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-9, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -9,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-9_6",
@@ -11465,22 +11465,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-5, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-5, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -5,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-5_3",
@@ -11710,22 +11710,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-2, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-2, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -2,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-2_4",
@@ -11741,22 +11741,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-1, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-1, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-1_4",
@@ -11772,8 +11772,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (-1, 12)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (-1, 12)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 12
@@ -12293,22 +12293,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-3, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-3, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -3,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-3_7",
@@ -12537,22 +12537,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-2, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-2, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -2,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-2_6",
@@ -12567,22 +12567,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-1, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-1, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-1_8",
@@ -12598,22 +12598,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-10, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-10, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -10,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-10_4",
@@ -12629,7 +12629,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (-1, 16)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 16
@@ -12720,22 +12720,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-9, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-9, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -9,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-9_5",
@@ -12812,22 +12812,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (1, 8)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (1, 8)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 8
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_1_9",
@@ -12844,7 +12844,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (1, 17)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 17
@@ -12997,22 +12997,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-6, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-6, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -6,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-6_6",
@@ -13274,22 +13274,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-2, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-2, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -2,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-2_3",
@@ -13305,22 +13305,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-1, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-1, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-1_3",
@@ -13365,22 +13365,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (-1, 11)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (-1, 11)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": -1,
         "y": 11
       },
       "media": {
         "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_-1_12",
@@ -13426,22 +13426,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-10, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-10, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -10,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-10_6",
@@ -13547,22 +13547,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (1, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (1, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_1_4",
@@ -13578,8 +13578,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (1, 12)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (1, 12)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 12
@@ -13825,22 +13825,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-3, 5)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-3, 5)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -3,
         "y": 5
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-3_6",
@@ -14010,22 +14010,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-10, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-10, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -10,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-10_3",
@@ -14191,22 +14191,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (1, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (1, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_1_8",
@@ -14222,22 +14222,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-7, 3)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-7, 3)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -7,
         "y": 3
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-7_4",
@@ -14254,7 +14254,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (1, 16)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 16
@@ -14377,22 +14377,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-6, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-6, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -6,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-6_5",
@@ -14592,22 +14592,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (0, 11)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (0, 11)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 11
       },
       "media": {
         "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "punguista_once"
       ],
       "exits": {
         "up": "lateral_dos",
@@ -14837,22 +14837,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (1, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (1, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_1_3",
@@ -14898,22 +14898,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (1, 11)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 2 (1, 11)",
+      "text": "Transitando por la zona de Lateral Plaza 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 11
       },
       "media": {
         "type": "image",
-        "url": "/images/lateral_plaza_1.jpg",
+        "url": "/images/lateral_plaza_2.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "vigilante_sarmiento"
+        "punguista_once"
       ],
       "exits": {
         "up": "celda_sup_1_12",
@@ -14929,22 +14929,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-7, 7)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-7, 7)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -7,
         "y": 7
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "down": "celda_sup_-7_6",
@@ -14960,7 +14960,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Parada 2 (1, 20)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Parada 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 20
@@ -15051,22 +15051,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-3, 4)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-3, 4)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -3,
         "y": 4
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-3_5",
@@ -15113,22 +15113,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (0, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (0, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_0_7",
@@ -15176,7 +15176,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Avenida Rivadavia (0, 15)",
-      "text": "Transitando por la zona de Avenida Rivadavia. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Avenida Rivadavia sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 15
@@ -15451,7 +15451,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Portón de Entrada Plaza (4, 21)",
-      "text": "Transitando por la zona de Portón de Entrada Plaza. Noche fría y sombras alargadas en Once.",
+      "text": "Frente al gran portón de hierro de Plaza Miserere.",
       "coords": {
         "x": 4,
         "y": 21
@@ -15479,22 +15479,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (1, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (1, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 1,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/boca_subte_night.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "fisura_mauri"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_1_7",
@@ -15510,22 +15510,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-7, 2)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Parada del Bus 1 (-7, 2)",
+      "text": "Transitando por la zona de Parada del Bus 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -7,
         "y": 2
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/parada_bus_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "borracho_parada"
       ],
       "exits": {
         "up": "celda_sup_-7_3",
@@ -15756,8 +15756,8 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Lateral Plaza (0, 10)",
-      "text": "Transitando por la zona de Lateral Plaza. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (0, 10)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 10
@@ -15787,22 +15787,22 @@
       "ui": "immersive",
       "floor": 0,
       "isDangerZone": false,
-      "title": "Boca de Subte (-8, 6)",
-      "text": "Transitando por la zona de Boca de Subte. Noche fría y sombras alargadas en Once.",
+      "title": "Lateral Plaza 1 (-8, 6)",
+      "text": "Transitando por la zona de Lateral Plaza 1 sobre Avenida Rivadavia.",
       "coords": {
         "x": -8,
         "y": 6
       },
       "media": {
         "type": "image",
-        "url": "/images/entrada_subte_superficie.jpg",
+        "url": "/images/lateral_plaza_1.jpg",
         "position": "center center",
         "fit": "cover"
       },
       "audio": "/audio/dark_ambient_loop.mp3",
       "hotspots": [],
       "enemies": [
-        "punguista_once"
+        "vigilante_sarmiento"
       ],
       "exits": {
         "up": "celda_sup_-8_7",
@@ -15819,7 +15819,7 @@
       "floor": 0,
       "isDangerZone": false,
       "title": "Parada 2 (0, 19)",
-      "text": "Transitando por la zona de Parada 2. Noche fría y sombras alargadas en Once.",
+      "text": "Transitando por la zona de Parada 2 sobre Avenida Rivadavia.",
       "coords": {
         "x": 0,
         "y": 19
